@@ -1,0 +1,2769 @@
+{
+ "h519": {
+  "heroId": 100519,
+  "officialName": "兀突骨",
+  "note": "q5 群-步",
+  "portrait": "/portraits/h519.jpg",
+  "avatar": "/portraits/h519_s.jpg"
+ },
+ "h2": {
+  "heroId": 100002,
+  "officialName": "十常侍",
+  "note": "q5 汉-弓",
+  "portrait": "/portraits/h2.jpg",
+  "avatar": "/portraits/h2_s.jpg"
+ },
+ "h784": {
+  "heroId": 100784,
+  "officialName": "周瑜",
+  "note": "q5 吴-步 XP",
+  "portrait": "/portraits/h784.jpg",
+  "avatar": "/portraits/h784_s.jpg"
+ },
+ "h495": {
+  "heroId": 100495,
+  "officialName": "颜良＆文丑",
+  "note": "q5 群-骑 赛季",
+  "portrait": "/portraits/h495.jpg",
+  "avatar": "/portraits/h495_s.jpg"
+ },
+ "h653": {
+  "heroId": 100653,
+  "officialName": "关兴＆张苞",
+  "note": "q5 蜀-步 XP",
+  "portrait": "/portraits/h653.jpg",
+  "avatar": "/portraits/h653_s.jpg"
+ },
+ "h479": {
+  "heroId": 100479,
+  "officialName": "吕布",
+  "note": "q5 群-弓 赛季",
+  "portrait": "/portraits/h479.jpg",
+  "avatar": "/portraits/h479_s.jpg"
+ },
+ "h647": {
+  "heroId": 100647,
+  "officialName": "华雄",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h647.jpg",
+  "avatar": "/portraits/h647_s.jpg"
+ },
+ "h16": {
+  "heroId": 100016,
+  "officialName": "刘备",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/h16.jpg",
+  "avatar": "/portraits/h16_s.jpg"
+ },
+ "h3": {
+  "heroId": 100003,
+  "officialName": "吕布",
+  "note": "q5 汉-骑",
+  "portrait": "/portraits/h3.jpg",
+  "avatar": "/portraits/h3_s.jpg"
+ },
+ "h808": {
+  "heroId": 100808,
+  "officialName": "孙权",
+  "note": "q5 吴-弓 XP",
+  "portrait": "/portraits/h808.jpg",
+  "avatar": "/portraits/h808_s.jpg"
+ },
+ "h807": {
+  "heroId": 100807,
+  "officialName": "司马懿",
+  "note": "q5 晋-步 XP",
+  "portrait": "/portraits/h807.jpg",
+  "avatar": "/portraits/h807_s.jpg"
+ },
+ "h102001": {
+  "heroId": 102001,
+  "officialName": "SP赵云",
+  "note": "q5 蜀-步 SP",
+  "portrait": "/portraits/sp_zhaoyun.jpg",
+  "avatar": null
+ },
+ "h703": {
+  "heroId": 100703,
+  "officialName": "司马炎",
+  "note": "q5 晋-步",
+  "portrait": "/portraits/h703.jpg",
+  "avatar": "/portraits/h703_s.jpg"
+ },
+ "h35": {
+  "heroId": 100035,
+  "officialName": "吕蒙",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/lvmeng.jpg",
+  "avatar": "/portraits/lvmeng_s.jpg"
+ },
+ "h27": {
+  "heroId": 100027,
+  "officialName": "张辽",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h27.jpg",
+  "avatar": "/portraits/h27_s.jpg"
+ },
+ "h33": {
+  "heroId": 100033,
+  "officialName": "孙坚",
+  "note": "q5 吴-步",
+  "portrait": "/portraits/h33.jpg",
+  "avatar": "/portraits/h33_s.jpg"
+ },
+ "h705": {
+  "heroId": 100705,
+  "officialName": "杜预",
+  "note": "q5 晋-弓",
+  "portrait": "/portraits/h705.jpg",
+  "avatar": "/portraits/h705_s.jpg"
+ },
+ "h424": {
+  "heroId": 100424,
+  "officialName": "小乔＆大乔",
+  "note": "q5 吴-步",
+  "portrait": "/portraits/h424.jpg",
+  "avatar": "/portraits/h424_s.jpg"
+ },
+ "h23": {
+  "heroId": 100023,
+  "officialName": "曹操",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h23.jpg",
+  "avatar": "/portraits/h23_s.jpg"
+ },
+ "h704": {
+  "heroId": 100704,
+  "officialName": "文鸯",
+  "note": "q5 晋-骑",
+  "portrait": "/portraits/h704.jpg",
+  "avatar": "/portraits/h704_s.jpg"
+ },
+ "h101": {
+  "heroId": 100101,
+  "officialName": "灵帝",
+  "note": "q5 汉-弓",
+  "portrait": "/portraits/h101.jpg",
+  "avatar": "/portraits/h101_s.jpg"
+ },
+ "h524": {
+  "heroId": 100524,
+  "officialName": "沙摩柯",
+  "note": "q5 蜀-弓",
+  "portrait": "/portraits/h524.jpg",
+  "avatar": "/portraits/h524_s.jpg"
+ },
+ "h670": {
+  "heroId": 100670,
+  "officialName": "袁绍",
+  "note": "q5 群-弓",
+  "portrait": "/portraits/h670.jpg",
+  "avatar": "/portraits/h670_s.jpg"
+ },
+ "h21": {
+  "heroId": 100021,
+  "officialName": "赵云",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/zhaoyun.jpg",
+  "avatar": "/portraits/zhaoyun_s.jpg"
+ },
+ "h840": {
+  "heroId": 100473,
+  "officialName": "许褚",
+  "note": "q5 魏-步",
+  "portrait": "/portraits/h840.jpg",
+  "avatar": "/portraits/h840_s.jpg"
+ },
+ "h377": {
+  "heroId": 100377,
+  "officialName": "骊姬",
+  "note": "q5 群-弓",
+  "portrait": "/portraits/h377.jpg",
+  "avatar": "/portraits/h377_s.jpg"
+ },
+ "h534": {
+  "heroId": 100534,
+  "officialName": "徐庶",
+  "note": "q5 蜀-骑 SP 赛季",
+  "portrait": "/portraits/h534.jpg",
+  "avatar": "/portraits/h534_s.jpg"
+ },
+ "h691": {
+  "heroId": 100691,
+  "officialName": "周仓",
+  "note": "q5 蜀-步 XP",
+  "portrait": "/portraits/h691.jpg",
+  "avatar": "/portraits/h691_s.jpg"
+ },
+ "h675": {
+  "heroId": 100675,
+  "officialName": "刘表",
+  "note": "q5 汉-弓 XP",
+  "portrait": "/portraits/h675.jpg",
+  "avatar": "/portraits/h675_s.jpg"
+ },
+ "h790": {
+  "heroId": 100790,
+  "officialName": "袁术",
+  "note": "q5 群-步",
+  "portrait": "/portraits/h790.jpg",
+  "avatar": "/portraits/h790_s.jpg"
+ },
+ "h794": {
+  "heroId": 100794,
+  "officialName": "荀彧",
+  "note": "q5 汉-步 XP",
+  "portrait": "/portraits/h794.jpg",
+  "avatar": "/portraits/h794_s.jpg"
+ },
+ "h788": {
+  "heroId": 100788,
+  "officialName": "丁奉",
+  "note": "q5 吴-步 XP",
+  "portrait": "/portraits/h788.jpg",
+  "avatar": "/portraits/h788_s.jpg"
+ },
+ "h684": {
+  "heroId": 100684,
+  "officialName": "程普",
+  "note": "q5 吴-步 XP",
+  "portrait": "/portraits/h684.jpg",
+  "avatar": "/portraits/h684_s.jpg"
+ },
+ "h102002": {
+  "heroId": 102002,
+  "officialName": "SP夏侯渊",
+  "note": "q5 魏-骑 SP",
+  "portrait": "/portraits/h102002.jpg",
+  "avatar": null
+ },
+ "h102014": {
+  "heroId": 102014,
+  "officialName": "SP张角",
+  "note": "q5 群-骑 SP",
+  "portrait": "/portraits/h102014.jpg",
+  "avatar": null
+ },
+ "h815": {
+  "heroId": 100815,
+  "officialName": "孟获",
+  "note": "q5 群-步 XP",
+  "portrait": "/portraits/h815.jpg",
+  "avatar": "/portraits/h815_s.jpg"
+ },
+ "h802": {
+  "heroId": 100802,
+  "officialName": "左慈",
+  "note": "q5 群-骑 XP",
+  "portrait": "/portraits/h802.jpg",
+  "avatar": "/portraits/h802_s.jpg"
+ },
+ "h806": {
+  "heroId": 100806,
+  "officialName": "姜维",
+  "note": "q5 蜀-骑 XP",
+  "portrait": "/portraits/xp_jiangwei.jpg",
+  "avatar": "/portraits/xp_jiangwei_s.jpg"
+ },
+ "h787": {
+  "heroId": 100787,
+  "officialName": "程昱",
+  "note": "q5 魏-弓 XP",
+  "portrait": "/portraits/h787.jpg",
+  "avatar": "/portraits/h787_s.jpg"
+ },
+ "h631": {
+  "heroId": 100631,
+  "officialName": "严颜",
+  "note": "q5 蜀-骑",
+  "portrait": "/portraits/h631.jpg",
+  "avatar": "/portraits/h631_s.jpg"
+ },
+ "h685": {
+  "heroId": 100685,
+  "officialName": "乐进",
+  "note": "q5 魏-步",
+  "portrait": "/portraits/h685.jpg",
+  "avatar": "/portraits/h685_s.jpg"
+ },
+ "h677": {
+  "heroId": 100677,
+  "officialName": "公孙瓒",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h677.jpg",
+  "avatar": "/portraits/h677_s.jpg"
+ },
+ "h791": {
+  "heroId": 100791,
+  "officialName": "陆逊",
+  "note": "q5 吴-弓 XP",
+  "portrait": "/portraits/h791.jpg",
+  "avatar": "/portraits/h791_s.jpg"
+ },
+ "h451": {
+  "heroId": 100451,
+  "officialName": "关羽",
+  "note": "q5 蜀-骑",
+  "portrait": "/portraits/h451.jpg",
+  "avatar": "/portraits/h451_s.jpg"
+ },
+ "h26": {
+  "heroId": 100026,
+  "officialName": "关羽",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h26.jpg",
+  "avatar": "/portraits/h26_s.jpg"
+ },
+ "h72": {
+  "heroId": 100072,
+  "officialName": "关银屏",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/h72.jpg",
+  "avatar": "/portraits/h72_s.jpg"
+ },
+ "h810": {
+  "heroId": 100810,
+  "officialName": "黄忠",
+  "note": "q5 蜀-弓 XP",
+  "portrait": "/portraits/h810.jpg",
+  "avatar": "/portraits/h810_s.jpg"
+ },
+ "h800": {
+  "heroId": 100800,
+  "officialName": "蒋琬",
+  "note": "q5 蜀-步 XP",
+  "portrait": "/portraits/h800.jpg",
+  "avatar": "/portraits/h800_s.jpg"
+ },
+ "h769": {
+  "heroId": 100769,
+  "officialName": "典韦",
+  "note": "q5 魏-步",
+  "portrait": "/portraits/h769.jpg",
+  "avatar": "/portraits/h769_s.jpg"
+ },
+ "h616": {
+  "heroId": 100616,
+  "officialName": "凌统",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/h616.jpg",
+  "avatar": "/portraits/h616_s.jpg"
+ },
+ "h796": {
+  "heroId": 100796,
+  "officialName": "于禁",
+  "note": "q5 魏-步",
+  "portrait": "/portraits/h796.jpg",
+  "avatar": "/portraits/h796_s.jpg"
+ },
+ "h701": {
+  "heroId": 100701,
+  "officialName": "司马师",
+  "note": "q5 晋-骑",
+  "portrait": "/portraits/h701.jpg",
+  "avatar": "/portraits/h701_s.jpg"
+ },
+ "h7": {
+  "heroId": 100007,
+  "officialName": "卢植",
+  "note": "q5 汉-骑",
+  "portrait": "/portraits/h7.jpg",
+  "avatar": "/portraits/h7_s.jpg"
+ },
+ "h707": {
+  "heroId": 100707,
+  "officialName": "卫瓘",
+  "note": "q5 晋-步",
+  "portrait": "/portraits/weiguan.jpg",
+  "avatar": "/portraits/weiguan_s.jpg"
+ },
+ "h472": {
+  "heroId": 100472,
+  "officialName": "司马懿",
+  "note": "q5 魏-步",
+  "portrait": "/portraits/h472.jpg",
+  "avatar": "/portraits/h472_s.jpg"
+ },
+ "h702": {
+  "heroId": 100702,
+  "officialName": "司马昭",
+  "note": "q5 晋-骑",
+  "portrait": "/portraits/h702.jpg",
+  "avatar": "/portraits/h702_s.jpg"
+ },
+ "h31": {
+  "heroId": 100031,
+  "officialName": "周瑜",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/zhouyu.jpg",
+  "avatar": "/portraits/zhouyu_s.jpg"
+ },
+ "h589": {
+  "heroId": 100589,
+  "officialName": "周泰",
+  "note": "q5 吴-步",
+  "portrait": "/portraits/h589.jpg",
+  "avatar": "/portraits/h589_s.jpg"
+ },
+ "h634": {
+  "heroId": 100634,
+  "officialName": "吕姬",
+  "note": "q5 群-步",
+  "portrait": "/portraits/h634.jpg",
+  "avatar": "/portraits/h634_s.jpg"
+ },
+ "h812": {
+  "heroId": 100812,
+  "officialName": "冯嫽",
+  "note": "q5 汉-骑",
+  "portrait": "/portraits/h812.jpg",
+  "avatar": "/portraits/h812_s.jpg"
+ },
+ "h811": {
+  "heroId": 100811,
+  "officialName": "司马徽",
+  "note": "q5 群-步",
+  "portrait": "/portraits/h811.jpg",
+  "avatar": "/portraits/h811_s.jpg"
+ },
+ "h449": {
+  "heroId": 100449,
+  "officialName": "夏侯惇",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h449.jpg",
+  "avatar": "/portraits/h449_s.jpg"
+ },
+ "h814": {
+  "heroId": 100814,
+  "officialName": "刘徽",
+  "note": "q5 晋-弓",
+  "portrait": "/portraits/h814.jpg",
+  "avatar": "/portraits/h814_s.jpg"
+ },
+ "h435": {
+  "heroId": 100435,
+  "officialName": "夏侯渊",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h435.jpg",
+  "avatar": "/portraits/h435_s.jpg"
+ },
+ "h372": {
+  "heroId": 100372,
+  "officialName": "妲己",
+  "note": "q5 群-步",
+  "portrait": "/portraits/h372.jpg",
+  "avatar": "/portraits/h372_s.jpg"
+ },
+ "h30": {
+  "heroId": 100030,
+  "officialName": "孙权",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/sunquan.jpg",
+  "avatar": "/portraits/sunquan_s.jpg"
+ },
+ "h450": {
+  "heroId": 100450,
+  "officialName": "孙策",
+  "note": "q5 吴-骑",
+  "portrait": "/portraits/h450.jpg",
+  "avatar": "/portraits/h450_s.jpg"
+ },
+ "h654": {
+  "heroId": 100654,
+  "officialName": "孙鲁班",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/h654.jpg",
+  "avatar": "/portraits/h654_s.jpg"
+ },
+ "h586": {
+  "heroId": 100586,
+  "officialName": "庞德",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h586.jpg",
+  "avatar": "/portraits/h586_s.jpg"
+ },
+ "h477": {
+  "heroId": 100477,
+  "officialName": "庞统",
+  "note": "q5 蜀-步 赛季",
+  "portrait": "/portraits/h477.jpg",
+  "avatar": "/portraits/h477_s.jpg"
+ },
+ "h474": {
+  "heroId": 100474,
+  "officialName": "张宁",
+  "note": "q5 群-步",
+  "portrait": "/portraits/h474.jpg",
+  "avatar": "/portraits/h474_s.jpg"
+ },
+ "h648": {
+  "heroId": 100648,
+  "officialName": "张昭",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/h648.jpg",
+  "avatar": "/portraits/h648_s.jpg"
+ },
+ "h620": {
+  "heroId": 100620,
+  "officialName": "张绣",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h620.jpg",
+  "avatar": "/portraits/h620_s.jpg"
+ },
+ "h526": {
+  "heroId": 100526,
+  "officialName": "张机",
+  "note": "q5 汉-弓",
+  "portrait": "/portraits/h526.jpg",
+  "avatar": "/portraits/h526_s.jpg"
+ },
+ "h805": {
+  "heroId": 100805,
+  "officialName": "孙坚",
+  "note": "q5 汉-弓",
+  "portrait": "/portraits/h805.jpg",
+  "avatar": "/portraits/h805_s.jpg"
+ },
+ "h557": {
+  "heroId": 100557,
+  "officialName": "张梁",
+  "note": "q5 群-步 SP 赛季",
+  "portrait": "/portraits/h557.jpg",
+  "avatar": "/portraits/h557_s.jpg"
+ },
+ "h593": {
+  "heroId": 100593,
+  "officialName": "张郃",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h593.jpg",
+  "avatar": "/portraits/h593_s.jpg"
+ },
+ "h22": {
+  "heroId": 100022,
+  "officialName": "张飞",
+  "note": "q5 蜀-骑",
+  "portrait": "/portraits/h22.jpg",
+  "avatar": "/portraits/h22_s.jpg"
+ },
+ "h585": {
+  "heroId": 100585,
+  "officialName": "曹仁",
+  "note": "q5 魏-步 SP 赛季",
+  "portrait": "/portraits/h585.jpg",
+  "avatar": "/portraits/h585_s.jpg"
+ },
+ "h645": {
+  "heroId": 100645,
+  "officialName": "徐晃",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h645.jpg",
+  "avatar": "/portraits/h645_s.jpg"
+ },
+ "h498": {
+  "heroId": 100498,
+  "officialName": "曹纯",
+  "note": "q5 魏-骑 赛季",
+  "portrait": "/portraits/h498.jpg",
+  "avatar": "/portraits/h498_s.jpg"
+ },
+ "h771": {
+  "heroId": 100771,
+  "officialName": "沮授",
+  "note": "q5 群-步",
+  "portrait": "/portraits/h771.jpg",
+  "avatar": "/portraits/h771_s.jpg"
+ },
+ "h553": {
+  "heroId": 100553,
+  "officialName": "朱儁",
+  "note": "q5 汉-弓 SP 赛季",
+  "portrait": "/portraits/h553.jpg",
+  "avatar": "/portraits/h553_s.jpg"
+ },
+ "h452": {
+  "heroId": 100452,
+  "officialName": "木鹿大王",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h452.jpg",
+  "avatar": "/portraits/h452_s.jpg"
+ },
+ "h582": {
+  "heroId": 100582,
+  "officialName": "法正",
+  "note": "q5 蜀-骑",
+  "portrait": "/portraits/h582.jpg",
+  "avatar": "/portraits/h582_s.jpg"
+ },
+ "h630": {
+  "heroId": 100630,
+  "officialName": "皇甫嵩",
+  "note": "q5 汉-步",
+  "portrait": "/portraits/h630.jpg",
+  "avatar": "/portraits/h630_s.jpg"
+ },
+ "h486": {
+  "heroId": 100486,
+  "officialName": "潘凤",
+  "note": "q5 汉-骑",
+  "portrait": "/portraits/h486.jpg",
+  "avatar": "/portraits/h486_s.jpg"
+ },
+ "h34": {
+  "heroId": 100034,
+  "officialName": "甘宁",
+  "note": "q5 吴-步",
+  "portrait": "/portraits/h34.jpg",
+  "avatar": "/portraits/h34_s.jpg"
+ },
+ "h709": {
+  "heroId": 100709,
+  "officialName": "羊祜",
+  "note": "q5 晋-步 XP",
+  "portrait": "/portraits/h709.jpg",
+  "avatar": "/portraits/h709_s.jpg"
+ },
+ "h692": {
+  "heroId": 100692,
+  "officialName": "田丰",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h692.jpg",
+  "avatar": "/portraits/h692_s.jpg"
+ },
+ "h24": {
+  "heroId": 100024,
+  "officialName": "荀彧",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h24.jpg",
+  "avatar": "/portraits/h24_s.jpg"
+ },
+ "h9": {
+  "heroId": 100009,
+  "officialName": "董卓",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h9.jpg",
+  "avatar": "/portraits/h9_s.jpg"
+ },
+ "h480": {
+  "heroId": 100480,
+  "officialName": "董卓",
+  "note": "q5 汉-步 赛季",
+  "portrait": "/portraits/h480.jpg",
+  "avatar": "/portraits/h480_s.jpg"
+ },
+ "h797": {
+  "heroId": 100797,
+  "officialName": "胡芳",
+  "note": "q5 晋-步",
+  "portrait": "/portraits/h797.jpg",
+  "avatar": "/portraits/h797_s.jpg"
+ },
+ "h671": {
+  "heroId": 100671,
+  "officialName": "蒋钦",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/h671.jpg",
+  "avatar": "/portraits/h671_s.jpg"
+ },
+ "h6": {
+  "heroId": 100006,
+  "officialName": "袁绍",
+  "note": "q5 汉-步",
+  "portrait": "/portraits/h6.jpg",
+  "avatar": "/portraits/h6_s.jpg"
+ },
+ "h683": {
+  "heroId": 100683,
+  "officialName": "曹彰",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h683.jpg",
+  "avatar": "/portraits/h683_s.jpg"
+ },
+ "h17": {
+  "heroId": 100017,
+  "officialName": "诸葛亮",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/h17.jpg",
+  "avatar": "/portraits/h17_s.jpg"
+ },
+ "h496": {
+  "heroId": 100496,
+  "officialName": "诸葛亮",
+  "note": "q5 蜀-弓 赛季",
+  "portrait": "/portraits/h496.jpg",
+  "avatar": "/portraits/h496_s.jpg"
+ },
+ "h475": {
+  "heroId": 100475,
+  "officialName": "郝昭",
+  "note": "q5 魏-步",
+  "portrait": "/portraits/h475.jpg",
+  "avatar": "/portraits/h475_s.jpg"
+ },
+ "h618": {
+  "heroId": 100618,
+  "officialName": "贾诩",
+  "note": "q5 魏-弓",
+  "portrait": "/portraits/h618.jpg",
+  "avatar": "/portraits/h618_s.jpg"
+ },
+ "h310": {
+  "heroId": 100310,
+  "officialName": "邓艾",
+  "note": "q5 魏-步",
+  "portrait": "/portraits/h310.jpg",
+  "avatar": "/portraits/h310_s.jpg"
+ },
+ "h801": {
+  "heroId": 100801,
+  "officialName": "裴秀",
+  "note": "q5 晋-步",
+  "portrait": "/portraits/h801.jpg",
+  "avatar": "/portraits/h801_s.jpg"
+ },
+ "h574": {
+  "heroId": 100574,
+  "officialName": "陆抗",
+  "note": "q5 吴-步",
+  "portrait": "/portraits/h574.jpg",
+  "avatar": "/portraits/h574_s.jpg"
+ },
+ "h443": {
+  "heroId": 100443,
+  "officialName": "陈宫",
+  "note": "q5 群-弓",
+  "portrait": "/portraits/h443.jpg",
+  "avatar": "/portraits/h443_s.jpg"
+ },
+ "h476": {
+  "heroId": 100476,
+  "officialName": "郭嘉",
+  "note": "q5 魏-骑 赛季",
+  "portrait": "/portraits/h476.jpg",
+  "avatar": "/portraits/h476_s.jpg"
+ },
+ "h522": {
+  "heroId": 100522,
+  "officialName": "诸葛恪",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/h522.jpg",
+  "avatar": "/portraits/h522_s.jpg"
+ },
+ "h478": {
+  "heroId": 100478,
+  "officialName": "陆逊",
+  "note": "q5 吴-步 赛季",
+  "portrait": "/portraits/h478.jpg",
+  "avatar": "/portraits/h478_s.jpg"
+ },
+ "h615": {
+  "heroId": 100615,
+  "officialName": "马岱",
+  "note": "q5 蜀-骑",
+  "portrait": "/portraits/h615.jpg",
+  "avatar": "/portraits/h615_s.jpg"
+ },
+ "h656": {
+  "heroId": 100656,
+  "officialName": "高顺",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h656.jpg",
+  "avatar": "/portraits/h656_s.jpg"
+ },
+ "h649": {
+  "heroId": 100649,
+  "officialName": "魏延",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/weiyan.jpg",
+  "avatar": "/portraits/weiyan_s.jpg"
+ },
+ "h13": {
+  "heroId": 100013,
+  "officialName": "马超",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h13.jpg",
+  "avatar": "/portraits/h13_s.jpg"
+ },
+ "h793": {
+  "heroId": 100793,
+  "officialName": "陈到",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/h793.jpg",
+  "avatar": "/portraits/h793_s.jpg"
+ },
+ "h442": {
+  "heroId": 100442,
+  "officialName": "黄忠",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/h442.jpg",
+  "avatar": "/portraits/h442_s.jpg"
+ },
+ "h785": {
+  "heroId": 100785,
+  "officialName": "马腾",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h785.jpg",
+  "avatar": "/portraits/h785_s.jpg"
+ },
+ "h741": {
+  "heroId": 100741,
+  "officialName": "鲁肃",
+  "note": "q5 吴-步",
+  "portrait": "/portraits/h741.jpg",
+  "avatar": "/portraits/h741_s.jpg"
+ },
+ "h799": {
+  "heroId": 100799,
+  "officialName": "马谡",
+  "note": "q5 蜀-骑 XP",
+  "portrait": "/portraits/h799.jpg",
+  "avatar": "/portraits/h799_s.jpg"
+ },
+ "h783": {
+  "heroId": 100783,
+  "officialName": "黄盖",
+  "note": "q5 吴-步",
+  "portrait": "/portraits/h783.jpg",
+  "avatar": "/portraits/h783_s.jpg"
+ },
+ "h102004": {
+  "heroId": 102004,
+  "officialName": "SP卢植",
+  "note": "q5 汉-骑 SP",
+  "portrait": "/portraits/h102004.jpg",
+  "avatar": null
+ },
+ "h102003": {
+  "heroId": 102003,
+  "officialName": "SP太史慈",
+  "note": "q5 吴-弓 SP",
+  "portrait": "/portraits/h102003.jpg",
+  "avatar": null
+ },
+ "h652": {
+  "heroId": 100652,
+  "officialName": "王朗",
+  "note": "q5 魏-弓 XP",
+  "portrait": "/portraits/h652.jpg",
+  "avatar": "/portraits/h652_s.jpg"
+ },
+ "h102012": {
+  "heroId": 102012,
+  "officialName": "SP姜维",
+  "note": "q5 蜀-弓 SP",
+  "portrait": "/portraits/sp_jiangwei.jpg",
+  "avatar": null
+ },
+ "h102015": {
+  "heroId": 102015,
+  "officialName": "SP孙尚香",
+  "note": "q5 蜀-弓 SP",
+  "portrait": "/portraits/h102015.jpg",
+  "avatar": null
+ },
+ "h37": {
+  "heroId": 100037,
+  "officialName": "何太后",
+  "note": "q5 汉-弓",
+  "portrait": "/portraits/h37.jpg",
+  "avatar": "/portraits/h37_s.jpg"
+ },
+ "h689": {
+  "heroId": 100689,
+  "officialName": "刘禅",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/h689.jpg",
+  "avatar": "/portraits/h689_s.jpg"
+ },
+ "h795": {
+  "heroId": 100795,
+  "officialName": "献帝",
+  "note": "q5 汉-骑 XP",
+  "portrait": "/portraits/h795.jpg",
+  "avatar": "/portraits/h795_s.jpg"
+ },
+ "h102016": {
+  "heroId": 102016,
+  "officialName": "SP祝融夫人",
+  "note": "q5 群-骑 SP",
+  "portrait": "/portraits/h102016.jpg",
+  "avatar": null
+ },
+ "h32": {
+  "heroId": 100032,
+  "officialName": "周姬",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/h32.jpg",
+  "avatar": "/portraits/h32_s.jpg"
+ },
+ "h792": {
+  "heroId": 100792,
+  "officialName": "马良",
+  "note": "q5 蜀-步 XP",
+  "portrait": "/portraits/h792.jpg",
+  "avatar": "/portraits/h792_s.jpg"
+ },
+ "h102011": {
+  "heroId": 102011,
+  "officialName": "SP蔡文姬",
+  "note": "q5 汉-步 SP",
+  "portrait": "/portraits/h102011.jpg",
+  "avatar": null
+ },
+ "h619": {
+  "heroId": 100619,
+  "officialName": "大乔",
+  "note": "q5 吴-步",
+  "portrait": "/portraits/h619.jpg",
+  "avatar": "/portraits/h619_s.jpg"
+ },
+ "h803": {
+  "heroId": 100803,
+  "officialName": "刘备",
+  "note": "q5 汉-步",
+  "portrait": "/portraits/h803.jpg",
+  "avatar": "/portraits/h803_s.jpg"
+ },
+ "h90": {
+  "heroId": 100090,
+  "officialName": "太史慈",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/taishici.jpg",
+  "avatar": "/portraits/taishici_s.jpg"
+ },
+ "h36": {
+  "heroId": 100036,
+  "officialName": "孙尚香",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/h36.jpg",
+  "avatar": "/portraits/h36_s.jpg"
+ },
+ "h358": {
+  "heroId": 100358,
+  "officialName": "张姬",
+  "note": "q5 蜀-弓",
+  "portrait": "/portraits/h358.jpg",
+  "avatar": "/portraits/h358_s.jpg"
+ },
+ "h74": {
+  "heroId": 100074,
+  "officialName": "姜维",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/h74.jpg",
+  "avatar": "/portraits/h74_s.jpg"
+ },
+ "h687": {
+  "heroId": 100687,
+  "officialName": "小乔",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/h687.jpg",
+  "avatar": "/portraits/h687_s.jpg"
+ },
+ "h786": {
+  "heroId": 100786,
+  "officialName": "卫子夫",
+  "note": "q5 汉-步",
+  "portrait": "/portraits/h786.jpg",
+  "avatar": "/portraits/h786_s.jpg"
+ },
+ "h29": {
+  "heroId": 100029,
+  "officialName": "张春华",
+  "note": "q5 魏-弓",
+  "portrait": "/portraits/h29.jpg",
+  "avatar": "/portraits/h29_s.jpg"
+ },
+ "h8": {
+  "heroId": 100008,
+  "officialName": "张角",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h8.jpg",
+  "avatar": "/portraits/h8_s.jpg"
+ },
+ "h562": {
+  "heroId": 100562,
+  "officialName": "张宝",
+  "note": "q5 群-弓 SP 赛季",
+  "portrait": "/portraits/h562.jpg",
+  "avatar": "/portraits/h562_s.jpg"
+ },
+ "h25": {
+  "heroId": 100025,
+  "officialName": "曹丕",
+  "note": "q5 魏-弓",
+  "portrait": "/portraits/h25.jpg",
+  "avatar": "/portraits/h25_s.jpg"
+ },
+ "h604": {
+  "heroId": 100604,
+  "officialName": "李儒",
+  "note": "q5 群-弓",
+  "portrait": "/portraits/h604.jpg",
+  "avatar": "/portraits/h604_s.jpg"
+ },
+ "h497": {
+  "heroId": 100497,
+  "officialName": "步皇后",
+  "note": "q5 吴-步 赛季",
+  "portrait": "/portraits/h497.jpg",
+  "avatar": "/portraits/h497_s.jpg"
+ },
+ "h672": {
+  "heroId": 100672,
+  "officialName": "曹植",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h672.jpg",
+  "avatar": "/portraits/h672_s.jpg"
+ },
+ "h693": {
+  "heroId": 100693,
+  "officialName": "王允",
+  "note": "q5 汉-弓",
+  "portrait": "/portraits/h693.jpg",
+  "avatar": "/portraits/h693_s.jpg"
+ },
+ "h706": {
+  "heroId": 100706,
+  "officialName": "王元姬",
+  "note": "q5 晋-弓",
+  "portrait": "/portraits/h706.jpg",
+  "avatar": "/portraits/h706_s.jpg"
+ },
+ "h676": {
+  "heroId": 100676,
+  "officialName": "王昭君",
+  "note": "q5 汉-骑",
+  "portrait": "/portraits/h676.jpg",
+  "avatar": "/portraits/h676_s.jpg"
+ },
+ "h28": {
+  "heroId": 100028,
+  "officialName": "王异",
+  "note": "q5 魏-弓",
+  "portrait": "/portraits/h28.jpg",
+  "avatar": "/portraits/h28_s.jpg"
+ },
+ "h494": {
+  "heroId": 100494,
+  "officialName": "祝融夫人",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h494.jpg",
+  "avatar": "/portraits/h494_s.jpg"
+ },
+ "h376": {
+  "heroId": 100376,
+  "officialName": "褒姒",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h376.jpg",
+  "avatar": "/portraits/h376_s.jpg"
+ },
+ "h770": {
+  "heroId": 100770,
+  "officialName": "许劭",
+  "note": "q5 汉-弓",
+  "portrait": "/portraits/h770.jpg",
+  "avatar": "/portraits/h770_s.jpg"
+ },
+ "h592": {
+  "heroId": 100592,
+  "officialName": "董白",
+  "note": "q5 群-弓",
+  "portrait": "/portraits/h592.jpg",
+  "avatar": "/portraits/h592_s.jpg"
+ },
+ "h337": {
+  "heroId": 100337,
+  "officialName": "貂蝉",
+  "note": "q5 群-步",
+  "portrait": "/portraits/h337.jpg",
+  "avatar": "/portraits/h337_s.jpg"
+ },
+ "h742": {
+  "heroId": 100742,
+  "officialName": "阴丽华",
+  "note": "q5 汉-弓",
+  "portrait": "/portraits/h742.jpg",
+  "avatar": "/portraits/h742_s.jpg"
+ },
+ "h655": {
+  "heroId": 100655,
+  "officialName": "郭皇后",
+  "note": "q5 魏-弓",
+  "portrait": "/portraits/h655.jpg",
+  "avatar": "/portraits/h655_s.jpg"
+ },
+ "h804": {
+  "heroId": 100804,
+  "officialName": "曹操",
+  "note": "q5 汉-骑",
+  "portrait": "/portraits/h42.jpg",
+  "avatar": "/portraits/h42_s.jpg"
+ },
+ "h20": {
+  "heroId": 100020,
+  "officialName": "黄月英",
+  "note": "q5 蜀-步",
+  "portrait": "/portraits/h20.jpg",
+  "avatar": "/portraits/h20_s.jpg"
+ },
+ "h19": {
+  "heroId": 100019,
+  "officialName": "马云禄",
+  "note": "q5 蜀-骑",
+  "portrait": "/portraits/h19.jpg",
+  "avatar": "/portraits/h19_s.jpg"
+ },
+ "h5": {
+  "heroId": 100005,
+  "officialName": "貂蝉",
+  "note": "q5 汉-弓",
+  "portrait": "/portraits/h5.jpg",
+  "avatar": "/portraits/h5_s.jpg"
+ },
+ "h603": {
+  "heroId": 100603,
+  "officialName": "卞夫人",
+  "note": "q5 魏-骑",
+  "portrait": "/portraits/h603.jpg",
+  "avatar": "/portraits/h603_s.jpg"
+ },
+ "h708": {
+  "heroId": 100708,
+  "officialName": "贾充",
+  "note": "q5 晋-步 XP",
+  "portrait": "/portraits/h708.jpg",
+  "avatar": "/portraits/h708_s.jpg"
+ },
+ "h15": {
+  "heroId": 100015,
+  "officialName": "甄洛",
+  "note": "q5 群-弓",
+  "portrait": "/portraits/h15.jpg",
+  "avatar": "/portraits/h15_s.jpg"
+ },
+ "h374": {
+  "heroId": 100374,
+  "officialName": "妺喜",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h374.jpg",
+  "avatar": "/portraits/h374_s.jpg"
+ },
+ "h4": {
+  "heroId": 100004,
+  "officialName": "蔡文姬",
+  "note": "q5 汉-骑",
+  "portrait": "/portraits/h4.jpg",
+  "avatar": "/portraits/h4_s.jpg"
+ },
+ "h690": {
+  "heroId": 100690,
+  "officialName": "西施",
+  "note": "q5 群-弓",
+  "portrait": "/portraits/h690.jpg",
+  "avatar": "/portraits/h690_s.jpg"
+ },
+ "h352": {
+  "heroId": 100352,
+  "officialName": "梁兴",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h352.jpg",
+  "avatar": "/portraits/h352_s.jpg"
+ },
+ "h354": {
+  "heroId": 100354,
+  "officialName": "司马徽",
+  "note": "q4 汉-步",
+  "portrait": "/portraits/h354.jpg",
+  "avatar": "/portraits/h354_s.jpg"
+ },
+ "h789": {
+  "heroId": 100789,
+  "officialName": "陆绩",
+  "note": "q5 吴-弓",
+  "portrait": "/portraits/h789.jpg",
+  "avatar": "/portraits/h789_s.jpg"
+ },
+ "h355": {
+  "heroId": 100355,
+  "officialName": "蔡夫人",
+  "note": "q4 汉-步",
+  "portrait": "/portraits/h355.jpg",
+  "avatar": "/portraits/h355_s.jpg"
+ },
+ "h378": {
+  "heroId": 100378,
+  "officialName": "伏寿",
+  "note": "q4 汉-弓",
+  "portrait": "/portraits/h378.jpg",
+  "avatar": "/portraits/h378_s.jpg"
+ },
+ "h379": {
+  "heroId": 100379,
+  "officialName": "杜氏",
+  "note": "q4 汉-步",
+  "portrait": "/portraits/h379.jpg",
+  "avatar": "/portraits/h379_s.jpg"
+ },
+ "h398": {
+  "heroId": 100398,
+  "officialName": "关兴＆张苞",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h398.jpg",
+  "avatar": "/portraits/h398_s.jpg"
+ },
+ "h102005": {
+  "heroId": 102005,
+  "officialName": "SP甄洛",
+  "note": "q5 群-弓 SP",
+  "portrait": "/portraits/h102005.jpg",
+  "avatar": null
+ },
+ "h359": {
+  "heroId": 100359,
+  "officialName": "袁姬",
+  "note": "q4 汉-弓 XP",
+  "portrait": "/portraits/h359.jpg",
+  "avatar": "/portraits/h359_s.jpg"
+ },
+ "h420": {
+  "heroId": 100420,
+  "officialName": "夏侯渊",
+  "note": "q4 魏-骑 赛季",
+  "portrait": "/portraits/h420.jpg",
+  "avatar": "/portraits/h420_s.jpg"
+ },
+ "h102017": {
+  "heroId": 102017,
+  "officialName": "SP周姬",
+  "note": "q5 吴-步 SP",
+  "portrait": "/portraits/h102017.jpg",
+  "avatar": null
+ },
+ "h426": {
+  "heroId": 100426,
+  "officialName": "凌统",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h426.jpg",
+  "avatar": "/portraits/h426_s.jpg"
+ },
+ "h841": {
+  "heroId": 100841,
+  "officialName": "刘秀",
+  "note": "q5 汉-骑",
+  "portrait": "/portraits/h841.jpg",
+  "avatar": "/portraits/h841_s.jpg"
+ },
+ "h414": {
+  "heroId": 100414,
+  "officialName": "少帝",
+  "note": "q3 汉-步",
+  "portrait": "/portraits/h414.jpg",
+  "avatar": "/portraits/h414_s.jpg"
+ },
+ "h421": {
+  "heroId": 100421,
+  "officialName": "徐晃",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h421.jpg",
+  "avatar": "/portraits/h421_s.jpg"
+ },
+ "h487": {
+  "heroId": 100487,
+  "officialName": "张鲁",
+  "note": "q4 群-弓",
+  "portrait": "/portraits/h487.jpg",
+  "avatar": "/portraits/h487_s.jpg"
+ },
+ "h439": {
+  "heroId": 100439,
+  "officialName": "黄盖",
+  "note": "q4 吴-步",
+  "portrait": "/portraits/h439.jpg",
+  "avatar": "/portraits/h439_s.jpg"
+ },
+ "h481": {
+  "heroId": 100481,
+  "officialName": "丁奉",
+  "note": "q4 吴-骑 赛季",
+  "portrait": "/portraits/h481.jpg",
+  "avatar": "/portraits/h481_s.jpg"
+ },
+ "h430": {
+  "heroId": 100430,
+  "officialName": "张宝",
+  "note": "q4 群-弓",
+  "portrait": "/portraits/h430.jpg",
+  "avatar": "/portraits/h430_s.jpg"
+ },
+ "h471": {
+  "heroId": 100471,
+  "officialName": "曹节",
+  "note": "q4 汉-骑",
+  "portrait": "/portraits/h471.jpg",
+  "avatar": "/portraits/h471_s.jpg"
+ },
+ "h489": {
+  "heroId": 100489,
+  "officialName": "孟优",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h489.jpg",
+  "avatar": "/portraits/h489_s.jpg"
+ },
+ "h492": {
+  "heroId": 100492,
+  "officialName": "阿会喃",
+  "note": "q3 群-步",
+  "portrait": "/portraits/h492.jpg",
+  "avatar": "/portraits/h492_s.jpg"
+ },
+ "h490": {
+  "heroId": 100490,
+  "officialName": "带来洞主",
+  "note": "q4 群-弓",
+  "portrait": "/portraits/h490.jpg",
+  "avatar": "/portraits/h490_s.jpg"
+ },
+ "h491": {
+  "heroId": 100491,
+  "officialName": "金环三结",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h491.jpg",
+  "avatar": "/portraits/h491_s.jpg"
+ },
+ "h493": {
+  "heroId": 100493,
+  "officialName": "董荼那",
+  "note": "q3 群-骑",
+  "portrait": "/portraits/h493.jpg",
+  "avatar": "/portraits/h493_s.jpg"
+ },
+ "h503": {
+  "heroId": 100503,
+  "officialName": "戏志才",
+  "note": "q4 魏-步 赛季",
+  "portrait": "/portraits/h503.jpg",
+  "avatar": "/portraits/h503_s.jpg"
+ },
+ "h502": {
+  "heroId": 100502,
+  "officialName": "曹植",
+  "note": "q4 魏-弓 赛季",
+  "portrait": "/portraits/h502.jpg",
+  "avatar": "/portraits/h502_s.jpg"
+ },
+ "h483": {
+  "heroId": 100483,
+  "officialName": "麴义",
+  "note": "q4 群-步 赛季",
+  "portrait": "/portraits/h483.jpg",
+  "avatar": "/portraits/h483_s.jpg"
+ },
+ "h484": {
+  "heroId": 100484,
+  "officialName": "公孙瓒",
+  "note": "q4 汉-骑 赛季",
+  "portrait": "/portraits/h484.jpg",
+  "avatar": "/portraits/h484_s.jpg"
+ },
+ "h482": {
+  "heroId": 100482,
+  "officialName": "韩遂",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h482.jpg",
+  "avatar": "/portraits/h482_s.jpg"
+ },
+ "h506": {
+  "heroId": 100506,
+  "officialName": "刘豹",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h506.jpg",
+  "avatar": "/portraits/h506_s.jpg"
+ },
+ "h507": {
+  "heroId": 100507,
+  "officialName": "楼班",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h507.jpg",
+  "avatar": "/portraits/h507_s.jpg"
+ },
+ "h508": {
+  "heroId": 100508,
+  "officialName": "严白虎",
+  "note": "q4 群-步 赛季",
+  "portrait": "/portraits/h508.jpg",
+  "avatar": "/portraits/h508_s.jpg"
+ },
+ "h500": {
+  "heroId": 100500,
+  "officialName": "审配",
+  "note": "q4 群-步 赛季",
+  "portrait": "/portraits/h500.jpg",
+  "avatar": "/portraits/h500_s.jpg"
+ },
+ "h499": {
+  "heroId": 100499,
+  "officialName": "蒯良＆蒯越",
+  "note": "q4 群-步 赛季",
+  "portrait": "/portraits/h499.jpg",
+  "avatar": "/portraits/h499_s.jpg"
+ },
+ "h501": {
+  "heroId": 100501,
+  "officialName": "陈到",
+  "note": "q4 蜀-步 赛季",
+  "portrait": "/portraits/h501.jpg",
+  "avatar": "/portraits/h501_s.jpg"
+ },
+ "h505": {
+  "heroId": 100505,
+  "officialName": "张昭",
+  "note": "q4 吴-弓 赛季",
+  "portrait": "/portraits/h505.jpg",
+  "avatar": "/portraits/h505_s.jpg"
+ },
+ "h504": {
+  "heroId": 100504,
+  "officialName": "潘璋",
+  "note": "q4 吴-步 赛季",
+  "portrait": "/portraits/h504.jpg",
+  "avatar": "/portraits/h504_s.jpg"
+ },
+ "h509": {
+  "heroId": 100509,
+  "officialName": "张让",
+  "note": "q3 汉-骑",
+  "portrait": "/portraits/h509.jpg",
+  "avatar": "/portraits/h509_s.jpg"
+ },
+ "h510": {
+  "heroId": 100510,
+  "officialName": "赵忠",
+  "note": "q3 汉-骑",
+  "portrait": "/portraits/h510.jpg",
+  "avatar": "/portraits/h510_s.jpg"
+ },
+ "h513": {
+  "heroId": 100513,
+  "officialName": "毕岚",
+  "note": "q3 汉-弓",
+  "portrait": "/portraits/h513.jpg",
+  "avatar": "/portraits/h513_s.jpg"
+ },
+ "h511": {
+  "heroId": 100511,
+  "officialName": "夏恽",
+  "note": "q3 汉-步",
+  "portrait": "/portraits/h511.jpg",
+  "avatar": "/portraits/h511_s.jpg"
+ },
+ "h512": {
+  "heroId": 100512,
+  "officialName": "郭胜",
+  "note": "q3 汉-步",
+  "portrait": "/portraits/h512.jpg",
+  "avatar": "/portraits/h512_s.jpg"
+ },
+ "h521": {
+  "heroId": 100521,
+  "officialName": "文聘",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h521.jpg",
+  "avatar": "/portraits/h521_s.jpg"
+ },
+ "h520": {
+  "heroId": 100520,
+  "officialName": "花鬘",
+  "note": "q4 群-弓",
+  "portrait": "/portraits/h520.jpg",
+  "avatar": "/portraits/h520_s.jpg"
+ },
+ "h515": {
+  "heroId": 100515,
+  "officialName": "高望",
+  "note": "q3 汉-骑",
+  "portrait": "/portraits/h515.jpg",
+  "avatar": "/portraits/h515_s.jpg"
+ },
+ "h514": {
+  "heroId": 100514,
+  "officialName": "段珪",
+  "note": "q3 汉-弓",
+  "portrait": "/portraits/h514.jpg",
+  "avatar": "/portraits/h514_s.jpg"
+ },
+ "h523": {
+  "heroId": 100523,
+  "officialName": "全琮",
+  "note": "q4 吴-步",
+  "portrait": "/portraits/h523.jpg",
+  "avatar": "/portraits/h523_s.jpg"
+ },
+ "h525": {
+  "heroId": 100525,
+  "officialName": "赵统＆赵广",
+  "note": "q4 蜀-骑",
+  "portrait": "/portraits/h525.jpg",
+  "avatar": "/portraits/h525_s.jpg"
+ },
+ "h529": {
+  "heroId": 100529,
+  "officialName": "步度根",
+  "note": "q4 群-骑 XP",
+  "portrait": "/portraits/h529.jpg",
+  "avatar": "/portraits/h529_s.jpg"
+ },
+ "h517": {
+  "heroId": 100517,
+  "officialName": "韩悝",
+  "note": "q3 汉-弓",
+  "portrait": "/portraits/h517.jpg",
+  "avatar": "/portraits/h517_s.jpg"
+ },
+ "h528": {
+  "heroId": 100528,
+  "officialName": "吾粲",
+  "note": "q4 吴-步 XP",
+  "portrait": "/portraits/h528.jpg",
+  "avatar": "/portraits/h528_s.jpg"
+ },
+ "h518": {
+  "heroId": 100518,
+  "officialName": "宋典",
+  "note": "q3 汉-步",
+  "portrait": "/portraits/h518.jpg",
+  "avatar": "/portraits/h518_s.jpg"
+ },
+ "h516": {
+  "heroId": 100516,
+  "officialName": "张恭",
+  "note": "q3 汉-步",
+  "portrait": "/portraits/h516.jpg",
+  "avatar": "/portraits/h516_s.jpg"
+ },
+ "h532": {
+  "heroId": 100532,
+  "officialName": "蜀三相",
+  "note": "q4 蜀-步 XP",
+  "portrait": "/portraits/h532.jpg",
+  "avatar": "/portraits/h532_s.jpg"
+ },
+ "h594": {
+  "heroId": 100594,
+  "officialName": "司马朗",
+  "note": "q3 魏-步",
+  "portrait": "/portraits/h594.jpg",
+  "avatar": "/portraits/h594_s.jpg"
+ },
+ "h597": {
+  "heroId": 100597,
+  "officialName": "司马恂",
+  "note": "q3 魏-骑",
+  "portrait": "/portraits/h597.jpg",
+  "avatar": "/portraits/h597_s.jpg"
+ },
+ "h596": {
+  "heroId": 100596,
+  "officialName": "司马馗",
+  "note": "q3 魏-弓",
+  "portrait": "/portraits/h596.jpg",
+  "avatar": "/portraits/h596_s.jpg"
+ },
+ "h598": {
+  "heroId": 100598,
+  "officialName": "司马进",
+  "note": "q3 魏-步",
+  "portrait": "/portraits/h598.jpg",
+  "avatar": "/portraits/h598_s.jpg"
+ },
+ "h600": {
+  "heroId": 100600,
+  "officialName": "司马敏",
+  "note": "q3 魏-骑",
+  "portrait": "/portraits/h600.jpg",
+  "avatar": "/portraits/h600_s.jpg"
+ },
+ "h527": {
+  "heroId": 100527,
+  "officialName": "诸葛瑾",
+  "note": "q4 吴-弓 XP",
+  "portrait": "/portraits/h527.jpg",
+  "avatar": "/portraits/h527_s.jpg"
+ },
+ "h595": {
+  "heroId": 100595,
+  "officialName": "司马孚",
+  "note": "q3 魏-弓",
+  "portrait": "/portraits/h595.jpg",
+  "avatar": "/portraits/h595_s.jpg"
+ },
+ "h635": {
+  "heroId": 100635,
+  "officialName": "丘力居",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h635.jpg",
+  "avatar": "/portraits/h635_s.jpg"
+ },
+ "h636": {
+  "heroId": 100636,
+  "officialName": "迷当大王",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h636.jpg",
+  "avatar": "/portraits/h636_s.jpg"
+ },
+ "h637": {
+  "heroId": 100637,
+  "officialName": "俄何烧戈",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h637.jpg",
+  "avatar": "/portraits/h637_s.jpg"
+ },
+ "h599": {
+  "heroId": 100599,
+  "officialName": "司马通",
+  "note": "q3 魏-弓",
+  "portrait": "/portraits/h599.jpg",
+  "avatar": "/portraits/h599_s.jpg"
+ },
+ "h639": {
+  "heroId": 100639,
+  "officialName": "彻里吉",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h639.jpg",
+  "avatar": "/portraits/h639_s.jpg"
+ },
+ "h530": {
+  "heroId": 100530,
+  "officialName": "刘表",
+  "note": "q4 汉-弓 XP",
+  "portrait": "/portraits/h530.jpg",
+  "avatar": "/portraits/h530_s.jpg"
+ },
+ "h638": {
+  "heroId": 100638,
+  "officialName": "越吉",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h638.jpg",
+  "avatar": "/portraits/h638_s.jpg"
+ },
+ "h640": {
+  "heroId": 100640,
+  "officialName": "朵思大王",
+  "note": "q4 群-弓",
+  "portrait": "/portraits/h640.jpg",
+  "avatar": "/portraits/h640_s.jpg"
+ },
+ "h643": {
+  "heroId": 100643,
+  "officialName": "文钦",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h643.jpg",
+  "avatar": "/portraits/h643_s.jpg"
+ },
+ "h644": {
+  "heroId": 100644,
+  "officialName": "王双",
+  "note": "q4 魏-步",
+  "portrait": "/portraits/h644.jpg",
+  "avatar": "/portraits/h644_s.jpg"
+ },
+ "h641": {
+  "heroId": 100641,
+  "officialName": "朱然",
+  "note": "q4 吴-步",
+  "portrait": "/portraits/h641.jpg",
+  "avatar": "/portraits/h641_s.jpg"
+ },
+ "h642": {
+  "heroId": 100642,
+  "officialName": "关索",
+  "note": "q4 蜀-骑",
+  "portrait": "/portraits/h642.jpg",
+  "avatar": "/portraits/h642_s.jpg"
+ },
+ "h570": {
+  "heroId": 100570,
+  "officialName": "何进",
+  "note": "q4 汉-骑",
+  "portrait": "/portraits/h570.jpg",
+  "avatar": "/portraits/h570_s.jpg"
+ },
+ "h531": {
+  "heroId": 100531,
+  "officialName": "于禁",
+  "note": "q4 魏-骑 XP",
+  "portrait": "/portraits/h531.jpg",
+  "avatar": "/portraits/h531_s.jpg"
+ },
+ "h694": {
+  "heroId": 100694,
+  "officialName": "张邈",
+  "note": "q4 汉-骑",
+  "portrait": "/portraits/h694.jpg",
+  "avatar": "/portraits/h694_s.jpg"
+ },
+ "h710": {
+  "heroId": 100710,
+  "officialName": "嵇康",
+  "note": "q4 魏-步",
+  "portrait": "/portraits/h710.jpg",
+  "avatar": "/portraits/h710_s.jpg"
+ },
+ "h696": {
+  "heroId": 100696,
+  "officialName": "孔融",
+  "note": "q4 汉-弓",
+  "portrait": "/portraits/h696.jpg",
+  "avatar": "/portraits/h696_s.jpg"
+ },
+ "h711": {
+  "heroId": 100711,
+  "officialName": "刘伶",
+  "note": "q4 晋-步",
+  "portrait": "/portraits/h711.jpg",
+  "avatar": "/portraits/h711_s.jpg"
+ },
+ "h712": {
+  "heroId": 100712,
+  "officialName": "阮籍",
+  "note": "q4 魏-步",
+  "portrait": "/portraits/h712.jpg",
+  "avatar": "/portraits/h712_s.jpg"
+ },
+ "h699": {
+  "heroId": 100699,
+  "officialName": "华歆",
+  "note": "q4 魏-弓",
+  "portrait": "/portraits/h699.jpg",
+  "avatar": "/portraits/h699_s.jpg"
+ },
+ "h695": {
+  "heroId": 100695,
+  "officialName": "刘岱",
+  "note": "q4 汉-骑",
+  "portrait": "/portraits/h695.jpg",
+  "avatar": "/portraits/h695_s.jpg"
+ },
+ "h698": {
+  "heroId": 100698,
+  "officialName": "简雍",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h698.jpg",
+  "avatar": "/portraits/h698_s.jpg"
+ },
+ "h713": {
+  "heroId": 100713,
+  "officialName": "山涛",
+  "note": "q4 晋-弓",
+  "portrait": "/portraits/h713.jpg",
+  "avatar": "/portraits/h713_s.jpg"
+ },
+ "h714": {
+  "heroId": 100714,
+  "officialName": "向秀",
+  "note": "q4 晋-步",
+  "portrait": "/portraits/h714.jpg",
+  "avatar": "/portraits/h714_s.jpg"
+ },
+ "h700": {
+  "heroId": 100700,
+  "officialName": "朱治",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h700.jpg",
+  "avatar": "/portraits/h700_s.jpg"
+ },
+ "h717": {
+  "heroId": 100717,
+  "officialName": "司马攸",
+  "note": "q4 晋-弓",
+  "portrait": "/portraits/h717.jpg",
+  "avatar": "/portraits/h717_s.jpg"
+ },
+ "h715": {
+  "heroId": 100715,
+  "officialName": "阮咸",
+  "note": "q4 晋-步",
+  "portrait": "/portraits/h715.jpg",
+  "avatar": "/portraits/h715_s.jpg"
+ },
+ "h718": {
+  "heroId": 100718,
+  "officialName": "文虎",
+  "note": "q4 晋-弓",
+  "portrait": "/portraits/h718.jpg",
+  "avatar": "/portraits/h718_s.jpg"
+ },
+ "h719": {
+  "heroId": 100719,
+  "officialName": "曹爽",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h719.jpg",
+  "avatar": "/portraits/h719_s.jpg"
+ },
+ "h716": {
+  "heroId": 100716,
+  "officialName": "王戎",
+  "note": "q4 晋-骑",
+  "portrait": "/portraits/h716.jpg",
+  "avatar": "/portraits/h716_s.jpg"
+ },
+ "h721": {
+  "heroId": 100721,
+  "officialName": "成济",
+  "note": "q3 晋-步",
+  "portrait": "/portraits/h721.jpg",
+  "avatar": "/portraits/h721_s.jpg"
+ },
+ "h722": {
+  "heroId": 100722,
+  "officialName": "冯紞",
+  "note": "q3 晋-弓",
+  "portrait": "/portraits/h722.jpg",
+  "avatar": "/portraits/h722_s.jpg"
+ },
+ "h697": {
+  "heroId": 100697,
+  "officialName": "陶谦",
+  "note": "q4 汉-弓",
+  "portrait": "/portraits/h697.jpg",
+  "avatar": "/portraits/h697_s.jpg"
+ },
+ "h724": {
+  "heroId": 100724,
+  "officialName": "王业",
+  "note": "q3 晋-弓",
+  "portrait": "/portraits/h724.jpg",
+  "avatar": "/portraits/h724_s.jpg"
+ },
+ "h723": {
+  "heroId": 100723,
+  "officialName": "田续",
+  "note": "q3 晋-骑",
+  "portrait": "/portraits/h723.jpg",
+  "avatar": "/portraits/h723_s.jpg"
+ },
+ "h745": {
+  "heroId": 100745,
+  "officialName": "曹豹",
+  "note": "q3 汉-弓",
+  "portrait": "/portraits/h745.jpg",
+  "avatar": "/portraits/h745_s.jpg"
+ },
+ "h746": {
+  "heroId": 100746,
+  "officialName": "郑泰",
+  "note": "q3 汉-步",
+  "portrait": "/portraits/h746.jpg",
+  "avatar": "/portraits/h746_s.jpg"
+ },
+ "h748": {
+  "heroId": 100748,
+  "officialName": "朱灵",
+  "note": "q3 魏-弓",
+  "portrait": "/portraits/h748.jpg",
+  "avatar": "/portraits/h748_s.jpg"
+ },
+ "h749": {
+  "heroId": 100749,
+  "officialName": "牛金",
+  "note": "q3 魏-骑",
+  "portrait": "/portraits/h749.jpg",
+  "avatar": "/portraits/h749_s.jpg"
+ },
+ "h747": {
+  "heroId": 100747,
+  "officialName": "杨彪",
+  "note": "q3 汉-骑",
+  "portrait": "/portraits/h747.jpg",
+  "avatar": "/portraits/h747_s.jpg"
+ },
+ "h750": {
+  "heroId": 100750,
+  "officialName": "孙静",
+  "note": "q3 吴-弓",
+  "portrait": "/portraits/h750.jpg",
+  "avatar": "/portraits/h750_s.jpg"
+ },
+ "h751": {
+  "heroId": 100751,
+  "officialName": "吕范",
+  "note": "q3 吴-弓",
+  "portrait": "/portraits/h751.jpg",
+  "avatar": "/portraits/h751_s.jpg"
+ },
+ "h752": {
+  "heroId": 100752,
+  "officialName": "孙瑜",
+  "note": "q3 吴-弓",
+  "portrait": "/portraits/h752.jpg",
+  "avatar": "/portraits/h752_s.jpg"
+ },
+ "h754": {
+  "heroId": 100754,
+  "officialName": "贺齐",
+  "note": "q3 吴-步",
+  "portrait": "/portraits/h754.jpg",
+  "avatar": "/portraits/h754_s.jpg"
+ },
+ "h755": {
+  "heroId": 100755,
+  "officialName": "程远志",
+  "note": "q3 群-步",
+  "portrait": "/portraits/h755.jpg",
+  "avatar": "/portraits/h755_s.jpg"
+ },
+ "h756": {
+  "heroId": 100756,
+  "officialName": "裴元绍",
+  "note": "q3 群-骑",
+  "portrait": "/portraits/h756.jpg",
+  "avatar": "/portraits/h756_s.jpg"
+ },
+ "h753": {
+  "heroId": 100753,
+  "officialName": "骆统",
+  "note": "q3 吴-弓",
+  "portrait": "/portraits/h753.jpg",
+  "avatar": "/portraits/h753_s.jpg"
+ },
+ "h757": {
+  "heroId": 100757,
+  "officialName": "马元义",
+  "note": "q3 群-弓",
+  "portrait": "/portraits/h757.jpg",
+  "avatar": "/portraits/h757_s.jpg"
+ },
+ "h744": {
+  "heroId": 100744,
+  "officialName": "王子服",
+  "note": "q3 汉-步",
+  "portraitFromId": 100280,
+  "portrait": "/portraits/h744.jpg",
+  "avatar": "/portraits/h744_s.jpg"
+ },
+ "h763": {
+  "heroId": 100763,
+  "officialName": "荣晦",
+  "note": "q3 晋-步",
+  "portrait": "/portraits/h763.jpg",
+  "avatar": "/portraits/h763_s.jpg"
+ },
+ "h765": {
+  "heroId": 100765,
+  "officialName": "黄皓",
+  "note": "q3 蜀-骑",
+  "portrait": "/portraits/h765.jpg",
+  "avatar": "/portraits/h765_s.jpg"
+ },
+ "h764": {
+  "heroId": 100764,
+  "officialName": "王衍",
+  "note": "q3 晋-弓",
+  "portrait": "/portraits/h764.jpg",
+  "avatar": "/portraits/h764_s.jpg"
+ },
+ "h758": {
+  "heroId": 100758,
+  "officialName": "波才",
+  "note": "q3 群-骑",
+  "portrait": "/portraits/h758.jpg",
+  "avatar": "/portraits/h758_s.jpg"
+ },
+ "h766": {
+  "heroId": 100766,
+  "officialName": "麋芳",
+  "note": "q3 蜀-步",
+  "portrait": "/portraits/h766.jpg",
+  "avatar": "/portraits/h766_s.jpg"
+ },
+ "h768": {
+  "heroId": 100768,
+  "officialName": "廖立",
+  "note": "q3 蜀-骑",
+  "portrait": "/portraits/h768.jpg",
+  "avatar": "/portraits/h768_s.jpg"
+ },
+ "h767": {
+  "heroId": 100767,
+  "officialName": "士仁",
+  "note": "q3 蜀-骑",
+  "portrait": "/portraits/h767.jpg",
+  "avatar": "/portraits/h767_s.jpg"
+ },
+ "h772": {
+  "heroId": 100772,
+  "officialName": "许攸",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h772.jpg",
+  "avatar": "/portraits/h772_s.jpg"
+ },
+ "h759": {
+  "heroId": 100759,
+  "officialName": "邓茂",
+  "note": "q3 群-步",
+  "portrait": "/portraits/h759.jpg",
+  "avatar": "/portraits/h759_s.jpg"
+ },
+ "h762": {
+  "heroId": 100762,
+  "officialName": "郭图",
+  "note": "q3 群-弓",
+  "portrait": "/portraits/h762.jpg",
+  "avatar": "/portraits/h762_s.jpg"
+ },
+ "h1": {
+  "heroId": 100001,
+  "officialName": "献帝",
+  "note": "q4 汉-弓",
+  "portrait": "/portraits/h1.jpg",
+  "avatar": "/portraits/h1_s.jpg"
+ },
+ "h761": {
+  "heroId": 100761,
+  "officialName": "许攸",
+  "note": "q3 群-弓",
+  "portrait": "/portraits/h761.jpg",
+  "avatar": "/portraits/h761_s.jpg"
+ },
+ "h10": {
+  "heroId": 100010,
+  "officialName": "吕布",
+  "note": "q5 群-骑",
+  "portrait": "/portraits/h10.jpg",
+  "avatar": "/portraits/h10_s.jpg"
+ },
+ "h38": {
+  "heroId": 100038,
+  "officialName": "王美人",
+  "note": "q4 汉-骑",
+  "portrait": "/portraits/h38.jpg",
+  "avatar": "/portraits/h38_s.jpg"
+ },
+ "h39": {
+  "heroId": 100039,
+  "officialName": "皇甫嵩",
+  "note": "q4 汉-骑",
+  "portrait": "/portraits/h39.jpg",
+  "avatar": "/portraits/h39_s.jpg"
+ },
+ "h40": {
+  "heroId": 100040,
+  "officialName": "朱儁",
+  "note": "q4 汉-弓",
+  "portrait": "/portraits/h40.jpg",
+  "avatar": "/portraits/h40_s.jpg"
+ },
+ "h41": {
+  "heroId": 100041,
+  "officialName": "张奂",
+  "note": "q4 汉-步",
+  "portrait": "/portraits/h41.jpg",
+  "avatar": "/portraits/h41_s.jpg"
+ },
+ "h43": {
+  "heroId": 100043,
+  "officialName": "孙坚",
+  "note": "q4 汉-骑",
+  "portrait": "/portraits/h43.jpg",
+  "avatar": "/portraits/h43_s.jpg"
+ },
+ "h102007": {
+  "heroId": 102007,
+  "officialName": "典韦",
+  "note": "q4 魏-步 SP 赛季",
+  "portrait": "/portraits/h102007.jpg",
+  "avatar": "/portraits/h102007_s.jpg"
+ },
+ "h102006": {
+  "heroId": 102006,
+  "officialName": "关平",
+  "note": "q4 蜀-弓 SP 赛季",
+  "portrait": "/portraits/h102006.jpg",
+  "avatar": "/portraits/h102006_s.jpg"
+ },
+ "h44": {
+  "heroId": 100044,
+  "officialName": "刘备",
+  "note": "q4 汉-步",
+  "portrait": "/portraits/h44.jpg",
+  "avatar": "/portraits/h44_s.jpg"
+ },
+ "h102008": {
+  "heroId": 102008,
+  "officialName": "吴夫人",
+  "note": "q4 吴-骑 SP 赛季",
+  "portrait": "/portraits/h102008.jpg",
+  "avatar": "/portraits/h102008_s.jpg"
+ },
+ "h45": {
+  "heroId": 100045,
+  "officialName": "鲍信",
+  "note": "q4 汉-弓",
+  "portrait": "/portraits/h45.jpg",
+  "avatar": "/portraits/h45_s.jpg"
+ },
+ "h760": {
+  "heroId": 100760,
+  "officialName": "曹昂",
+  "note": "q3 魏-骑",
+  "portraitFromId": 100208,
+  "portrait": "/portraits/h760.jpg",
+  "avatar": "/portraits/h760_s.jpg"
+ },
+ "h47": {
+  "heroId": 100047,
+  "officialName": "严氏",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h47.jpg",
+  "avatar": "/portraits/h47_s.jpg"
+ },
+ "h49": {
+  "heroId": 100049,
+  "officialName": "华雄",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h49.jpg",
+  "avatar": "/portraits/h49_s.jpg"
+ },
+ "h48": {
+  "heroId": 100048,
+  "officialName": "邹氏",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h48.jpg",
+  "avatar": "/portraits/h48_s.jpg"
+ },
+ "h46": {
+  "heroId": 100046,
+  "officialName": "董姬",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h46.jpg",
+  "avatar": "/portraits/h46_s.jpg"
+ },
+ "h50": {
+  "heroId": 100050,
+  "officialName": "张辽",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h50.jpg",
+  "avatar": "/portraits/h50_s.jpg"
+ },
+ "h102010": {
+  "heroId": 102010,
+  "officialName": "袁术",
+  "note": "q4 群-步 SP 赛季",
+  "portrait": "/portraits/h102010.jpg",
+  "avatar": "/portraits/h102010_s.jpg"
+ },
+ "h102009": {
+  "heroId": 102009,
+  "officialName": "张奂",
+  "note": "q4 汉-步 SP 赛季",
+  "portrait": "/portraits/h102009.jpg",
+  "avatar": "/portraits/h102009_s.jpg"
+ },
+ "h53": {
+  "heroId": 100053,
+  "officialName": "徐荣",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h53.jpg",
+  "avatar": "/portraits/h53_s.jpg"
+ },
+ "h51": {
+  "heroId": 100051,
+  "officialName": "张梁",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h51.jpg",
+  "avatar": "/portraits/h51_s.jpg"
+ },
+ "h54": {
+  "heroId": 100054,
+  "officialName": "张曼成",
+  "note": "q3 群-步",
+  "portrait": "/portraits/h54.jpg",
+  "avatar": "/portraits/h54_s.jpg"
+ },
+ "h52": {
+  "heroId": 100052,
+  "officialName": "管亥",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h52.jpg",
+  "avatar": "/portraits/h52_s.jpg"
+ },
+ "h58": {
+  "heroId": 100058,
+  "officialName": "颜良",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h58.jpg",
+  "avatar": "/portraits/h58_s.jpg"
+ },
+ "h57": {
+  "heroId": 100057,
+  "officialName": "田丰",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h57.jpg",
+  "avatar": "/portraits/h57_s.jpg"
+ },
+ "h59": {
+  "heroId": 100059,
+  "officialName": "文丑",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h59.jpg",
+  "avatar": "/portraits/h59_s.jpg"
+ },
+ "h63": {
+  "heroId": 100063,
+  "officialName": "甘皇后",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h63.jpg",
+  "avatar": "/portraits/h63_s.jpg"
+ },
+ "h62": {
+  "heroId": 100062,
+  "officialName": "马腾",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h62.jpg",
+  "avatar": "/portraits/h62_s.jpg"
+ },
+ "h60": {
+  "heroId": 100060,
+  "officialName": "吕姬",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h60.jpg",
+  "avatar": "/portraits/h60_s.jpg"
+ },
+ "h65": {
+  "heroId": 100065,
+  "officialName": "关羽",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h65.jpg",
+  "avatar": "/portraits/h65_s.jpg"
+ },
+ "h66": {
+  "heroId": 100066,
+  "officialName": "魏延",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h66.jpg",
+  "avatar": "/portraits/h66_s.jpg"
+ },
+ "h64": {
+  "heroId": 100064,
+  "officialName": "麋夫人",
+  "note": "q4 蜀-弓",
+  "portrait": "/portraits/h64.jpg",
+  "avatar": "/portraits/h64_s.jpg"
+ },
+ "h68": {
+  "heroId": 100068,
+  "officialName": "张飞",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h68.jpg",
+  "avatar": "/portraits/h68_s.jpg"
+ },
+ "h67": {
+  "heroId": 100067,
+  "officialName": "徐庶",
+  "note": "q4 蜀-骑",
+  "portrait": "/portraits/h67.jpg",
+  "avatar": "/portraits/h67_s.jpg"
+ },
+ "h77": {
+  "heroId": 100077,
+  "officialName": "丁夫人",
+  "note": "q4 魏-步",
+  "portrait": "/portraits/h77.jpg",
+  "avatar": "/portraits/h77_s.jpg"
+ },
+ "h71": {
+  "heroId": 100071,
+  "officialName": "马姬",
+  "note": "q4 蜀-骑 赛季",
+  "portrait": "/portraits/h71.jpg",
+  "avatar": "/portraits/h71_s.jpg"
+ },
+ "h76": {
+  "heroId": 100076,
+  "officialName": "卞夫人",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h76.jpg",
+  "avatar": "/portraits/h76_s.jpg"
+ },
+ "h79": {
+  "heroId": 100079,
+  "officialName": "夏侯惇",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h79.jpg",
+  "avatar": "/portraits/h79_s.jpg"
+ },
+ "h78": {
+  "heroId": 100078,
+  "officialName": "郭嘉",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h78.jpg",
+  "avatar": "/portraits/h78_s.jpg"
+ },
+ "h81": {
+  "heroId": 100081,
+  "officialName": "典韦",
+  "note": "q4 魏-步",
+  "portrait": "/portraits/h81.jpg",
+  "avatar": "/portraits/h81_s.jpg"
+ },
+ "h69": {
+  "heroId": 100069,
+  "officialName": "庞统",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h69.jpg",
+  "avatar": "/portraits/h69_s.jpg"
+ },
+ "h86": {
+  "heroId": 100086,
+  "officialName": "周泰",
+  "note": "q4 吴-步",
+  "portrait": "/portraits/h86.jpg",
+  "avatar": "/portraits/h86_s.jpg"
+ },
+ "h87": {
+  "heroId": 100087,
+  "officialName": "徐盛",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h87.jpg",
+  "avatar": "/portraits/h87_s.jpg"
+ },
+ "h84": {
+  "heroId": 100084,
+  "officialName": "庞德",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h84.jpg",
+  "avatar": "/portraits/h84_s.jpg"
+ },
+ "h85": {
+  "heroId": 100085,
+  "officialName": "曹仁",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h85.jpg",
+  "avatar": "/portraits/h85_s.jpg"
+ },
+ "h88": {
+  "heroId": 100088,
+  "officialName": "孙坚",
+  "note": "q4 吴-骑",
+  "portrait": "/portraits/h88.jpg",
+  "avatar": "/portraits/h88_s.jpg"
+ },
+ "h91": {
+  "heroId": 100091,
+  "officialName": "吴夫人",
+  "note": "q4 吴-骑",
+  "portrait": "/portraits/h91.jpg",
+  "avatar": "/portraits/h91_s.jpg"
+ },
+ "h89": {
+  "heroId": 100089,
+  "officialName": "孙策",
+  "note": "q4 吴-骑",
+  "portrait": "/portraits/h89.jpg",
+  "avatar": "/portraits/h89_s.jpg"
+ },
+ "h92": {
+  "heroId": 100092,
+  "officialName": "陆逊",
+  "note": "q4 吴-步",
+  "portrait": "/portraits/h92.jpg",
+  "avatar": "/portraits/h92_s.jpg"
+ },
+ "h94": {
+  "heroId": 100094,
+  "officialName": "小乔",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h94.jpg",
+  "avatar": "/portraits/h94_s.jpg"
+ },
+ "h95": {
+  "heroId": 100095,
+  "officialName": "大乔",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h95.jpg",
+  "avatar": "/portraits/h95_s.jpg"
+ },
+ "h102": {
+  "heroId": 100102,
+  "officialName": "王烈",
+  "note": "q3 汉-步",
+  "portrait": "/portraits/h102.jpg",
+  "avatar": "/portraits/h102_s.jpg"
+ },
+ "h93": {
+  "heroId": 100093,
+  "officialName": "徐夫人",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h93.jpg",
+  "avatar": "/portraits/h93_s.jpg"
+ },
+ "h104": {
+  "heroId": 100104,
+  "officialName": "刘虞",
+  "note": "q3 汉-骑",
+  "portrait": "/portraits/h104.jpg",
+  "avatar": "/portraits/h104_s.jpg"
+ },
+ "h113": {
+  "heroId": 100113,
+  "officialName": "李肃",
+  "note": "q3 群-弓",
+  "portrait": "/portraits/h113.jpg",
+  "avatar": "/portraits/h113_s.jpg"
+ },
+ "h116": {
+  "heroId": 100116,
+  "officialName": "袁术",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h116.jpg",
+  "avatar": "/portraits/h116_s.jpg"
+ },
+ "h111": {
+  "heroId": 100111,
+  "officialName": "周仓",
+  "note": "q3 群-步",
+  "portrait": "/portraits/h111.jpg",
+  "avatar": "/portraits/h111_s.jpg"
+ },
+ "h115": {
+  "heroId": 100115,
+  "officialName": "高顺",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h115.jpg",
+  "avatar": "/portraits/h115_s.jpg"
+ },
+ "h119": {
+  "heroId": 100119,
+  "officialName": "高览",
+  "note": "q3 群-步",
+  "portrait": "/portraits/h119.jpg",
+  "avatar": "/portraits/h119_s.jpg"
+ },
+ "h110": {
+  "heroId": 100110,
+  "officialName": "李儒",
+  "note": "q4 群-弓",
+  "portrait": "/portraits/h110.jpg",
+  "avatar": "/portraits/h110_s.jpg"
+ },
+ "h126": {
+  "heroId": 100126,
+  "officialName": "祢衡",
+  "note": "q3 群-步",
+  "portrait": "/portraits/h126.jpg",
+  "avatar": "/portraits/h126_s.jpg"
+ },
+ "h129": {
+  "heroId": 100129,
+  "officialName": "关平",
+  "note": "q4 蜀-弓",
+  "portrait": "/portraits/h129.jpg",
+  "avatar": "/portraits/h129_s.jpg"
+ },
+ "h123": {
+  "heroId": 100123,
+  "officialName": "张郃",
+  "note": "q4 群-步",
+  "portrait": "/portraits/h123.jpg",
+  "avatar": "/portraits/h123_s.jpg"
+ },
+ "h136": {
+  "heroId": 100136,
+  "officialName": "吴兰",
+  "note": "q3 蜀-骑",
+  "portrait": "/portraits/h136.jpg",
+  "avatar": "/portraits/h136_s.jpg"
+ },
+ "h134": {
+  "heroId": 100134,
+  "officialName": "严颜",
+  "note": "q4 蜀-弓",
+  "portrait": "/portraits/h134.jpg",
+  "avatar": "/portraits/h134_s.jpg"
+ },
+ "h137": {
+  "heroId": 100137,
+  "officialName": "雷铜",
+  "note": "q3 蜀-步",
+  "portrait": "/portraits/h137.jpg",
+  "avatar": "/portraits/h137_s.jpg"
+ },
+ "h131": {
+  "heroId": 100131,
+  "officialName": "赵云",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h131.jpg",
+  "avatar": "/portraits/h131_s.jpg"
+ },
+ "h139": {
+  "heroId": 100139,
+  "officialName": "马岱",
+  "note": "q4 蜀-骑",
+  "portrait": "/portraits/h139.jpg",
+  "avatar": "/portraits/h139_s.jpg"
+ },
+ "h145": {
+  "heroId": 100145,
+  "officialName": "夏侯渊",
+  "note": "q4 魏-弓",
+  "portrait": "/portraits/h145.jpg",
+  "avatar": "/portraits/h145_s.jpg"
+ },
+ "h140": {
+  "heroId": 100140,
+  "officialName": "马超",
+  "note": "q4 蜀-骑",
+  "portrait": "/portraits/h140.jpg",
+  "avatar": "/portraits/h140_s.jpg"
+ },
+ "h146": {
+  "heroId": 100146,
+  "officialName": "邓忠",
+  "note": "q3 魏-步",
+  "portrait": "/portraits/h146.jpg",
+  "avatar": "/portraits/h146_s.jpg"
+ },
+ "h149": {
+  "heroId": 100149,
+  "officialName": "程昱",
+  "note": "q4 魏-步",
+  "portrait": "/portraits/h149.jpg",
+  "avatar": "/portraits/h149_s.jpg"
+ },
+ "h150": {
+  "heroId": 100150,
+  "officialName": "荀攸",
+  "note": "q4 魏-步",
+  "portrait": "/portraits/h150.jpg",
+  "avatar": "/portraits/h150_s.jpg"
+ },
+ "h148": {
+  "heroId": 100148,
+  "officialName": "曹彰",
+  "note": "q4 魏-骑",
+  "portrait": "/portraits/h148.jpg",
+  "avatar": "/portraits/h148_s.jpg"
+ },
+ "h147": {
+  "heroId": 100147,
+  "officialName": "曹洪",
+  "note": "q3 魏-骑",
+  "portrait": "/portraits/h147.jpg",
+  "avatar": "/portraits/h147_s.jpg"
+ },
+ "h157": {
+  "heroId": 100157,
+  "officialName": "甘宁",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h157.jpg",
+  "avatar": "/portraits/h157_s.jpg"
+ },
+ "h159": {
+  "heroId": 100159,
+  "officialName": "蒋钦",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h159.jpg",
+  "avatar": "/portraits/h159_s.jpg"
+ },
+ "h156": {
+  "heroId": 100156,
+  "officialName": "韩当",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h156.jpg",
+  "avatar": "/portraits/h156_s.jpg"
+ },
+ "h158": {
+  "heroId": 100158,
+  "officialName": "黄盖",
+  "note": "q3 吴-步",
+  "portrait": "/portraits/h158.jpg",
+  "avatar": "/portraits/h158_s.jpg"
+ },
+ "h163": {
+  "heroId": 100163,
+  "officialName": "鲁肃",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h163.jpg",
+  "avatar": "/portraits/h163_s.jpg"
+ },
+ "h228": {
+  "heroId": 100228,
+  "officialName": "李通",
+  "note": "q3 魏-骑",
+  "portrait": "/portraits/h228.jpg",
+  "avatar": "/portraits/h228_s.jpg"
+ },
+ "h162": {
+  "heroId": 100162,
+  "officialName": "程普",
+  "note": "q4 吴-骑",
+  "portrait": "/portraits/h162.jpg",
+  "avatar": "/portraits/h162_s.jpg"
+ },
+ "h241": {
+  "heroId": 100241,
+  "officialName": "宋谦",
+  "note": "q3 吴-步",
+  "portrait": "/portraits/h241.jpg",
+  "avatar": "/portraits/h241_s.jpg"
+ },
+ "h268": {
+  "heroId": 100268,
+  "officialName": "张绣",
+  "note": "q4 群-骑",
+  "portrait": "/portraits/h268.jpg",
+  "avatar": "/portraits/h268_s.jpg"
+ },
+ "h245": {
+  "heroId": 100245,
+  "officialName": "董袭",
+  "note": "q4 吴-步",
+  "portrait": "/portraits/h245.jpg",
+  "avatar": "/portraits/h245_s.jpg"
+ },
+ "h243": {
+  "heroId": 100243,
+  "officialName": "孙桓",
+  "note": "q4 吴-弓",
+  "portrait": "/portraits/h243.jpg",
+  "avatar": "/portraits/h243_s.jpg"
+ },
+ "h265": {
+  "heroId": 100265,
+  "officialName": "侯成",
+  "note": "q3 群-骑",
+  "portrait": "/portraits/h265.jpg",
+  "avatar": "/portraits/h265_s.jpg"
+ },
+ "h269": {
+  "heroId": 100269,
+  "officialName": "魏续",
+  "note": "q3 群-弓",
+  "portrait": "/portraits/h269.jpg",
+  "avatar": "/portraits/h269_s.jpg"
+ },
+ "h285": {
+  "heroId": 100285,
+  "officialName": "刘焉",
+  "note": "q3 汉-步",
+  "portrait": "/portraits/h285.jpg",
+  "avatar": "/portraits/h285_s.jpg"
+ },
+ "h314": {
+  "heroId": 100314,
+  "officialName": "辛宪英",
+  "note": "q4 魏-步 XP",
+  "portrait": "/portraits/h314.jpg",
+  "avatar": "/portraits/h314_s.jpg"
+ },
+ "h271": {
+  "heroId": 100271,
+  "officialName": "袁氏兄弟",
+  "note": "q3 群-骑",
+  "portrait": "/portraits/h271.jpg",
+  "avatar": "/portraits/h271_s.jpg"
+ },
+ "h334": {
+  "heroId": 100334,
+  "officialName": "黄权",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h334.jpg",
+  "avatar": "/portraits/h334_s.jpg"
+ },
+ "h338": {
+  "heroId": 100338,
+  "officialName": "宋宪",
+  "note": "q3 群-骑",
+  "portrait": "/portraits/h338.jpg",
+  "avatar": "/portraits/h338_s.jpg"
+ },
+ "h329": {
+  "heroId": 100329,
+  "officialName": "敬哀皇后",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h329.jpg",
+  "avatar": "/portraits/h329_s.jpg"
+ },
+ "h331": {
+  "heroId": 100331,
+  "officialName": "霍弋",
+  "note": "q4 蜀-步",
+  "portrait": "/portraits/h331.jpg",
+  "avatar": "/portraits/h331_s.jpg"
+ },
+ "h340": {
+  "heroId": 100340,
+  "officialName": "于吉",
+  "note": "q4 群-弓",
+  "portrait": "/portraits/h340.jpg",
+  "avatar": "/portraits/h340_s.jpg"
+ },
+ "h326": {
+  "heroId": 100326,
+  "officialName": "夏侯月姬",
+  "note": "q4 蜀-骑",
+  "portrait": "/portraits/h326.jpg",
+  "avatar": "/portraits/h326_s.jpg"
+ },
+ "h342": {
+  "heroId": 100342,
+  "officialName": "张横",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h342.jpg",
+  "avatar": "/portraits/h342_s.jpg"
+ },
+ "h343": {
+  "heroId": 100343,
+  "officialName": "李堪",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h343.jpg",
+  "avatar": "/portraits/h343_s.jpg"
+ },
+ "h345": {
+  "heroId": 100345,
+  "officialName": "杨秋",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h345.jpg",
+  "avatar": "/portraits/h345_s.jpg"
+ },
+ "h344": {
+  "heroId": 100344,
+  "officialName": "马玩",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h344.jpg",
+  "avatar": "/portraits/h344_s.jpg"
+ },
+ "h351": {
+  "heroId": 100351,
+  "officialName": "张任",
+  "note": "q4 群-弓",
+  "portrait": "/portraits/h351.jpg",
+  "avatar": "/portraits/h351_s.jpg"
+ },
+ "h348": {
+  "heroId": 100348,
+  "officialName": "成宜",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h348.jpg",
+  "avatar": "/portraits/h348_s.jpg"
+ },
+ "h346": {
+  "heroId": 100346,
+  "officialName": "侯选",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h346.jpg",
+  "avatar": "/portraits/h346_s.jpg"
+ },
+ "h100042": {
+  "heroId": 100042,
+  "officialName": "曹操",
+  "note": "q4 汉-骑",
+  "portrait": "/portraits/h100042.jpg",
+  "avatar": "/portraits/h100042_s.jpg"
+ },
+ "h347": {
+  "heroId": 100347,
+  "officialName": "程银",
+  "note": "q4 群-骑 赛季",
+  "portrait": "/portraits/h347.jpg",
+  "avatar": "/portraits/h347_s.jpg"
+ }
+}

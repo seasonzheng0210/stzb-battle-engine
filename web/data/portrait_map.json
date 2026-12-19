@@ -1,0 +1,3621 @@
+{
+  "h2": {
+    "iconId": 100002,
+    "heroId": 100002,
+    "officialName": "十常侍",
+    "isSpCard": false,
+    "altIds": [
+      130002
+    ],
+    "altIcons": [
+      100002
+    ],
+    "note": "q5 汉-弓"
+  },
+  "h653": {
+    "iconId": 100653,
+    "heroId": 100653,
+    "officialName": "关兴＆张苞",
+    "isSpCard": false,
+    "note": "q5 蜀-步 XP"
+  },
+  "h495": {
+    "iconId": 100495,
+    "heroId": 100495,
+    "officialName": "颜良＆文丑",
+    "isSpCard": false,
+    "altIds": [
+      130495
+    ],
+    "altIcons": [
+      100495
+    ],
+    "note": "q5 群-骑 赛季"
+  },
+  "h102001": {
+    "iconId": 102001,
+    "heroId": 102001,
+    "officialName": "SP赵云",
+    "isSpCard": true,
+    "note": "q5 蜀-步 SP"
+  },
+  "h784": {
+    "iconId": 100784,
+    "heroId": 100784,
+    "officialName": "周瑜",
+    "isSpCard": false,
+    "note": "q5 吴-步 XP"
+  },
+  "h808": {
+    "iconId": 100808,
+    "heroId": 100808,
+    "officialName": "孙权",
+    "isSpCard": false,
+    "note": "q5 吴-弓 XP"
+  },
+  "h519": {
+    "iconId": 100519,
+    "heroId": 100519,
+    "officialName": "兀突骨",
+    "isSpCard": false,
+    "altIds": [
+      130519
+    ],
+    "altIcons": [
+      100519
+    ],
+    "note": "q5 群-步"
+  },
+  "h16": {
+    "iconId": 100016,
+    "heroId": 100016,
+    "officialName": "刘备",
+    "isSpCard": false,
+    "altIds": [
+      130016
+    ],
+    "altIcons": [
+      100016
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h647": {
+    "iconId": 100647,
+    "heroId": 100647,
+    "officialName": "华雄",
+    "isSpCard": false,
+    "altIds": [
+      130647
+    ],
+    "altIcons": [
+      100647
+    ],
+    "note": "q5 群-骑"
+  },
+  "h807": {
+    "iconId": 100807,
+    "heroId": 100807,
+    "officialName": "司马懿",
+    "isSpCard": false,
+    "altIds": [
+      130807
+    ],
+    "altIcons": [
+      100807
+    ],
+    "note": "q5 晋-步 XP"
+  },
+  "h703": {
+    "iconId": 100703,
+    "heroId": 100703,
+    "officialName": "司马炎",
+    "isSpCard": false,
+    "altIds": [
+      130703
+    ],
+    "altIcons": [
+      100703
+    ],
+    "note": "q5 晋-步"
+  },
+  "h3": {
+    "iconId": 100003,
+    "heroId": 100003,
+    "officialName": "吕布",
+    "isSpCard": false,
+    "altIds": [
+      130003
+    ],
+    "altIcons": [
+      100003
+    ],
+    "note": "q5 汉-骑"
+  },
+  "h479": {
+    "iconId": 100479,
+    "heroId": 100479,
+    "officialName": "吕布",
+    "isSpCard": false,
+    "altIds": [
+      130479
+    ],
+    "altIcons": [
+      100479
+    ],
+    "note": "q5 群-弓 赛季"
+  },
+  "h35": {
+    "iconId": 100035,
+    "heroId": 100035,
+    "officialName": "吕蒙",
+    "isSpCard": false,
+    "altIds": [
+      130035
+    ],
+    "altIcons": [
+      100035
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h33": {
+    "iconId": 100033,
+    "heroId": 100033,
+    "officialName": "孙坚",
+    "isSpCard": false,
+    "altIds": [
+      130033
+    ],
+    "altIcons": [
+      100033
+    ],
+    "note": "q5 吴-步"
+  },
+  "h424": {
+    "iconId": 100424,
+    "heroId": 100424,
+    "officialName": "小乔＆大乔",
+    "isSpCard": false,
+    "altIds": [
+      130424
+    ],
+    "altIcons": [
+      100424
+    ],
+    "note": "q5 吴-步"
+  },
+  "h27": {
+    "iconId": 100027,
+    "heroId": 100027,
+    "officialName": "张辽",
+    "isSpCard": false,
+    "altIds": [
+      130027
+    ],
+    "altIcons": [
+      100027
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h704": {
+    "iconId": 100704,
+    "heroId": 100704,
+    "officialName": "文鸯",
+    "isSpCard": false,
+    "altIds": [
+      130704
+    ],
+    "altIcons": [
+      100704
+    ],
+    "note": "q5 晋-骑"
+  },
+  "h23": {
+    "iconId": 100023,
+    "heroId": 100023,
+    "officialName": "曹操",
+    "isSpCard": false,
+    "altIds": [
+      130023
+    ],
+    "altIcons": [
+      100023
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h705": {
+    "iconId": 100705,
+    "heroId": 100705,
+    "officialName": "杜预",
+    "isSpCard": false,
+    "altIds": [
+      130705
+    ],
+    "altIcons": [
+      100705
+    ],
+    "note": "q5 晋-弓"
+  },
+  "h524": {
+    "iconId": 100524,
+    "heroId": 100524,
+    "officialName": "沙摩柯",
+    "isSpCard": false,
+    "altIds": [
+      130524
+    ],
+    "altIcons": [
+      100524
+    ],
+    "note": "q5 蜀-弓"
+  },
+  "h101": {
+    "iconId": 100101,
+    "heroId": 100101,
+    "officialName": "灵帝",
+    "isSpCard": false,
+    "altIds": [
+      130101
+    ],
+    "altIcons": [
+      100101
+    ],
+    "note": "q5 汉-弓"
+  },
+  "h794": {
+    "iconId": 100794,
+    "heroId": 100794,
+    "officialName": "荀彧",
+    "isSpCard": false,
+    "altIds": [
+      130794
+    ],
+    "altIcons": [
+      100794
+    ],
+    "note": "q5 汉-步 XP"
+  },
+  "h790": {
+    "iconId": 100790,
+    "heroId": 100790,
+    "officialName": "袁术",
+    "isSpCard": false,
+    "altIds": [
+      130790
+    ],
+    "altIcons": [
+      100790
+    ],
+    "note": "q5 群-步"
+  },
+  "h670": {
+    "iconId": 100670,
+    "heroId": 100670,
+    "officialName": "袁绍",
+    "isSpCard": false,
+    "altIds": [
+      130670
+    ],
+    "altIcons": [
+      100670
+    ],
+    "note": "q5 群-弓"
+  },
+  "h840": {
+    "iconId": 100473,
+    "heroId": 100473,
+    "officialName": "许褚",
+    "isSpCard": false,
+    "altIds": [
+      130473
+    ],
+    "altIcons": [
+      100473
+    ],
+    "note": "q5 魏-步"
+  },
+  "h21": {
+    "iconId": 100021,
+    "heroId": 100021,
+    "officialName": "赵云",
+    "isSpCard": false,
+    "altIds": [
+      130021
+    ],
+    "altIcons": [
+      100021
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h377": {
+    "iconId": 100377,
+    "heroId": 100377,
+    "officialName": "骊姬",
+    "isSpCard": false,
+    "altIds": [
+      130377
+    ],
+    "altIcons": [
+      100377
+    ],
+    "note": "q5 群-弓"
+  },
+  "h102002": {
+    "iconId": 102002,
+    "heroId": 102002,
+    "officialName": "SP夏侯渊",
+    "isSpCard": true,
+    "note": "q5 魏-骑 SP"
+  },
+  "h102014": {
+    "iconId": 102014,
+    "heroId": 102014,
+    "officialName": "SP张角",
+    "isSpCard": true,
+    "note": "q5 群-骑 SP"
+  },
+  "h534": {
+    "iconId": 100534,
+    "heroId": 100534,
+    "officialName": "徐庶",
+    "isSpCard": true,
+    "altIds": [
+      130534
+    ],
+    "altIcons": [
+      100534
+    ],
+    "note": "q5 蜀-骑 SP 赛季"
+  },
+  "h788": {
+    "iconId": 100788,
+    "heroId": 100788,
+    "officialName": "丁奉",
+    "isSpCard": false,
+    "note": "q5 吴-步 XP"
+  },
+  "h675": {
+    "iconId": 100675,
+    "heroId": 100675,
+    "officialName": "刘表",
+    "isSpCard": false,
+    "note": "q5 汉-弓 XP"
+  },
+  "h691": {
+    "iconId": 100691,
+    "heroId": 100691,
+    "officialName": "周仓",
+    "isSpCard": false,
+    "note": "q5 蜀-步 XP"
+  },
+  "h806": {
+    "iconId": 100806,
+    "heroId": 100806,
+    "officialName": "姜维",
+    "isSpCard": false,
+    "note": "q5 蜀-骑 XP"
+  },
+  "h815": {
+    "iconId": 100815,
+    "heroId": 100815,
+    "officialName": "孟获",
+    "isSpCard": false,
+    "note": "q5 群-步 XP"
+  },
+  "h802": {
+    "iconId": 100802,
+    "heroId": 100802,
+    "officialName": "左慈",
+    "isSpCard": false,
+    "note": "q5 群-骑 XP"
+  },
+  "h787": {
+    "iconId": 100787,
+    "heroId": 100787,
+    "officialName": "程昱",
+    "isSpCard": false,
+    "note": "q5 魏-弓 XP"
+  },
+  "h684": {
+    "iconId": 100684,
+    "heroId": 100684,
+    "officialName": "程普",
+    "isSpCard": false,
+    "note": "q5 吴-步 XP"
+  },
+  "h800": {
+    "iconId": 100800,
+    "heroId": 100800,
+    "officialName": "蒋琬",
+    "isSpCard": false,
+    "note": "q5 蜀-步 XP"
+  },
+  "h791": {
+    "iconId": 100791,
+    "heroId": 100791,
+    "officialName": "陆逊",
+    "isSpCard": false,
+    "note": "q5 吴-弓 XP"
+  },
+  "h810": {
+    "iconId": 100810,
+    "heroId": 100810,
+    "officialName": "黄忠",
+    "isSpCard": false,
+    "note": "q5 蜀-弓 XP"
+  },
+  "h631": {
+    "iconId": 100631,
+    "heroId": 100631,
+    "officialName": "严颜",
+    "isSpCard": false,
+    "altIds": [
+      130631
+    ],
+    "altIcons": [
+      100631
+    ],
+    "note": "q5 蜀-骑"
+  },
+  "h685": {
+    "iconId": 100685,
+    "heroId": 100685,
+    "officialName": "乐进",
+    "isSpCard": false,
+    "altIds": [
+      130685
+    ],
+    "altIcons": [
+      100685
+    ],
+    "note": "q5 魏-步"
+  },
+  "h796": {
+    "iconId": 100796,
+    "heroId": 100796,
+    "officialName": "于禁",
+    "isSpCard": false,
+    "altIds": [
+      130796
+    ],
+    "altIcons": [
+      100796
+    ],
+    "note": "q5 魏-步"
+  },
+  "h677": {
+    "iconId": 100677,
+    "heroId": 100677,
+    "officialName": "公孙瓒",
+    "isSpCard": false,
+    "altIds": [
+      130677
+    ],
+    "altIcons": [
+      100677
+    ],
+    "note": "q5 群-骑"
+  },
+  "h451": {
+    "iconId": 100451,
+    "heroId": 100451,
+    "officialName": "关羽",
+    "isSpCard": false,
+    "altIds": [
+      130451
+    ],
+    "altIcons": [
+      100451
+    ],
+    "note": "q5 蜀-骑"
+  },
+  "h26": {
+    "iconId": 100026,
+    "heroId": 100026,
+    "officialName": "关羽",
+    "isSpCard": false,
+    "altIds": [
+      130026
+    ],
+    "altIcons": [
+      100026
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h72": {
+    "iconId": 100072,
+    "heroId": 100072,
+    "officialName": "关银屏",
+    "isSpCard": false,
+    "altIds": [
+      130072
+    ],
+    "altIcons": [
+      100072
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h769": {
+    "iconId": 100769,
+    "heroId": 100769,
+    "officialName": "典韦",
+    "isSpCard": false,
+    "altIds": [
+      130769
+    ],
+    "altIcons": [
+      100769
+    ],
+    "note": "q5 魏-步"
+  },
+  "h812": {
+    "iconId": 100812,
+    "heroId": 100812,
+    "officialName": "冯嫽",
+    "isSpCard": false,
+    "altIds": [
+      130812
+    ],
+    "altIcons": [
+      100812
+    ],
+    "note": "q5 汉-骑"
+  },
+  "h616": {
+    "iconId": 100616,
+    "heroId": 100616,
+    "officialName": "凌统",
+    "isSpCard": false,
+    "altIds": [
+      130616
+    ],
+    "altIcons": [
+      100616
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h814": {
+    "iconId": 100814,
+    "heroId": 100814,
+    "officialName": "刘徽",
+    "isSpCard": false,
+    "altIds": [
+      130814
+    ],
+    "altIcons": [
+      100814
+    ],
+    "note": "q5 晋-弓"
+  },
+  "h7": {
+    "iconId": 100007,
+    "heroId": 100007,
+    "officialName": "卢植",
+    "isSpCard": false,
+    "altIds": [
+      130007
+    ],
+    "altIcons": [
+      100007
+    ],
+    "note": "q5 汉-骑"
+  },
+  "h707": {
+    "iconId": 100707,
+    "heroId": 100707,
+    "officialName": "卫瓘",
+    "isSpCard": false,
+    "altIds": [
+      130707
+    ],
+    "altIcons": [
+      100707
+    ],
+    "note": "q5 晋-步"
+  },
+  "h701": {
+    "iconId": 100701,
+    "heroId": 100701,
+    "officialName": "司马师",
+    "isSpCard": false,
+    "altIds": [
+      130701
+    ],
+    "altIcons": [
+      100701
+    ],
+    "note": "q5 晋-骑"
+  },
+  "h811": {
+    "iconId": 100811,
+    "heroId": 100811,
+    "officialName": "司马徽",
+    "isSpCard": false,
+    "altIds": [
+      130811
+    ],
+    "altIcons": [
+      100811
+    ],
+    "note": "q5 群-步"
+  },
+  "h472": {
+    "iconId": 100472,
+    "heroId": 100472,
+    "officialName": "司马懿",
+    "isSpCard": false,
+    "altIds": [
+      130472
+    ],
+    "altIcons": [
+      100472
+    ],
+    "note": "q5 魏-步"
+  },
+  "h702": {
+    "iconId": 100702,
+    "heroId": 100702,
+    "officialName": "司马昭",
+    "isSpCard": false,
+    "altIds": [
+      130702
+    ],
+    "altIcons": [
+      100702
+    ],
+    "note": "q5 晋-骑"
+  },
+  "h634": {
+    "iconId": 100634,
+    "heroId": 100634,
+    "officialName": "吕姬",
+    "isSpCard": false,
+    "altIds": [
+      130634
+    ],
+    "altIcons": [
+      100634
+    ],
+    "note": "q5 群-步"
+  },
+  "h589": {
+    "iconId": 100589,
+    "heroId": 100589,
+    "officialName": "周泰",
+    "isSpCard": false,
+    "altIds": [
+      130589
+    ],
+    "altIcons": [
+      100589
+    ],
+    "note": "q5 吴-步"
+  },
+  "h31": {
+    "iconId": 100031,
+    "heroId": 100031,
+    "officialName": "周瑜",
+    "isSpCard": false,
+    "altIds": [
+      130031
+    ],
+    "altIcons": [
+      100031
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h449": {
+    "iconId": 100449,
+    "heroId": 100449,
+    "officialName": "夏侯惇",
+    "isSpCard": false,
+    "altIds": [
+      130449
+    ],
+    "altIcons": [
+      100449
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h435": {
+    "iconId": 100435,
+    "heroId": 100435,
+    "officialName": "夏侯渊",
+    "isSpCard": false,
+    "altIds": [
+      130435
+    ],
+    "altIcons": [
+      100435
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h372": {
+    "iconId": 100372,
+    "heroId": 100372,
+    "officialName": "妲己",
+    "isSpCard": false,
+    "altIds": [
+      130372
+    ],
+    "altIcons": [
+      100372
+    ],
+    "note": "q5 群-步"
+  },
+  "h805": {
+    "iconId": 100805,
+    "heroId": 100805,
+    "officialName": "孙坚",
+    "isSpCard": false,
+    "altIds": [
+      130805
+    ],
+    "altIcons": [
+      100805
+    ],
+    "note": "q5 汉-弓"
+  },
+  "h30": {
+    "iconId": 100030,
+    "heroId": 100030,
+    "officialName": "孙权",
+    "isSpCard": false,
+    "altIds": [
+      130030
+    ],
+    "altIcons": [
+      100030
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h450": {
+    "iconId": 100450,
+    "heroId": 100450,
+    "officialName": "孙策",
+    "isSpCard": false,
+    "altIds": [
+      130450
+    ],
+    "altIcons": [
+      100450
+    ],
+    "note": "q5 吴-骑"
+  },
+  "h654": {
+    "iconId": 100654,
+    "heroId": 100654,
+    "officialName": "孙鲁班",
+    "isSpCard": false,
+    "altIds": [
+      130654
+    ],
+    "altIcons": [
+      100654
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h586": {
+    "iconId": 100586,
+    "heroId": 100586,
+    "officialName": "庞德",
+    "isSpCard": false,
+    "altIds": [
+      130586
+    ],
+    "altIcons": [
+      100586
+    ],
+    "note": "q5 群-骑"
+  },
+  "h477": {
+    "iconId": 100477,
+    "heroId": 100477,
+    "officialName": "庞统",
+    "isSpCard": false,
+    "altIds": [
+      130477
+    ],
+    "altIcons": [
+      100477
+    ],
+    "note": "q5 蜀-步 赛季"
+  },
+  "h474": {
+    "iconId": 100474,
+    "heroId": 100474,
+    "officialName": "张宁",
+    "isSpCard": false,
+    "altIds": [
+      130474
+    ],
+    "altIcons": [
+      100474
+    ],
+    "note": "q5 群-步"
+  },
+  "h648": {
+    "iconId": 100648,
+    "heroId": 100648,
+    "officialName": "张昭",
+    "isSpCard": false,
+    "altIds": [
+      130648
+    ],
+    "altIcons": [
+      100648
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h526": {
+    "iconId": 100526,
+    "heroId": 100526,
+    "officialName": "张机",
+    "isSpCard": false,
+    "altIds": [
+      130526
+    ],
+    "altIcons": [
+      100526
+    ],
+    "note": "q5 汉-弓"
+  },
+  "h557": {
+    "iconId": 100557,
+    "heroId": 100557,
+    "officialName": "张梁",
+    "isSpCard": true,
+    "altIds": [
+      130557
+    ],
+    "altIcons": [
+      100557
+    ],
+    "note": "q5 群-步 SP 赛季"
+  },
+  "h620": {
+    "iconId": 100620,
+    "heroId": 100620,
+    "officialName": "张绣",
+    "isSpCard": false,
+    "altIds": [
+      130620
+    ],
+    "altIcons": [
+      100620
+    ],
+    "note": "q5 群-骑"
+  },
+  "h593": {
+    "iconId": 100593,
+    "heroId": 100593,
+    "officialName": "张郃",
+    "isSpCard": false,
+    "altIds": [
+      130593
+    ],
+    "altIcons": [
+      100593
+    ],
+    "note": "q5 群-骑"
+  },
+  "h22": {
+    "iconId": 100022,
+    "heroId": 100022,
+    "officialName": "张飞",
+    "isSpCard": false,
+    "altIds": [
+      130022
+    ],
+    "altIcons": [
+      100022
+    ],
+    "note": "q5 蜀-骑"
+  },
+  "h645": {
+    "iconId": 100645,
+    "heroId": 100645,
+    "officialName": "徐晃",
+    "isSpCard": false,
+    "altIds": [
+      130645
+    ],
+    "altIcons": [
+      100645
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h585": {
+    "iconId": 100585,
+    "heroId": 100585,
+    "officialName": "曹仁",
+    "isSpCard": true,
+    "altIds": [
+      130585
+    ],
+    "altIcons": [
+      100585
+    ],
+    "note": "q5 魏-步 SP 赛季"
+  },
+  "h683": {
+    "iconId": 100683,
+    "heroId": 100683,
+    "officialName": "曹彰",
+    "isSpCard": false,
+    "altIds": [
+      130683
+    ],
+    "altIcons": [
+      100683
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h498": {
+    "iconId": 100498,
+    "heroId": 100498,
+    "officialName": "曹纯",
+    "isSpCard": false,
+    "altIds": [
+      130498
+    ],
+    "altIcons": [
+      100498
+    ],
+    "note": "q5 魏-骑 赛季"
+  },
+  "h452": {
+    "iconId": 100452,
+    "heroId": 100452,
+    "officialName": "木鹿大王",
+    "isSpCard": false,
+    "altIds": [
+      130452
+    ],
+    "altIcons": [
+      100452
+    ],
+    "note": "q5 群-骑"
+  },
+  "h553": {
+    "iconId": 100553,
+    "heroId": 100553,
+    "officialName": "朱儁",
+    "isSpCard": true,
+    "altIds": [
+      130553
+    ],
+    "altIcons": [
+      100553
+    ],
+    "note": "q5 汉-弓 SP 赛季"
+  },
+  "h771": {
+    "iconId": 100771,
+    "heroId": 100771,
+    "officialName": "沮授",
+    "isSpCard": false,
+    "altIds": [
+      130771
+    ],
+    "altIcons": [
+      100771
+    ],
+    "note": "q5 群-步"
+  },
+  "h582": {
+    "iconId": 100582,
+    "heroId": 100582,
+    "officialName": "法正",
+    "isSpCard": false,
+    "altIds": [
+      130582
+    ],
+    "altIcons": [
+      100582
+    ],
+    "note": "q5 蜀-骑"
+  },
+  "h486": {
+    "iconId": 100486,
+    "heroId": 100486,
+    "officialName": "潘凤",
+    "isSpCard": false,
+    "altIds": [
+      130486
+    ],
+    "altIcons": [
+      100486
+    ],
+    "note": "q5 汉-骑"
+  },
+  "h34": {
+    "iconId": 100034,
+    "heroId": 100034,
+    "officialName": "甘宁",
+    "isSpCard": false,
+    "altIds": [
+      130034
+    ],
+    "altIcons": [
+      100034
+    ],
+    "note": "q5 吴-步"
+  },
+  "h692": {
+    "iconId": 100692,
+    "heroId": 100692,
+    "officialName": "田丰",
+    "isSpCard": false,
+    "altIds": [
+      130692
+    ],
+    "altIcons": [
+      100692
+    ],
+    "note": "q5 群-骑"
+  },
+  "h630": {
+    "iconId": 100630,
+    "heroId": 100630,
+    "officialName": "皇甫嵩",
+    "isSpCard": false,
+    "altIds": [
+      130630
+    ],
+    "altIcons": [
+      100630
+    ],
+    "note": "q5 汉-步"
+  },
+  "h709": {
+    "iconId": 100709,
+    "heroId": 100709,
+    "officialName": "羊祜",
+    "isSpCard": false,
+    "altIds": [
+      130709
+    ],
+    "altIcons": [
+      100709
+    ],
+    "note": "q5 晋-步 XP"
+  },
+  "h797": {
+    "iconId": 100797,
+    "heroId": 100797,
+    "officialName": "胡芳",
+    "isSpCard": false,
+    "altIds": [
+      130797
+    ],
+    "altIcons": [
+      100797
+    ],
+    "note": "q5 晋-步"
+  },
+  "h24": {
+    "iconId": 100024,
+    "heroId": 100024,
+    "officialName": "荀彧",
+    "isSpCard": false,
+    "altIds": [
+      130024
+    ],
+    "altIcons": [
+      100024
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h480": {
+    "iconId": 100480,
+    "heroId": 100480,
+    "officialName": "董卓",
+    "isSpCard": false,
+    "altIds": [
+      130480
+    ],
+    "altIcons": [
+      100480
+    ],
+    "note": "q5 汉-步 赛季"
+  },
+  "h9": {
+    "iconId": 100009,
+    "heroId": 100009,
+    "officialName": "董卓",
+    "isSpCard": false,
+    "altIds": [
+      130009
+    ],
+    "altIcons": [
+      100009
+    ],
+    "note": "q5 群-骑"
+  },
+  "h671": {
+    "iconId": 100671,
+    "heroId": 100671,
+    "officialName": "蒋钦",
+    "isSpCard": false,
+    "altIds": [
+      130671
+    ],
+    "altIcons": [
+      100671
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h6": {
+    "iconId": 100006,
+    "heroId": 100006,
+    "officialName": "袁绍",
+    "isSpCard": false,
+    "altIds": [
+      130006
+    ],
+    "altIcons": [
+      100006
+    ],
+    "note": "q5 汉-步"
+  },
+  "h801": {
+    "iconId": 100801,
+    "heroId": 100801,
+    "officialName": "裴秀",
+    "isSpCard": false,
+    "altIds": [
+      130801
+    ],
+    "altIcons": [
+      100801
+    ],
+    "note": "q5 晋-步"
+  },
+  "h17": {
+    "iconId": 100017,
+    "heroId": 100017,
+    "officialName": "诸葛亮",
+    "isSpCard": false,
+    "altIds": [
+      130017
+    ],
+    "altIcons": [
+      100017
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h496": {
+    "iconId": 100496,
+    "heroId": 100496,
+    "officialName": "诸葛亮",
+    "isSpCard": false,
+    "altIds": [
+      130496
+    ],
+    "altIcons": [
+      100496
+    ],
+    "note": "q5 蜀-弓 赛季"
+  },
+  "h522": {
+    "iconId": 100522,
+    "heroId": 100522,
+    "officialName": "诸葛恪",
+    "isSpCard": false,
+    "altIds": [
+      130522
+    ],
+    "altIcons": [
+      100522
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h618": {
+    "iconId": 100618,
+    "heroId": 100618,
+    "officialName": "贾诩",
+    "isSpCard": false,
+    "altIds": [
+      130618
+    ],
+    "altIcons": [
+      100618
+    ],
+    "note": "q5 魏-弓"
+  },
+  "h310": {
+    "iconId": 100310,
+    "heroId": 100310,
+    "officialName": "邓艾",
+    "isSpCard": false,
+    "altIds": [
+      130310
+    ],
+    "altIcons": [
+      100310
+    ],
+    "note": "q5 魏-步"
+  },
+  "h475": {
+    "iconId": 100475,
+    "heroId": 100475,
+    "officialName": "郝昭",
+    "isSpCard": false,
+    "altIds": [
+      130475
+    ],
+    "altIcons": [
+      100475
+    ],
+    "note": "q5 魏-步"
+  },
+  "h476": {
+    "iconId": 100476,
+    "heroId": 100476,
+    "officialName": "郭嘉",
+    "isSpCard": false,
+    "altIds": [
+      130476
+    ],
+    "altIcons": [
+      100476
+    ],
+    "note": "q5 魏-骑 赛季"
+  },
+  "h574": {
+    "iconId": 100574,
+    "heroId": 100574,
+    "officialName": "陆抗",
+    "isSpCard": false,
+    "altIds": [
+      130574
+    ],
+    "altIcons": [
+      100574
+    ],
+    "note": "q5 吴-步"
+  },
+  "h478": {
+    "iconId": 100478,
+    "heroId": 100478,
+    "officialName": "陆逊",
+    "isSpCard": false,
+    "altIds": [
+      130478
+    ],
+    "altIcons": [
+      100478
+    ],
+    "note": "q5 吴-步 赛季"
+  },
+  "h793": {
+    "iconId": 100793,
+    "heroId": 100793,
+    "officialName": "陈到",
+    "isSpCard": false,
+    "altIds": [
+      130793
+    ],
+    "altIcons": [
+      100793
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h443": {
+    "iconId": 100443,
+    "heroId": 100443,
+    "officialName": "陈宫",
+    "isSpCard": false,
+    "altIds": [
+      130443
+    ],
+    "altIcons": [
+      100443
+    ],
+    "note": "q5 群-弓"
+  },
+  "h615": {
+    "iconId": 100615,
+    "heroId": 100615,
+    "officialName": "马岱",
+    "isSpCard": false,
+    "altIds": [
+      130615
+    ],
+    "altIcons": [
+      100615
+    ],
+    "note": "q5 蜀-骑"
+  },
+  "h785": {
+    "iconId": 100785,
+    "heroId": 100785,
+    "officialName": "马腾",
+    "isSpCard": false,
+    "altIds": [
+      130785
+    ],
+    "altIcons": [
+      100785
+    ],
+    "note": "q5 群-骑"
+  },
+  "h799": {
+    "iconId": 100799,
+    "heroId": 100799,
+    "officialName": "马谡",
+    "isSpCard": false,
+    "altIds": [
+      130799
+    ],
+    "altIcons": [
+      100799
+    ],
+    "note": "q5 蜀-骑 XP"
+  },
+  "h13": {
+    "iconId": 100013,
+    "heroId": 100013,
+    "officialName": "马超",
+    "isSpCard": false,
+    "altIds": [
+      130013
+    ],
+    "altIcons": [
+      100013
+    ],
+    "note": "q5 群-骑"
+  },
+  "h656": {
+    "iconId": 100656,
+    "heroId": 100656,
+    "officialName": "高顺",
+    "isSpCard": false,
+    "altIds": [
+      130656
+    ],
+    "altIcons": [
+      100656
+    ],
+    "note": "q5 群-骑"
+  },
+  "h649": {
+    "iconId": 100649,
+    "heroId": 100649,
+    "officialName": "魏延",
+    "isSpCard": false,
+    "altIds": [
+      130649
+    ],
+    "altIcons": [
+      100649
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h741": {
+    "iconId": 100741,
+    "heroId": 100741,
+    "officialName": "鲁肃",
+    "isSpCard": false,
+    "altIds": [
+      130741
+    ],
+    "altIcons": [
+      100741
+    ],
+    "note": "q5 吴-步"
+  },
+  "h442": {
+    "iconId": 100442,
+    "heroId": 100442,
+    "officialName": "黄忠",
+    "isSpCard": false,
+    "altIds": [
+      130442
+    ],
+    "altIcons": [
+      100442
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h783": {
+    "iconId": 100783,
+    "heroId": 100783,
+    "officialName": "黄盖",
+    "isSpCard": false,
+    "altIds": [
+      130783
+    ],
+    "altIcons": [
+      100783
+    ],
+    "note": "q5 吴-步"
+  },
+  "h102004": {
+    "iconId": 102004,
+    "heroId": 102004,
+    "officialName": "SP卢植",
+    "isSpCard": true,
+    "note": "q5 汉-骑 SP"
+  },
+  "h102003": {
+    "iconId": 102003,
+    "heroId": 102003,
+    "officialName": "SP太史慈",
+    "isSpCard": true,
+    "note": "q5 吴-弓 SP"
+  },
+  "h102012": {
+    "iconId": 102012,
+    "heroId": 102012,
+    "officialName": "SP姜维",
+    "isSpCard": true,
+    "note": "q5 蜀-弓 SP"
+  },
+  "h102015": {
+    "iconId": 102015,
+    "heroId": 102015,
+    "officialName": "SP孙尚香",
+    "isSpCard": true,
+    "note": "q5 蜀-弓 SP"
+  },
+  "h102016": {
+    "iconId": 102016,
+    "heroId": 102016,
+    "officialName": "SP祝融夫人",
+    "isSpCard": true,
+    "note": "q5 群-骑 SP"
+  },
+  "h102011": {
+    "iconId": 102011,
+    "heroId": 102011,
+    "officialName": "SP蔡文姬",
+    "isSpCard": true,
+    "note": "q5 汉-步 SP"
+  },
+  "h795": {
+    "iconId": 100795,
+    "heroId": 100795,
+    "officialName": "献帝",
+    "isSpCard": false,
+    "note": "q5 汉-骑 XP"
+  },
+  "h652": {
+    "iconId": 100652,
+    "heroId": 100652,
+    "officialName": "王朗",
+    "isSpCard": false,
+    "note": "q5 魏-弓 XP"
+  },
+  "h792": {
+    "iconId": 100792,
+    "heroId": 100792,
+    "officialName": "马良",
+    "isSpCard": false,
+    "note": "q5 蜀-步 XP"
+  },
+  "h37": {
+    "iconId": 100037,
+    "heroId": 100037,
+    "officialName": "何太后",
+    "isSpCard": false,
+    "altIds": [
+      130037
+    ],
+    "altIcons": [
+      100037
+    ],
+    "note": "q5 汉-弓"
+  },
+  "h803": {
+    "iconId": 100803,
+    "heroId": 100803,
+    "officialName": "刘备",
+    "isSpCard": false,
+    "altIds": [
+      130803
+    ],
+    "altIcons": [
+      100803
+    ],
+    "note": "q5 汉-步"
+  },
+  "h689": {
+    "iconId": 100689,
+    "heroId": 100689,
+    "officialName": "刘禅",
+    "isSpCard": false,
+    "altIds": [
+      130689
+    ],
+    "altIcons": [
+      100689
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h786": {
+    "iconId": 100786,
+    "heroId": 100786,
+    "officialName": "卫子夫",
+    "isSpCard": false,
+    "altIds": [
+      130786
+    ],
+    "altIcons": [
+      100786
+    ],
+    "note": "q5 汉-步"
+  },
+  "h32": {
+    "iconId": 100032,
+    "heroId": 100032,
+    "officialName": "周姬",
+    "isSpCard": false,
+    "altIds": [
+      130032
+    ],
+    "altIcons": [
+      100032
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h619": {
+    "iconId": 100619,
+    "heroId": 100619,
+    "officialName": "大乔",
+    "isSpCard": false,
+    "altIds": [
+      130619
+    ],
+    "altIcons": [
+      100619
+    ],
+    "note": "q5 吴-步"
+  },
+  "h90": {
+    "iconId": 100090,
+    "heroId": 100090,
+    "officialName": "太史慈",
+    "isSpCard": false,
+    "altIds": [
+      130090
+    ],
+    "altIcons": [
+      100090
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h74": {
+    "iconId": 100074,
+    "heroId": 100074,
+    "officialName": "姜维",
+    "isSpCard": false,
+    "altIds": [
+      130074
+    ],
+    "altIcons": [
+      100074
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h36": {
+    "iconId": 100036,
+    "heroId": 100036,
+    "officialName": "孙尚香",
+    "isSpCard": false,
+    "altIds": [
+      130036
+    ],
+    "altIcons": [
+      100036
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h687": {
+    "iconId": 100687,
+    "heroId": 100687,
+    "officialName": "小乔",
+    "isSpCard": false,
+    "altIds": [
+      130687
+    ],
+    "altIcons": [
+      100687
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h358": {
+    "iconId": 100358,
+    "heroId": 100358,
+    "officialName": "张姬",
+    "isSpCard": false,
+    "altIds": [
+      130358
+    ],
+    "altIcons": [
+      100358
+    ],
+    "note": "q5 蜀-弓"
+  },
+  "h562": {
+    "iconId": 100562,
+    "heroId": 100562,
+    "officialName": "张宝",
+    "isSpCard": true,
+    "altIds": [
+      130562
+    ],
+    "altIcons": [
+      100562
+    ],
+    "note": "q5 群-弓 SP 赛季"
+  },
+  "h29": {
+    "iconId": 100029,
+    "heroId": 100029,
+    "officialName": "张春华",
+    "isSpCard": false,
+    "altIds": [
+      130029
+    ],
+    "altIcons": [
+      100029
+    ],
+    "note": "q5 魏-弓"
+  },
+  "h8": {
+    "iconId": 100008,
+    "heroId": 100008,
+    "officialName": "张角",
+    "isSpCard": false,
+    "altIds": [
+      130008
+    ],
+    "altIcons": [
+      100008
+    ],
+    "note": "q5 群-骑"
+  },
+  "h25": {
+    "iconId": 100025,
+    "heroId": 100025,
+    "officialName": "曹丕",
+    "isSpCard": false,
+    "altIds": [
+      130025
+    ],
+    "altIcons": [
+      100025
+    ],
+    "note": "q5 魏-弓"
+  },
+  "h804": {
+    "iconId": 100804,
+    "heroId": 100804,
+    "officialName": "曹操",
+    "isSpCard": false,
+    "altIds": [
+      130804
+    ],
+    "altIcons": [
+      100804
+    ],
+    "note": "q5 汉-骑"
+  },
+  "h672": {
+    "iconId": 100672,
+    "heroId": 100672,
+    "officialName": "曹植",
+    "isSpCard": false,
+    "altIds": [
+      130672
+    ],
+    "altIcons": [
+      100672
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h604": {
+    "iconId": 100604,
+    "heroId": 100604,
+    "officialName": "李儒",
+    "isSpCard": false,
+    "altIds": [
+      130604
+    ],
+    "altIcons": [
+      100604
+    ],
+    "note": "q5 群-弓"
+  },
+  "h497": {
+    "iconId": 100497,
+    "heroId": 100497,
+    "officialName": "步皇后",
+    "isSpCard": false,
+    "altIds": [
+      130497
+    ],
+    "altIcons": [
+      100497
+    ],
+    "note": "q5 吴-步 赛季"
+  },
+  "h693": {
+    "iconId": 100693,
+    "heroId": 100693,
+    "officialName": "王允",
+    "isSpCard": false,
+    "altIds": [
+      130693
+    ],
+    "altIcons": [
+      100693
+    ],
+    "note": "q5 汉-弓"
+  },
+  "h706": {
+    "iconId": 100706,
+    "heroId": 100706,
+    "officialName": "王元姬",
+    "isSpCard": false,
+    "altIds": [
+      130706
+    ],
+    "altIcons": [
+      100706
+    ],
+    "note": "q5 晋-弓"
+  },
+  "h28": {
+    "iconId": 100028,
+    "heroId": 100028,
+    "officialName": "王异",
+    "isSpCard": false,
+    "altIds": [
+      130028
+    ],
+    "altIcons": [
+      100028
+    ],
+    "note": "q5 魏-弓"
+  },
+  "h676": {
+    "iconId": 100676,
+    "heroId": 100676,
+    "officialName": "王昭君",
+    "isSpCard": false,
+    "altIds": [
+      130676
+    ],
+    "altIcons": [
+      100676
+    ],
+    "note": "q5 汉-骑"
+  },
+  "h494": {
+    "iconId": 100494,
+    "heroId": 100494,
+    "officialName": "祝融夫人",
+    "isSpCard": false,
+    "altIds": [
+      130494
+    ],
+    "altIcons": [
+      100494
+    ],
+    "note": "q5 群-骑"
+  },
+  "h592": {
+    "iconId": 100592,
+    "heroId": 100592,
+    "officialName": "董白",
+    "isSpCard": false,
+    "altIds": [
+      130592
+    ],
+    "altIcons": [
+      100592
+    ],
+    "note": "q5 群-弓"
+  },
+  "h376": {
+    "iconId": 100376,
+    "heroId": 100376,
+    "officialName": "褒姒",
+    "isSpCard": false,
+    "altIds": [
+      130376
+    ],
+    "altIcons": [
+      100376
+    ],
+    "note": "q5 群-骑"
+  },
+  "h770": {
+    "iconId": 100770,
+    "heroId": 100770,
+    "officialName": "许劭",
+    "isSpCard": false,
+    "altIds": [
+      130770
+    ],
+    "altIcons": [
+      100770
+    ],
+    "note": "q5 汉-弓"
+  },
+  "h5": {
+    "iconId": 100005,
+    "heroId": 100005,
+    "officialName": "貂蝉",
+    "isSpCard": false,
+    "altIds": [
+      130005
+    ],
+    "altIcons": [
+      100005
+    ],
+    "note": "q5 汉-弓"
+  },
+  "h337": {
+    "iconId": 100337,
+    "heroId": 100337,
+    "officialName": "貂蝉",
+    "isSpCard": false,
+    "altIds": [
+      130337
+    ],
+    "altIcons": [
+      100337
+    ],
+    "note": "q5 群-步"
+  },
+  "h708": {
+    "iconId": 100708,
+    "heroId": 100708,
+    "officialName": "贾充",
+    "isSpCard": false,
+    "altIds": [
+      130708
+    ],
+    "altIcons": [
+      100708
+    ],
+    "note": "q5 晋-步 XP"
+  },
+  "h655": {
+    "iconId": 100655,
+    "heroId": 100655,
+    "officialName": "郭皇后",
+    "isSpCard": false,
+    "altIds": [
+      130655
+    ],
+    "altIcons": [
+      100655
+    ],
+    "note": "q5 魏-弓"
+  },
+  "h742": {
+    "iconId": 100742,
+    "heroId": 100742,
+    "officialName": "阴丽华",
+    "isSpCard": false,
+    "altIds": [
+      130742
+    ],
+    "altIcons": [
+      100742
+    ],
+    "note": "q5 汉-弓"
+  },
+  "h789": {
+    "iconId": 100789,
+    "heroId": 100789,
+    "officialName": "陆绩",
+    "isSpCard": false,
+    "altIds": [
+      130789
+    ],
+    "altIcons": [
+      100789
+    ],
+    "note": "q5 吴-弓"
+  },
+  "h19": {
+    "iconId": 100019,
+    "heroId": 100019,
+    "officialName": "马云禄",
+    "isSpCard": false,
+    "altIds": [
+      130019
+    ],
+    "altIcons": [
+      100019
+    ],
+    "note": "q5 蜀-骑"
+  },
+  "h20": {
+    "iconId": 100020,
+    "heroId": 100020,
+    "officialName": "黄月英",
+    "isSpCard": false,
+    "altIds": [
+      130020
+    ],
+    "altIcons": [
+      100020
+    ],
+    "note": "q5 蜀-步"
+  },
+  "h102017": {
+    "iconId": 102017,
+    "heroId": 102017,
+    "officialName": "SP周姬",
+    "isSpCard": true,
+    "note": "q5 吴-步 SP"
+  },
+  "h102005": {
+    "iconId": 102005,
+    "heroId": 102005,
+    "officialName": "SP甄洛",
+    "isSpCard": true,
+    "note": "q5 群-弓 SP"
+  },
+  "h603": {
+    "iconId": 100603,
+    "heroId": 100603,
+    "officialName": "卞夫人",
+    "isSpCard": false,
+    "altIds": [
+      130603
+    ],
+    "altIcons": [
+      100603
+    ],
+    "note": "q5 魏-骑"
+  },
+  "h374": {
+    "iconId": 100374,
+    "heroId": 100374,
+    "officialName": "妺喜",
+    "isSpCard": false,
+    "altIds": [
+      130374
+    ],
+    "altIcons": [
+      100374
+    ],
+    "note": "q5 群-骑"
+  },
+  "h15": {
+    "iconId": 100015,
+    "heroId": 100015,
+    "officialName": "甄洛",
+    "isSpCard": false,
+    "altIds": [
+      130015
+    ],
+    "altIcons": [
+      100015
+    ],
+    "note": "q5 群-弓"
+  },
+  "h4": {
+    "iconId": 100004,
+    "heroId": 100004,
+    "officialName": "蔡文姬",
+    "isSpCard": false,
+    "altIds": [
+      130004
+    ],
+    "altIcons": [
+      100004
+    ],
+    "note": "q5 汉-骑"
+  },
+  "h690": {
+    "iconId": 100690,
+    "heroId": 100690,
+    "officialName": "西施",
+    "isSpCard": false,
+    "altIds": [
+      130690
+    ],
+    "altIcons": [
+      100690
+    ],
+    "note": "q5 群-弓"
+  },
+  "h841": {
+    "iconId": 100841,
+    "heroId": 100841,
+    "officialName": "刘秀",
+    "isSpCard": false,
+    "note": "q5 汉-骑"
+  },
+  "h352": {
+    "iconId": 100352,
+    "heroId": 100352,
+    "officialName": "梁兴",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h354": {
+    "iconId": 100354,
+    "heroId": 100354,
+    "officialName": "司马徽",
+    "isSpCard": false,
+    "note": "q4 汉-步"
+  },
+  "h355": {
+    "iconId": 100355,
+    "heroId": 100355,
+    "officialName": "蔡夫人",
+    "isSpCard": false,
+    "note": "q4 汉-步"
+  },
+  "h359": {
+    "iconId": 100359,
+    "heroId": 100359,
+    "officialName": "袁姬",
+    "isSpCard": false,
+    "note": "q4 汉-弓 XP"
+  },
+  "h378": {
+    "iconId": 100378,
+    "heroId": 100378,
+    "officialName": "伏寿",
+    "isSpCard": false,
+    "note": "q4 汉-弓"
+  },
+  "h379": {
+    "iconId": 100379,
+    "heroId": 100379,
+    "officialName": "杜氏",
+    "isSpCard": false,
+    "note": "q4 汉-步"
+  },
+  "h398": {
+    "iconId": 100398,
+    "heroId": 100398,
+    "officialName": "关兴＆张苞",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h414": {
+    "iconId": 100414,
+    "heroId": 100414,
+    "officialName": "少帝",
+    "isSpCard": false,
+    "note": "q3 汉-步"
+  },
+  "h420": {
+    "iconId": 100420,
+    "heroId": 100420,
+    "officialName": "夏侯渊",
+    "isSpCard": false,
+    "note": "q4 魏-骑 赛季"
+  },
+  "h421": {
+    "iconId": 100421,
+    "heroId": 100421,
+    "officialName": "徐晃",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h426": {
+    "iconId": 100426,
+    "heroId": 100426,
+    "officialName": "凌统",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h430": {
+    "iconId": 100430,
+    "heroId": 100430,
+    "officialName": "张宝",
+    "isSpCard": false,
+    "note": "q4 群-弓"
+  },
+  "h439": {
+    "iconId": 100439,
+    "heroId": 100439,
+    "officialName": "黄盖",
+    "isSpCard": false,
+    "note": "q4 吴-步"
+  },
+  "h471": {
+    "iconId": 100471,
+    "heroId": 100471,
+    "officialName": "曹节",
+    "isSpCard": false,
+    "note": "q4 汉-骑"
+  },
+  "h481": {
+    "iconId": 100481,
+    "heroId": 100481,
+    "officialName": "丁奉",
+    "isSpCard": false,
+    "note": "q4 吴-骑 赛季"
+  },
+  "h482": {
+    "iconId": 100127,
+    "heroId": 100482,
+    "officialName": "韩遂",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h483": {
+    "iconId": 100122,
+    "heroId": 100483,
+    "officialName": "麴义",
+    "isSpCard": false,
+    "note": "q4 群-步 赛季"
+  },
+  "h484": {
+    "iconId": 100114,
+    "heroId": 100484,
+    "officialName": "公孙瓒",
+    "isSpCard": false,
+    "note": "q4 汉-骑 赛季"
+  },
+  "h487": {
+    "iconId": 100487,
+    "heroId": 100487,
+    "officialName": "张鲁",
+    "isSpCard": false,
+    "note": "q4 群-弓"
+  },
+  "h489": {
+    "iconId": 100489,
+    "heroId": 100489,
+    "officialName": "孟优",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h490": {
+    "iconId": 100490,
+    "heroId": 100490,
+    "officialName": "带来洞主",
+    "isSpCard": false,
+    "note": "q4 群-弓"
+  },
+  "h491": {
+    "iconId": 100491,
+    "heroId": 100491,
+    "officialName": "金环三结",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h492": {
+    "iconId": 100492,
+    "heroId": 100492,
+    "officialName": "阿会喃",
+    "isSpCard": false,
+    "note": "q3 群-步"
+  },
+  "h493": {
+    "iconId": 100493,
+    "heroId": 100493,
+    "officialName": "董荼那",
+    "isSpCard": false,
+    "note": "q3 群-骑"
+  },
+  "h499": {
+    "iconId": 100097,
+    "heroId": 100499,
+    "officialName": "蒯良＆蒯越",
+    "isSpCard": false,
+    "note": "q4 群-步 赛季"
+  },
+  "h500": {
+    "iconId": 100186,
+    "heroId": 100500,
+    "officialName": "审配",
+    "isSpCard": false,
+    "note": "q4 群-步 赛季"
+  },
+  "h501": {
+    "iconId": 100133,
+    "heroId": 100501,
+    "officialName": "陈到",
+    "isSpCard": false,
+    "note": "q4 蜀-步 赛季"
+  },
+  "h502": {
+    "iconId": 100502,
+    "heroId": 100502,
+    "officialName": "曹植",
+    "isSpCard": false,
+    "note": "q4 魏-弓 赛季"
+  },
+  "h503": {
+    "iconId": 100503,
+    "heroId": 100503,
+    "officialName": "戏志才",
+    "isSpCard": false,
+    "note": "q4 魏-步 赛季"
+  },
+  "h504": {
+    "iconId": 100246,
+    "heroId": 100504,
+    "officialName": "潘璋",
+    "isSpCard": false,
+    "note": "q4 吴-步 赛季"
+  },
+  "h505": {
+    "iconId": 100161,
+    "heroId": 100505,
+    "officialName": "张昭",
+    "isSpCard": false,
+    "note": "q4 吴-弓 赛季"
+  },
+  "h506": {
+    "iconId": 100506,
+    "heroId": 100506,
+    "officialName": "刘豹",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h507": {
+    "iconId": 100507,
+    "heroId": 100507,
+    "officialName": "楼班",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h508": {
+    "iconId": 100508,
+    "heroId": 100508,
+    "officialName": "严白虎",
+    "isSpCard": false,
+    "note": "q4 群-步 赛季"
+  },
+  "h509": {
+    "iconId": 100168,
+    "heroId": 100509,
+    "officialName": "张让",
+    "isSpCard": false,
+    "note": "q3 汉-骑"
+  },
+  "h510": {
+    "iconId": 100169,
+    "heroId": 100510,
+    "officialName": "赵忠",
+    "isSpCard": false,
+    "note": "q3 汉-骑"
+  },
+  "h511": {
+    "iconId": 100170,
+    "heroId": 100511,
+    "officialName": "夏恽",
+    "isSpCard": false,
+    "note": "q3 汉-步"
+  },
+  "h512": {
+    "iconId": 100171,
+    "heroId": 100512,
+    "officialName": "郭胜",
+    "isSpCard": false,
+    "note": "q3 汉-步"
+  },
+  "h513": {
+    "iconId": 100172,
+    "heroId": 100513,
+    "officialName": "毕岚",
+    "isSpCard": false,
+    "note": "q3 汉-弓"
+  },
+  "h514": {
+    "iconId": 100173,
+    "heroId": 100514,
+    "officialName": "段珪",
+    "isSpCard": false,
+    "note": "q3 汉-弓"
+  },
+  "h515": {
+    "iconId": 100174,
+    "heroId": 100515,
+    "officialName": "高望",
+    "isSpCard": false,
+    "note": "q3 汉-骑"
+  },
+  "h516": {
+    "iconId": 100175,
+    "heroId": 100516,
+    "officialName": "张恭",
+    "isSpCard": false,
+    "note": "q3 汉-步"
+  },
+  "h517": {
+    "iconId": 100176,
+    "heroId": 100517,
+    "officialName": "韩悝",
+    "isSpCard": false,
+    "note": "q3 汉-弓"
+  },
+  "h518": {
+    "iconId": 100177,
+    "heroId": 100518,
+    "officialName": "宋典",
+    "isSpCard": false,
+    "note": "q3 汉-步"
+  },
+  "h520": {
+    "iconId": 100520,
+    "heroId": 100520,
+    "officialName": "花鬘",
+    "isSpCard": false,
+    "note": "q4 群-弓"
+  },
+  "h521": {
+    "iconId": 100521,
+    "heroId": 100521,
+    "officialName": "文聘",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h523": {
+    "iconId": 100523,
+    "heroId": 100523,
+    "officialName": "全琮",
+    "isSpCard": false,
+    "note": "q4 吴-步"
+  },
+  "h525": {
+    "iconId": 100525,
+    "heroId": 100525,
+    "officialName": "赵统＆赵广",
+    "isSpCard": false,
+    "note": "q4 蜀-骑"
+  },
+  "h527": {
+    "iconId": 100164,
+    "heroId": 100527,
+    "officialName": "诸葛瑾",
+    "isSpCard": false,
+    "note": "q4 吴-弓 XP"
+  },
+  "h528": {
+    "iconId": 100528,
+    "heroId": 100528,
+    "officialName": "吾粲",
+    "isSpCard": false,
+    "note": "q4 吴-步 XP"
+  },
+  "h529": {
+    "iconId": 100529,
+    "heroId": 100529,
+    "officialName": "步度根",
+    "isSpCard": false,
+    "note": "q4 群-骑 XP"
+  },
+  "h530": {
+    "iconId": 100107,
+    "heroId": 100530,
+    "officialName": "刘表",
+    "isSpCard": false,
+    "note": "q4 汉-弓 XP"
+  },
+  "h531": {
+    "iconId": 100143,
+    "heroId": 100531,
+    "officialName": "于禁",
+    "isSpCard": false,
+    "note": "q4 魏-骑 XP"
+  },
+  "h532": {
+    "iconId": 100532,
+    "heroId": 100532,
+    "officialName": "蜀三相",
+    "isSpCard": false,
+    "note": "q4 蜀-步 XP"
+  },
+  "h570": {
+    "iconId": 100098,
+    "heroId": 100570,
+    "officialName": "何进",
+    "isSpCard": false,
+    "note": "q4 汉-骑"
+  },
+  "h594": {
+    "iconId": 100594,
+    "heroId": 100594,
+    "officialName": "司马朗",
+    "isSpCard": false,
+    "note": "q3 魏-步"
+  },
+  "h595": {
+    "iconId": 100595,
+    "heroId": 100595,
+    "officialName": "司马孚",
+    "isSpCard": false,
+    "note": "q3 魏-弓"
+  },
+  "h596": {
+    "iconId": 100596,
+    "heroId": 100596,
+    "officialName": "司马馗",
+    "isSpCard": false,
+    "note": "q3 魏-弓"
+  },
+  "h597": {
+    "iconId": 100597,
+    "heroId": 100597,
+    "officialName": "司马恂",
+    "isSpCard": false,
+    "note": "q3 魏-骑"
+  },
+  "h598": {
+    "iconId": 100598,
+    "heroId": 100598,
+    "officialName": "司马进",
+    "isSpCard": false,
+    "note": "q3 魏-步"
+  },
+  "h599": {
+    "iconId": 100599,
+    "heroId": 100599,
+    "officialName": "司马通",
+    "isSpCard": false,
+    "note": "q3 魏-弓"
+  },
+  "h600": {
+    "iconId": 100600,
+    "heroId": 100600,
+    "officialName": "司马敏",
+    "isSpCard": false,
+    "note": "q3 魏-骑"
+  },
+  "h635": {
+    "iconId": 100635,
+    "heroId": 100635,
+    "officialName": "丘力居",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h636": {
+    "iconId": 100636,
+    "heroId": 100636,
+    "officialName": "迷当大王",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h637": {
+    "iconId": 100637,
+    "heroId": 100637,
+    "officialName": "俄何烧戈",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h638": {
+    "iconId": 100638,
+    "heroId": 100638,
+    "officialName": "越吉",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h639": {
+    "iconId": 100639,
+    "heroId": 100639,
+    "officialName": "彻里吉",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h640": {
+    "iconId": 100640,
+    "heroId": 100640,
+    "officialName": "朵思大王",
+    "isSpCard": false,
+    "note": "q4 群-弓"
+  },
+  "h641": {
+    "iconId": 100641,
+    "heroId": 100641,
+    "officialName": "朱然",
+    "isSpCard": false,
+    "note": "q4 吴-步"
+  },
+  "h642": {
+    "iconId": 100642,
+    "heroId": 100642,
+    "officialName": "关索",
+    "isSpCard": false,
+    "note": "q4 蜀-骑"
+  },
+  "h643": {
+    "iconId": 100643,
+    "heroId": 100643,
+    "officialName": "文钦",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h644": {
+    "iconId": 100644,
+    "heroId": 100644,
+    "officialName": "王双",
+    "isSpCard": false,
+    "note": "q4 魏-步"
+  },
+  "h694": {
+    "iconId": 100694,
+    "heroId": 100694,
+    "officialName": "张邈",
+    "isSpCard": false,
+    "note": "q4 汉-骑"
+  },
+  "h695": {
+    "iconId": 100695,
+    "heroId": 100695,
+    "officialName": "刘岱",
+    "isSpCard": false,
+    "note": "q4 汉-骑"
+  },
+  "h696": {
+    "iconId": 100696,
+    "heroId": 100696,
+    "officialName": "孔融",
+    "isSpCard": false,
+    "note": "q4 汉-弓"
+  },
+  "h697": {
+    "iconId": 100697,
+    "heroId": 100697,
+    "officialName": "陶谦",
+    "isSpCard": false,
+    "note": "q4 汉-弓"
+  },
+  "h698": {
+    "iconId": 100698,
+    "heroId": 100698,
+    "officialName": "简雍",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h699": {
+    "iconId": 100699,
+    "heroId": 100699,
+    "officialName": "华歆",
+    "isSpCard": false,
+    "note": "q4 魏-弓"
+  },
+  "h700": {
+    "iconId": 100700,
+    "heroId": 100700,
+    "officialName": "朱治",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h710": {
+    "iconId": 100710,
+    "heroId": 100710,
+    "officialName": "嵇康",
+    "isSpCard": false,
+    "note": "q4 魏-步"
+  },
+  "h711": {
+    "iconId": 100711,
+    "heroId": 100711,
+    "officialName": "刘伶",
+    "isSpCard": false,
+    "note": "q4 晋-步"
+  },
+  "h712": {
+    "iconId": 100712,
+    "heroId": 100712,
+    "officialName": "阮籍",
+    "isSpCard": false,
+    "note": "q4 魏-步"
+  },
+  "h713": {
+    "iconId": 100713,
+    "heroId": 100713,
+    "officialName": "山涛",
+    "isSpCard": false,
+    "note": "q4 晋-弓"
+  },
+  "h714": {
+    "iconId": 100714,
+    "heroId": 100714,
+    "officialName": "向秀",
+    "isSpCard": false,
+    "note": "q4 晋-步"
+  },
+  "h715": {
+    "iconId": 100715,
+    "heroId": 100715,
+    "officialName": "阮咸",
+    "isSpCard": false,
+    "note": "q4 晋-步"
+  },
+  "h716": {
+    "iconId": 100716,
+    "heroId": 100716,
+    "officialName": "王戎",
+    "isSpCard": false,
+    "note": "q4 晋-骑"
+  },
+  "h717": {
+    "iconId": 100717,
+    "heroId": 100717,
+    "officialName": "司马攸",
+    "isSpCard": false,
+    "note": "q4 晋-弓"
+  },
+  "h718": {
+    "iconId": 100718,
+    "heroId": 100718,
+    "officialName": "文虎",
+    "isSpCard": false,
+    "note": "q4 晋-弓"
+  },
+  "h719": {
+    "iconId": 100719,
+    "heroId": 100719,
+    "officialName": "曹爽",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h721": {
+    "iconId": 100721,
+    "heroId": 100721,
+    "officialName": "成济",
+    "isSpCard": false,
+    "note": "q3 晋-步"
+  },
+  "h722": {
+    "iconId": 100722,
+    "heroId": 100722,
+    "officialName": "冯紞",
+    "isSpCard": false,
+    "note": "q3 晋-弓"
+  },
+  "h723": {
+    "iconId": 100723,
+    "heroId": 100723,
+    "officialName": "田续",
+    "isSpCard": false,
+    "note": "q3 晋-骑"
+  },
+  "h724": {
+    "iconId": 100724,
+    "heroId": 100724,
+    "officialName": "王业",
+    "isSpCard": false,
+    "note": "q3 晋-弓"
+  },
+  "h744": {
+    "iconId": 100280,
+    "heroId": 100744,
+    "officialName": "王子服",
+    "isSpCard": false,
+    "note": "q3 汉-步"
+  },
+  "h745": {
+    "iconId": 100283,
+    "heroId": 100745,
+    "officialName": "曹豹",
+    "isSpCard": false,
+    "note": "q3 汉-弓"
+  },
+  "h746": {
+    "iconId": 100284,
+    "heroId": 100746,
+    "officialName": "郑泰",
+    "isSpCard": false,
+    "note": "q3 汉-步"
+  },
+  "h747": {
+    "iconId": 100288,
+    "heroId": 100747,
+    "officialName": "杨彪",
+    "isSpCard": false,
+    "note": "q3 汉-骑"
+  },
+  "h748": {
+    "iconId": 100229,
+    "heroId": 100748,
+    "officialName": "朱灵",
+    "isSpCard": false,
+    "note": "q3 魏-弓"
+  },
+  "h749": {
+    "iconId": 100230,
+    "heroId": 100749,
+    "officialName": "牛金",
+    "isSpCard": false,
+    "note": "q3 魏-骑"
+  },
+  "h750": {
+    "iconId": 100223,
+    "heroId": 100750,
+    "officialName": "孙静",
+    "isSpCard": false,
+    "note": "q3 吴-弓"
+  },
+  "h751": {
+    "iconId": 100240,
+    "heroId": 100751,
+    "officialName": "吕范",
+    "isSpCard": false,
+    "note": "q3 吴-弓"
+  },
+  "h752": {
+    "iconId": 100247,
+    "heroId": 100752,
+    "officialName": "孙瑜",
+    "isSpCard": false,
+    "note": "q3 吴-弓"
+  },
+  "h753": {
+    "iconId": 100248,
+    "heroId": 100753,
+    "officialName": "骆统",
+    "isSpCard": false,
+    "note": "q3 吴-弓"
+  },
+  "h754": {
+    "iconId": 100321,
+    "heroId": 100754,
+    "officialName": "贺齐",
+    "isSpCard": false,
+    "note": "q3 吴-步"
+  },
+  "h755": {
+    "iconId": 100181,
+    "heroId": 100755,
+    "officialName": "程远志",
+    "isSpCard": false,
+    "note": "q3 群-步"
+  },
+  "h756": {
+    "iconId": 100182,
+    "heroId": 100756,
+    "officialName": "裴元绍",
+    "isSpCard": false,
+    "note": "q3 群-骑"
+  },
+  "h757": {
+    "iconId": 100183,
+    "heroId": 100757,
+    "officialName": "马元义",
+    "isSpCard": false,
+    "note": "q3 群-弓"
+  },
+  "h758": {
+    "iconId": 100266,
+    "heroId": 100758,
+    "officialName": "波才",
+    "isSpCard": false,
+    "note": "q3 群-骑"
+  },
+  "h759": {
+    "iconId": 100270,
+    "heroId": 100759,
+    "officialName": "邓茂",
+    "isSpCard": false,
+    "note": "q3 群-步"
+  },
+  "h760": {
+    "iconId": 100208,
+    "heroId": 100760,
+    "officialName": "曹昂",
+    "isSpCard": false,
+    "note": "q3 魏-骑"
+  },
+  "h761": {
+    "iconId": 100185,
+    "heroId": 100761,
+    "officialName": "许攸",
+    "isSpCard": false,
+    "note": "q3 群-弓"
+  },
+  "h762": {
+    "iconId": 100188,
+    "heroId": 100762,
+    "officialName": "郭图",
+    "isSpCard": false,
+    "note": "q3 群-弓"
+  },
+  "h763": {
+    "iconId": 100763,
+    "heroId": 100763,
+    "officialName": "荣晦",
+    "isSpCard": false,
+    "note": "q3 晋-步"
+  },
+  "h764": {
+    "iconId": 100764,
+    "heroId": 100764,
+    "officialName": "王衍",
+    "isSpCard": false,
+    "note": "q3 晋-弓"
+  },
+  "h765": {
+    "iconId": 100765,
+    "heroId": 100765,
+    "officialName": "黄皓",
+    "isSpCard": false,
+    "note": "q3 蜀-骑"
+  },
+  "h766": {
+    "iconId": 100766,
+    "heroId": 100766,
+    "officialName": "麋芳",
+    "isSpCard": false,
+    "note": "q3 蜀-步"
+  },
+  "h767": {
+    "iconId": 100767,
+    "heroId": 100767,
+    "officialName": "士仁",
+    "isSpCard": false,
+    "note": "q3 蜀-骑"
+  },
+  "h768": {
+    "iconId": 100768,
+    "heroId": 100768,
+    "officialName": "廖立",
+    "isSpCard": false,
+    "note": "q3 蜀-骑"
+  },
+  "h772": {
+    "iconId": 100772,
+    "heroId": 100772,
+    "officialName": "许攸",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h102006": {
+    "iconId": 100129,
+    "heroId": 102006,
+    "officialName": "关平",
+    "isSpCard": true,
+    "note": "q4 蜀-弓 SP 赛季"
+  },
+  "h102007": {
+    "iconId": 100081,
+    "heroId": 102007,
+    "officialName": "典韦",
+    "isSpCard": true,
+    "note": "q4 魏-步 SP 赛季"
+  },
+  "h102008": {
+    "iconId": 100091,
+    "heroId": 102008,
+    "officialName": "吴夫人",
+    "isSpCard": true,
+    "note": "q4 吴-骑 SP 赛季"
+  },
+  "h102009": {
+    "iconId": 100041,
+    "heroId": 102009,
+    "officialName": "张奂",
+    "isSpCard": true,
+    "note": "q4 汉-步 SP 赛季"
+  },
+  "h102010": {
+    "iconId": 100116,
+    "heroId": 102010,
+    "officialName": "袁术",
+    "isSpCard": true,
+    "note": "q4 群-步 SP 赛季"
+  },
+  "h1": {
+    "iconId": 100001,
+    "heroId": 100001,
+    "officialName": "献帝",
+    "isSpCard": false,
+    "note": "q4 汉-弓"
+  },
+  "h10": {
+    "iconId": 100010,
+    "heroId": 100010,
+    "officialName": "吕布",
+    "isSpCard": false,
+    "altIds": [
+      100661,
+      130661
+    ],
+    "altIcons": [
+      100010,
+      100010
+    ],
+    "note": "q5 群-骑"
+  },
+  "h38": {
+    "iconId": 100038,
+    "heroId": 100038,
+    "officialName": "王美人",
+    "isSpCard": false,
+    "note": "q4 汉-骑"
+  },
+  "h39": {
+    "iconId": 100039,
+    "heroId": 100039,
+    "officialName": "皇甫嵩",
+    "isSpCard": false,
+    "note": "q4 汉-骑"
+  },
+  "h40": {
+    "iconId": 100040,
+    "heroId": 100040,
+    "officialName": "朱儁",
+    "isSpCard": false,
+    "note": "q4 汉-弓"
+  },
+  "h41": {
+    "iconId": 100041,
+    "heroId": 100041,
+    "officialName": "张奂",
+    "isSpCard": false,
+    "note": "q4 汉-步"
+  },
+  "h43": {
+    "iconId": 100043,
+    "heroId": 100043,
+    "officialName": "孙坚",
+    "isSpCard": false,
+    "note": "q4 汉-骑"
+  },
+  "h44": {
+    "iconId": 100044,
+    "heroId": 100044,
+    "officialName": "刘备",
+    "isSpCard": false,
+    "note": "q4 汉-步"
+  },
+  "h45": {
+    "iconId": 100045,
+    "heroId": 100045,
+    "officialName": "鲍信",
+    "isSpCard": false,
+    "note": "q4 汉-弓"
+  },
+  "h46": {
+    "iconId": 100046,
+    "heroId": 100046,
+    "officialName": "董姬",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h47": {
+    "iconId": 100047,
+    "heroId": 100047,
+    "officialName": "严氏",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h48": {
+    "iconId": 100048,
+    "heroId": 100048,
+    "officialName": "邹氏",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h49": {
+    "iconId": 100049,
+    "heroId": 100049,
+    "officialName": "华雄",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h50": {
+    "iconId": 100050,
+    "heroId": 100050,
+    "officialName": "张辽",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h51": {
+    "iconId": 100051,
+    "heroId": 100051,
+    "officialName": "张梁",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h52": {
+    "iconId": 100052,
+    "heroId": 100052,
+    "officialName": "管亥",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h53": {
+    "iconId": 100053,
+    "heroId": 100053,
+    "officialName": "徐荣",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h54": {
+    "iconId": 100054,
+    "heroId": 100054,
+    "officialName": "张曼成",
+    "isSpCard": false,
+    "note": "q3 群-步"
+  },
+  "h57": {
+    "iconId": 100057,
+    "heroId": 100057,
+    "officialName": "田丰",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h58": {
+    "iconId": 100058,
+    "heroId": 100058,
+    "officialName": "颜良",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h59": {
+    "iconId": 100059,
+    "heroId": 100059,
+    "officialName": "文丑",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h60": {
+    "iconId": 100060,
+    "heroId": 100060,
+    "officialName": "吕姬",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h62": {
+    "iconId": 100062,
+    "heroId": 100062,
+    "officialName": "马腾",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h63": {
+    "iconId": 100063,
+    "heroId": 100063,
+    "officialName": "甘皇后",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h64": {
+    "iconId": 100064,
+    "heroId": 100064,
+    "officialName": "麋夫人",
+    "isSpCard": false,
+    "note": "q4 蜀-弓"
+  },
+  "h65": {
+    "iconId": 100065,
+    "heroId": 100065,
+    "officialName": "关羽",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h66": {
+    "iconId": 100066,
+    "heroId": 100066,
+    "officialName": "魏延",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h67": {
+    "iconId": 100067,
+    "heroId": 100067,
+    "officialName": "徐庶",
+    "isSpCard": false,
+    "note": "q4 蜀-骑"
+  },
+  "h68": {
+    "iconId": 100068,
+    "heroId": 100068,
+    "officialName": "张飞",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h69": {
+    "iconId": 100069,
+    "heroId": 100069,
+    "officialName": "庞统",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h71": {
+    "iconId": 100071,
+    "heroId": 100071,
+    "officialName": "马姬",
+    "isSpCard": false,
+    "note": "q4 蜀-骑 赛季"
+  },
+  "h76": {
+    "iconId": 100076,
+    "heroId": 100076,
+    "officialName": "卞夫人",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h77": {
+    "iconId": 100077,
+    "heroId": 100077,
+    "officialName": "丁夫人",
+    "isSpCard": false,
+    "note": "q4 魏-步"
+  },
+  "h78": {
+    "iconId": 100078,
+    "heroId": 100078,
+    "officialName": "郭嘉",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h79": {
+    "iconId": 100079,
+    "heroId": 100079,
+    "officialName": "夏侯惇",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h81": {
+    "iconId": 100081,
+    "heroId": 100081,
+    "officialName": "典韦",
+    "isSpCard": false,
+    "note": "q4 魏-步"
+  },
+  "h84": {
+    "iconId": 100084,
+    "heroId": 100084,
+    "officialName": "庞德",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h85": {
+    "iconId": 100085,
+    "heroId": 100085,
+    "officialName": "曹仁",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h86": {
+    "iconId": 100086,
+    "heroId": 100086,
+    "officialName": "周泰",
+    "isSpCard": false,
+    "note": "q4 吴-步"
+  },
+  "h87": {
+    "iconId": 100087,
+    "heroId": 100087,
+    "officialName": "徐盛",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h88": {
+    "iconId": 100088,
+    "heroId": 100088,
+    "officialName": "孙坚",
+    "isSpCard": false,
+    "note": "q4 吴-骑"
+  },
+  "h89": {
+    "iconId": 100089,
+    "heroId": 100089,
+    "officialName": "孙策",
+    "isSpCard": false,
+    "note": "q4 吴-骑"
+  },
+  "h91": {
+    "iconId": 100091,
+    "heroId": 100091,
+    "officialName": "吴夫人",
+    "isSpCard": false,
+    "note": "q4 吴-骑"
+  },
+  "h92": {
+    "iconId": 100092,
+    "heroId": 100092,
+    "officialName": "陆逊",
+    "isSpCard": false,
+    "note": "q4 吴-步"
+  },
+  "h93": {
+    "iconId": 100093,
+    "heroId": 100093,
+    "officialName": "徐夫人",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h94": {
+    "iconId": 100094,
+    "heroId": 100094,
+    "officialName": "小乔",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h95": {
+    "iconId": 100095,
+    "heroId": 100095,
+    "officialName": "大乔",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h102": {
+    "iconId": 100102,
+    "heroId": 100102,
+    "officialName": "王烈",
+    "isSpCard": false,
+    "note": "q3 汉-步"
+  },
+  "h104": {
+    "iconId": 100104,
+    "heroId": 100104,
+    "officialName": "刘虞",
+    "isSpCard": false,
+    "note": "q3 汉-骑"
+  },
+  "h110": {
+    "iconId": 100110,
+    "heroId": 100110,
+    "officialName": "李儒",
+    "isSpCard": false,
+    "note": "q4 群-弓"
+  },
+  "h111": {
+    "iconId": 100111,
+    "heroId": 100111,
+    "officialName": "周仓",
+    "isSpCard": false,
+    "note": "q3 群-步"
+  },
+  "h113": {
+    "iconId": 100113,
+    "heroId": 100113,
+    "officialName": "李肃",
+    "isSpCard": false,
+    "note": "q3 群-弓"
+  },
+  "h115": {
+    "iconId": 100115,
+    "heroId": 100115,
+    "officialName": "高顺",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h116": {
+    "iconId": 100116,
+    "heroId": 100116,
+    "officialName": "袁术",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h119": {
+    "iconId": 100119,
+    "heroId": 100119,
+    "officialName": "高览",
+    "isSpCard": false,
+    "note": "q3 群-步"
+  },
+  "h123": {
+    "iconId": 100123,
+    "heroId": 100123,
+    "officialName": "张郃",
+    "isSpCard": false,
+    "note": "q4 群-步"
+  },
+  "h126": {
+    "iconId": 100126,
+    "heroId": 100126,
+    "officialName": "祢衡",
+    "isSpCard": false,
+    "note": "q3 群-步"
+  },
+  "h129": {
+    "iconId": 100129,
+    "heroId": 100129,
+    "officialName": "关平",
+    "isSpCard": false,
+    "note": "q4 蜀-弓"
+  },
+  "h131": {
+    "iconId": 100131,
+    "heroId": 100131,
+    "officialName": "赵云",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h134": {
+    "iconId": 100134,
+    "heroId": 100134,
+    "officialName": "严颜",
+    "isSpCard": false,
+    "note": "q4 蜀-弓"
+  },
+  "h136": {
+    "iconId": 100136,
+    "heroId": 100136,
+    "officialName": "吴兰",
+    "isSpCard": false,
+    "note": "q3 蜀-骑"
+  },
+  "h137": {
+    "iconId": 100137,
+    "heroId": 100137,
+    "officialName": "雷铜",
+    "isSpCard": false,
+    "note": "q3 蜀-步"
+  },
+  "h139": {
+    "iconId": 100139,
+    "heroId": 100139,
+    "officialName": "马岱",
+    "isSpCard": false,
+    "note": "q4 蜀-骑"
+  },
+  "h140": {
+    "iconId": 100140,
+    "heroId": 100140,
+    "officialName": "马超",
+    "isSpCard": false,
+    "note": "q4 蜀-骑"
+  },
+  "h145": {
+    "iconId": 100145,
+    "heroId": 100145,
+    "officialName": "夏侯渊",
+    "isSpCard": false,
+    "note": "q4 魏-弓"
+  },
+  "h146": {
+    "iconId": 100146,
+    "heroId": 100146,
+    "officialName": "邓忠",
+    "isSpCard": false,
+    "note": "q3 魏-步"
+  },
+  "h147": {
+    "iconId": 100147,
+    "heroId": 100147,
+    "officialName": "曹洪",
+    "isSpCard": false,
+    "note": "q3 魏-骑"
+  },
+  "h148": {
+    "iconId": 100148,
+    "heroId": 100148,
+    "officialName": "曹彰",
+    "isSpCard": false,
+    "note": "q4 魏-骑"
+  },
+  "h149": {
+    "iconId": 100149,
+    "heroId": 100149,
+    "officialName": "程昱",
+    "isSpCard": false,
+    "note": "q4 魏-步"
+  },
+  "h150": {
+    "iconId": 100150,
+    "heroId": 100150,
+    "officialName": "荀攸",
+    "isSpCard": false,
+    "note": "q4 魏-步"
+  },
+  "h156": {
+    "iconId": 100156,
+    "heroId": 100156,
+    "officialName": "韩当",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h157": {
+    "iconId": 100157,
+    "heroId": 100157,
+    "officialName": "甘宁",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h158": {
+    "iconId": 100158,
+    "heroId": 100158,
+    "officialName": "黄盖",
+    "isSpCard": false,
+    "note": "q3 吴-步"
+  },
+  "h159": {
+    "iconId": 100159,
+    "heroId": 100159,
+    "officialName": "蒋钦",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h162": {
+    "iconId": 100162,
+    "heroId": 100162,
+    "officialName": "程普",
+    "isSpCard": false,
+    "note": "q4 吴-骑"
+  },
+  "h163": {
+    "iconId": 100163,
+    "heroId": 100163,
+    "officialName": "鲁肃",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h228": {
+    "iconId": 100228,
+    "heroId": 100228,
+    "officialName": "李通",
+    "isSpCard": false,
+    "note": "q3 魏-骑"
+  },
+  "h241": {
+    "iconId": 100241,
+    "heroId": 100241,
+    "officialName": "宋谦",
+    "isSpCard": false,
+    "note": "q3 吴-步"
+  },
+  "h243": {
+    "iconId": 100243,
+    "heroId": 100243,
+    "officialName": "孙桓",
+    "isSpCard": false,
+    "note": "q4 吴-弓"
+  },
+  "h245": {
+    "iconId": 100245,
+    "heroId": 100245,
+    "officialName": "董袭",
+    "isSpCard": false,
+    "note": "q4 吴-步"
+  },
+  "h265": {
+    "iconId": 100265,
+    "heroId": 100265,
+    "officialName": "侯成",
+    "isSpCard": false,
+    "note": "q3 群-骑"
+  },
+  "h268": {
+    "iconId": 100268,
+    "heroId": 100268,
+    "officialName": "张绣",
+    "isSpCard": false,
+    "note": "q4 群-骑"
+  },
+  "h269": {
+    "iconId": 100269,
+    "heroId": 100269,
+    "officialName": "魏续",
+    "isSpCard": false,
+    "note": "q3 群-弓"
+  },
+  "h271": {
+    "iconId": 100271,
+    "heroId": 100271,
+    "officialName": "袁氏兄弟",
+    "isSpCard": false,
+    "note": "q3 群-骑"
+  },
+  "h285": {
+    "iconId": 100285,
+    "heroId": 100285,
+    "officialName": "刘焉",
+    "isSpCard": false,
+    "note": "q3 汉-步"
+  },
+  "h314": {
+    "iconId": 100314,
+    "heroId": 100314,
+    "officialName": "辛宪英",
+    "isSpCard": false,
+    "note": "q4 魏-步 XP"
+  },
+  "h326": {
+    "iconId": 100326,
+    "heroId": 100326,
+    "officialName": "夏侯月姬",
+    "isSpCard": false,
+    "note": "q4 蜀-骑"
+  },
+  "h329": {
+    "iconId": 100329,
+    "heroId": 100329,
+    "officialName": "敬哀皇后",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h331": {
+    "iconId": 100331,
+    "heroId": 100331,
+    "officialName": "霍弋",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h334": {
+    "iconId": 100334,
+    "heroId": 100334,
+    "officialName": "黄权",
+    "isSpCard": false,
+    "note": "q4 蜀-步"
+  },
+  "h338": {
+    "iconId": 100338,
+    "heroId": 100338,
+    "officialName": "宋宪",
+    "isSpCard": false,
+    "note": "q3 群-骑"
+  },
+  "h340": {
+    "iconId": 100340,
+    "heroId": 100340,
+    "officialName": "于吉",
+    "isSpCard": false,
+    "note": "q4 群-弓"
+  },
+  "h342": {
+    "iconId": 100342,
+    "heroId": 100342,
+    "officialName": "张横",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h343": {
+    "iconId": 100343,
+    "heroId": 100343,
+    "officialName": "李堪",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h344": {
+    "iconId": 100344,
+    "heroId": 100344,
+    "officialName": "马玩",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h345": {
+    "iconId": 100345,
+    "heroId": 100345,
+    "officialName": "杨秋",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h346": {
+    "iconId": 100346,
+    "heroId": 100346,
+    "officialName": "侯选",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h347": {
+    "iconId": 100347,
+    "heroId": 100347,
+    "officialName": "程银",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h348": {
+    "iconId": 100348,
+    "heroId": 100348,
+    "officialName": "成宜",
+    "isSpCard": false,
+    "note": "q4 群-骑 赛季"
+  },
+  "h351": {
+    "iconId": 100351,
+    "heroId": 100351,
+    "officialName": "张任",
+    "isSpCard": false,
+    "note": "q4 群-弓"
+  },
+  "h100042": {
+    "iconId": 100042,
+    "heroId": 100042,
+    "officialName": "曹操",
+    "isSpCard": false,
+    "note": "q4 汉-骑"
+  }
+}

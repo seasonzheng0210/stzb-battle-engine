@@ -1,0 +1,916 @@
+{
+  "baizhan_wuqie": [
+    {
+      "base": 200.0,
+      "growth": 0.0,
+      "official": 200252,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 21425203
+    }
+  ],
+  "baozha": [
+    {
+      "base": 98.0,
+      "growth": 0.975,
+      "official": 200138,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 20013801
+    }
+  ],
+  "bugong": [
+    {
+      "base": 83.0,
+      "growth": 0.725,
+      "official": 200622,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 21062201
+    }
+  ],
+  "chouce_juedao": [
+    {
+      "base": 250.0,
+      "growth": 2.5,
+      "official": 200953,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20095301
+    }
+  ],
+  "danqijiuzhu": [
+    {
+      "base": 25.0,
+      "growth": 0.125,
+      "official": 200862,
+      "segment": 1,
+      "label": "造成伤害降低",
+      "detail": 21086212
+    }
+  ],
+  "daoxing_xianzu": [
+    {
+      "base": 50.0,
+      "growth": 0.3,
+      "official": 200684,
+      "segment": 1,
+      "label": "防御降低",
+      "detail": 20068401
+    },
+    {
+      "base": 50.0,
+      "growth": 0.3,
+      "official": 200684,
+      "segment": 2,
+      "label": "谋略降低",
+      "detail": 20068402
+    },
+    {
+      "base": 150.0,
+      "growth": 1.575,
+      "official": 200684,
+      "segment": 3,
+      "label": "策略伤害",
+      "detail": 20068403
+    }
+  ],
+  "digong_jiangjun": [
+    {
+      "base": 136.0,
+      "growth": 1.45,
+      "official": 200796,
+      "segment": 1,
+      "label": "策略攻击伤害",
+      "detail": 20079601
+    },
+    {
+      "base": 24.0,
+      "growth": 0.175,
+      "official": 200796,
+      "segment": 2,
+      "label": "防御属性降低",
+      "detail": 20079603
+    },
+    {
+      "base": 24.0,
+      "growth": 0.175,
+      "official": 200796,
+      "segment": 3,
+      "label": "谋略属性降低",
+      "detail": 20079604
+    },
+    {
+      "base": 24.0,
+      "growth": 0.175,
+      "official": 200796,
+      "segment": 4,
+      "label": "防御属性提高",
+      "detail": 20079614
+    },
+    {
+      "base": 24.0,
+      "growth": 0.175,
+      "official": 200796,
+      "segment": 5,
+      "label": "谋略属性提高",
+      "detail": 20079615
+    }
+  ],
+  "dingzujiangdong": [
+    {
+      "base": 75.0,
+      "growth": 0.75,
+      "official": 200844,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 20084402
+    },
+    {
+      "base": 75.0,
+      "growth": 0.75,
+      "official": 200844,
+      "segment": 2,
+      "label": "休整恢复率",
+      "detail": 20084401
+    },
+    {
+      "base": 17.0,
+      "growth": 0.125,
+      "official": 200844,
+      "segment": 3,
+      "label": "增伤",
+      "detail": 20084414
+    }
+  ],
+  "famou": [
+    {
+      "base": 209.0,
+      "growth": 2.175,
+      "official": 200683,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20068301
+    }
+  ],
+  "fangyuan": [
+    {
+      "base": 20.0,
+      "growth": 0.0,
+      "official": 200716,
+      "segment": 1,
+      "label": "普通攻击伤害降低",
+      "detail": 20071601
+    },
+    {
+      "base": 16.8,
+      "growth": 0.085,
+      "official": 200716,
+      "segment": 2,
+      "label": "战法伤害提高",
+      "detail": 20071602
+    },
+    {
+      "base": 16.8,
+      "growth": 0.085,
+      "official": 200716,
+      "segment": 3,
+      "label": "追击战法伤害提高",
+      "detail": 20071603
+    }
+  ],
+  "fengsheng_heli": [
+    {
+      "base": 130.0,
+      "growth": 1.3,
+      "official": 200850,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20085001
+    }
+  ],
+  "fengshi": [
+    {
+      "base": 18.0,
+      "growth": 0.1,
+      "official": 200718,
+      "segment": 1,
+      "label": "战法伤害提高",
+      "detail": 20071801
+    },
+    {
+      "base": 25.0,
+      "growth": 0.0,
+      "official": 200718,
+      "segment": 2,
+      "label": "普通攻击伤害降低",
+      "detail": 20071802
+    }
+  ],
+  "fubing": [
+    {
+      "base": 105.2,
+      "growth": 1.015,
+      "official": 200114,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20011401
+    }
+  ],
+  "heyi": [
+    {
+      "base": 49.0,
+      "growth": 0.175,
+      "official": 200717,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 21071701
+    }
+  ],
+  "huoji": [
+    {
+      "base": 192.0,
+      "growth": 1.9,
+      "official": 200722,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20072201
+    }
+  ],
+  "huojian": [
+    {
+      "base": 69.0,
+      "growth": 0.675,
+      "official": 200117,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20011701
+    }
+  ],
+  "huoshaolianying": [
+    {
+      "base": 50.0,
+      "growth": 0.5,
+      "official": 200263,
+      "segment": 1,
+      "label": "火攻",
+      "detail": 21126301
+    },
+    {
+      "base": 5.0,
+      "growth": 0.025,
+      "official": 200263,
+      "segment": 2,
+      "label": "受伤提升",
+      "detail": 21126302
+    },
+    {
+      "base": 120.0,
+      "growth": 1.2,
+      "official": 200263,
+      "segment": 3,
+      "label": "燃烧",
+      "detail": 21026314
+    }
+  ],
+  "jianruo_gongmei": [
+    {
+      "base": 159.0,
+      "growth": 1.55,
+      "official": 200829,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20082912
+    }
+  ],
+  "jianshou_bingfa": [
+    {
+      "base": 28.0,
+      "growth": 0.35,
+      "official": 200620,
+      "segment": 1,
+      "label": "减伤",
+      "detail": 20062001
+    }
+  ],
+  "jiatu": [
+    {
+      "base": 13.0,
+      "growth": 0.1,
+      "official": 200202,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20020201
+    }
+  ],
+  "jieliang": [
+    {
+      "base": 13.0,
+      "growth": 0.1,
+      "official": 200203,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20020301
+    }
+  ],
+  "jijiao_zhishi": [
+    {
+      "base": 143.0,
+      "growth": 1.475,
+      "official": 200673,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20067312
+    }
+  ],
+  "jijiu": [
+    {
+      "base": 108.0,
+      "growth": 1.1,
+      "official": 200137,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 20013701
+    }
+  ],
+  "jinche_chijie": [
+    {
+      "base": 50.0,
+      "growth": 0.125,
+      "official": 200295,
+      "segment": 1,
+      "label": "发动几率",
+      "detail": 20029502
+    },
+    {
+      "base": 150.0,
+      "growth": 0.8,
+      "official": 200295,
+      "segment": 2,
+      "label": "急救",
+      "detail": 21429501
+    }
+  ],
+  "jinyan": [
+    {
+      "base": 16.0,
+      "growth": 0.1,
+      "official": 200670,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20067001
+    }
+  ],
+  "jishui_zhiji": [
+    {
+      "base": 180.0,
+      "growth": 1.5,
+      "official": 200992,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20099201
+    },
+    {
+      "base": 20.0,
+      "growth": 0.0,
+      "official": 200992,
+      "segment": 2,
+      "label": "谋略降低",
+      "detail": 20099202
+    }
+  ],
+  "jiufa_zhongyuan": [
+    {
+      "base": 5.0,
+      "growth": 0.025,
+      "official": 200290,
+      "segment": 1,
+      "label": "策略攻击伤害提高",
+      "detail": 20029002
+    },
+    {
+      "base": 5.0,
+      "growth": 0.025,
+      "official": 200290,
+      "segment": 2,
+      "label": "攻击伤害提高",
+      "detail": 20029003
+    },
+    {
+      "base": 90.0,
+      "growth": 0.0,
+      "official": 200290,
+      "segment": 3,
+      "label": "攻击伤害",
+      "detail": 21029001
+    },
+    {
+      "base": 90.0,
+      "growth": 0.95,
+      "official": 200290,
+      "segment": 4,
+      "label": "策略攻击伤害",
+      "detail": 21029002
+    }
+  ],
+  "jiuzhan_shumou": [
+    {
+      "base": 5.0,
+      "growth": 0.025,
+      "official": 200959,
+      "segment": 1,
+      "label": "策略增伤",
+      "detail": 20095901
+    }
+  ],
+  "jiyu_fuili": [
+    {
+      "base": 140.0,
+      "growth": 1.3,
+      "official": 200857,
+      "segment": 1,
+      "label": "策略攻击伤害（第 1 次）",
+      "detail": 20085701
+    },
+    {
+      "base": 156.0,
+      "growth": 1.45,
+      "official": 200857,
+      "segment": 2,
+      "label": "恐慌",
+      "detail": 20085702
+    },
+    {
+      "base": 140.0,
+      "growth": 1.3,
+      "official": 200857,
+      "segment": 3,
+      "label": "策略攻击伤害（第 2 次）",
+      "detail": 20085713
+    },
+    {
+      "base": 156.0,
+      "growth": 1.45,
+      "official": 200857,
+      "segment": 4,
+      "label": "燃烧",
+      "detail": 20085714
+    }
+  ],
+  "juedao": [
+    {
+      "base": 105.0,
+      "growth": 1.05,
+      "official": 200124,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20012401
+    }
+  ],
+  "juxian_jueji": [
+    {
+      "base": 60.0,
+      "growth": 0.6,
+      "official": 200269,
+      "segment": 1,
+      "label": "急救",
+      "detail": 21326901
+    },
+    {
+      "base": 100.0,
+      "growth": 1.0,
+      "official": 200269,
+      "segment": 2,
+      "label": "策略攻击伤害",
+      "detail": 21426901
+    }
+  ],
+  "kuidi": [
+    {
+      "base": 79.8,
+      "growth": 0.785,
+      "official": 200121,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20012101
+    }
+  ],
+  "langyan": [
+    {
+      "base": 47.6,
+      "growth": 0.42,
+      "official": 200128,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20012801
+    }
+  ],
+  "leishi_yingji": [
+    {
+      "base": 200.0,
+      "growth": 0.0,
+      "official": 200900,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 21190001
+    }
+  ],
+  "lianhuan": [
+    {
+      "base": 132.0,
+      "growth": 1.4,
+      "official": 200758,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20075801
+    },
+    {
+      "base": 198.0,
+      "growth": 2.1,
+      "official": 200758,
+      "segment": 2,
+      "label": "策略伤害",
+      "detail": 20075812
+    }
+  ],
+  "lianzhong_dingqi": [
+    {
+      "base": 85.0,
+      "growth": 0.75,
+      "official": 200267,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20026702
+    }
+  ],
+  "luanzhen": [
+    {
+      "base": 15.0,
+      "growth": 0.125,
+      "official": 200200,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20020001
+    }
+  ],
+  "luoshi": [
+    {
+      "base": 92.2,
+      "growth": 0.89,
+      "official": 200123,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20012301
+    }
+  ],
+  "qianggong_bingfa": [
+    {
+      "base": 28.0,
+      "growth": 0.35,
+      "official": 200619,
+      "segment": 1,
+      "label": "伤害提升",
+      "detail": 20061901
+    }
+  ],
+  "qishu_zhechong": [
+    {
+      "base": 116.0,
+      "growth": 1.15,
+      "official": 200977,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20097701
+    }
+  ],
+  "qixi": [
+    {
+      "base": 121.0,
+      "growth": 1.2,
+      "official": 200229,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20022901
+    }
+  ],
+  "quanjun_tuji": [
+    {
+      "base": 145.0,
+      "growth": 0.0,
+      "official": 200731,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20073112
+    }
+  ],
+  "quzhu": [
+    {
+      "base": 110.0,
+      "growth": 1.0,
+      "official": 200131,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20013101
+    }
+  ],
+  "sata_ruxing": [
+    {
+      "base": 36.0,
+      "growth": 0.2,
+      "official": 200929,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20092901
+    }
+  ],
+  "shengdi_yiqiang": [
+    {
+      "base": 120.0,
+      "growth": 0.3,
+      "official": 200261,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 20026101
+    }
+  ],
+  "shengfu_xianzheng": [
+    {
+      "base": 75.0,
+      "growth": 0.0,
+      "official": 200981,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 21098103
+    }
+  ],
+  "shiji": [
+    {
+      "base": 20.0,
+      "growth": 0.15,
+      "official": 200687,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 21268701
+    },
+    {
+      "base": 30.0,
+      "growth": 0.25,
+      "official": 200687,
+      "segment": 2,
+      "label": "策略伤害",
+      "detail": 21168701
+    }
+  ],
+  "shimian_maifu": [
+    {
+      "base": 130.0,
+      "growth": 1.375,
+      "official": 200715,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20071501
+    }
+  ],
+  "shoujing_quedi": [
+    {
+      "base": 10.0,
+      "growth": 0.05,
+      "official": 200277,
+      "segment": 1,
+      "label": "受到恢复效果提高",
+      "detail": 20027701
+    },
+    {
+      "base": 10.0,
+      "growth": 0.05,
+      "official": 200277,
+      "segment": 2,
+      "label": "指定战法伤害提高",
+      "detail": 20027702
+    },
+    {
+      "base": 10.0,
+      "growth": 0.05,
+      "official": 200277,
+      "segment": 3,
+      "label": "指定战法伤害提高",
+      "detail": 20027703
+    },
+    {
+      "base": 100.0,
+      "growth": 0.7,
+      "official": 200277,
+      "segment": 4,
+      "label": "策略攻击伤害（6 回合）",
+      "detail": 21027712
+    },
+    {
+      "base": 100.0,
+      "growth": 0.7,
+      "official": 200277,
+      "segment": 5,
+      "label": "策略攻击伤害（8 回合）",
+      "detail": 21127712
+    }
+  ],
+  "shoulong": [
+    {
+      "base": 82.0,
+      "growth": 0.775,
+      "official": 200133,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 20013301
+    }
+  ],
+  "shuiyan_qijun": [
+    {
+      "base": 205.0,
+      "growth": 2.25,
+      "official": 200122,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20012201
+    }
+  ],
+  "suzhan_bingfa": [
+    {
+      "base": 28.0,
+      "growth": 0.35,
+      "official": 200621,
+      "segment": 1,
+      "label": "伤害提升",
+      "detail": 20062101
+    }
+  ],
+  "taoyuanjieyi": [
+    {
+      "base": 160.0,
+      "growth": 0.925,
+      "official": 200784,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 21078401
+    },
+    {
+      "base": 120.0,
+      "growth": 0.8,
+      "official": 200784,
+      "segment": 2,
+      "label": "策略伤害",
+      "detail": 21178401
+    }
+  ],
+  "wangfeng_erjiang": [
+    {
+      "base": 108.0,
+      "growth": 1.0,
+      "official": 200982,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20098201
+    },
+    {
+      "base": 108.0,
+      "growth": 1.0,
+      "official": 200982,
+      "segment": 2,
+      "label": "策略伤害",
+      "detail": 20098202
+    },
+    {
+      "base": 98.0,
+      "growth": 0.9,
+      "official": 200982,
+      "segment": 3,
+      "label": "恐慌伤害",
+      "detail": 21198201
+    }
+  ],
+  "weiya": [
+    {
+      "base": 15.0,
+      "growth": 0.125,
+      "official": 200199,
+      "segment": 1,
+      "label": "伤害提升",
+      "detail": 20019901
+    }
+  ],
+  "weiya_kunjun": [
+    {
+      "base": 210.0,
+      "growth": 2.25,
+      "official": 200125,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20012501
+    }
+  ],
+  "weizhen_xiaoyao": [
+    {
+      "base": 24.0,
+      "growth": 0.1,
+      "official": 200926,
+      "segment": 1,
+      "label": "受伤提升",
+      "detail": 20092625
+    },
+    {
+      "base": 125.0,
+      "growth": 0.0,
+      "official": 200926,
+      "segment": 2,
+      "label": "动摇",
+      "detail": 20092624
+    }
+  ],
+  "xichu_haizhang": [
+    {
+      "base": 132.0,
+      "growth": 1.275,
+      "official": 200917,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20091701
+    },
+    {
+      "base": 165.0,
+      "growth": 1.625,
+      "official": 200917,
+      "segment": 2,
+      "label": "策略伤害",
+      "detail": 20091712
+    }
+  ],
+  "xiuzheng": [
+    {
+      "base": 87.0,
+      "growth": 0.775,
+      "official": 200134,
+      "segment": 1,
+      "label": "恢复率",
+      "detail": 20013401
+    }
+  ],
+  "yifudangguan": [
+    {
+      "base": 50.0,
+      "growth": 0.375,
+      "official": 200674,
+      "segment": 1,
+      "label": "伤害降低",
+      "detail": 21067401
+    }
+  ],
+  "youdi": [
+    {
+      "base": 39.0,
+      "growth": 0.05,
+      "official": 200212,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20021202
+    }
+  ],
+  "youdi_shenru": [
+    {
+      "base": 136.0,
+      "growth": 1.0,
+      "official": 201008,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 22100801
+    }
+  ],
+  "youji": [
+    {
+      "base": 125.0,
+      "growth": 0.0,
+      "official": 200666,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 20066601
+    }
+  ],
+  "yuxue": [
+    {
+      "base": 75.0,
+      "growth": 0.0,
+      "official": 200110,
+      "segment": 1,
+      "label": "伤害提升",
+      "detail": 20011001
+    }
+  ],
+  "zhongmou_buxie": [
+    {
+      "base": 194.0,
+      "growth": 1.925,
+      "official": 200800,
+      "segment": 1,
+      "label": "策略伤害",
+      "detail": 21180001
+    }
+  ]
+}

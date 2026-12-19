@@ -1,0 +1,2143 @@
+{
+ "note": "网络搜集补证（2026-12-05）：语料库 125 将中 35 将无引证，逐将 WebSearch 搜攻略补齐。只录攻略原文明确写的值，不推断；XP蒋琬/骊姬 无可靠证据未录。kind: points/troop/treasure/chenshou；troop payload {troop,traits,alt}；treasure payload {v,affix}；affix-only 证据 v 写「通用宝物」。 ｜ 2026-12-06 补宝物搜证 22 条（S1 六大阵营宝物推荐 / S2 优神全武将宝物 / S3 周仓篇）",
+ "fills": [
+  {
+   "hero": "关羽",
+   "kind": "points",
+   "payload": {
+    "v": "15速+全攻"
+   },
+   "src": "web:关羽武将解析（大神）",
+   "quote": "先卷15点速度保证先手，其余全攻"
+  },
+  {
+   "hero": "关羽",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:关羽武将解析（大神）",
+   "quote": "全攻加点"
+  },
+  {
+   "hero": "关羽",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "出奇"
+    ],
+    "alt": "轻骑兵"
+   },
+   "src": "web:关羽武将解析（大神）",
+   "quote": "轻骑 疾行出奇/扰后"
+  },
+  {
+   "hero": "关羽",
+   "kind": "treasure",
+   "payload": {
+    "v": "乌号",
+    "affix": "熟虑"
+   },
+   "src": "web:关羽武将解析（大神）",
+   "quote": "乌号/掩日熟虑刚需"
+  },
+  {
+   "hero": "关羽",
+   "kind": "treasure",
+   "payload": {
+    "v": "掩日",
+    "affix": "熟虑"
+   },
+   "src": "web:关羽武将解析（大神）",
+   "quote": "乌号/掩日熟虑刚需"
+  },
+  {
+   "hero": "关羽",
+   "kind": "treasure",
+   "payload": {
+    "v": "钜黍"
+   },
+   "src": "web:关羽配将攻略",
+   "quote": "钜黍"
+  },
+  {
+   "hero": "关羽",
+   "kind": "treasure",
+   "payload": {
+    "v": "彤素",
+    "affix": "英勇"
+   },
+   "src": "web:关羽配将攻略",
+   "quote": "彤素英勇"
+  },
+  {
+   "hero": "关羽",
+   "kind": "chenshou",
+   "payload": {
+    "v": "纵横",
+    "note": "转魏阵营"
+   },
+   "src": "web:关羽武将解析（大神）",
+   "quote": "陈寿转魏"
+  },
+  {
+   "hero": "诸葛亮",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:S3弓诸葛配将攻略",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "诸葛亮",
+   "kind": "troop",
+   "payload": {
+    "troop": "长弓兵",
+    "traits": [
+     "地利",
+     "迂回"
+    ]
+   },
+   "src": "web:S3弓诸葛配将攻略",
+   "quote": "长弓 地利迂回"
+  },
+  {
+   "hero": "诸葛亮",
+   "kind": "treasure",
+   "payload": {
+    "v": "棕竹扇",
+    "affix": "仁风"
+   },
+   "src": "web:S3弓诸葛配将攻略",
+   "quote": "棕竹扇仁风"
+  },
+  {
+   "hero": "诸葛亮",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣"
+   },
+   "src": "web:S3弓诸葛配将攻略",
+   "quote": "别鸣"
+  },
+  {
+   "hero": "诸葛亮",
+   "kind": "treasure",
+   "payload": {
+    "v": "徐氏匕首",
+    "affix": "天资"
+   },
+   "src": "web:S3弓诸葛配将攻略",
+   "quote": "徐氏匕首天资"
+  },
+  {
+   "hero": "XP马良",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:XP马良配将攻略",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "XP马良",
+   "kind": "troop",
+   "payload": {
+    "troop": "重步兵",
+    "traits": [
+     "守备",
+     "勇毅"
+    ]
+   },
+   "src": "web:XP马良配将攻略",
+   "quote": "重步 守备勇毅"
+  },
+  {
+   "hero": "XP马良",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "坚忍"
+   },
+   "src": "web:XP马良配将攻略",
+   "quote": "博浪坚忍"
+  },
+  {
+   "hero": "XP马良",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "仁心"
+   },
+   "src": "web:XP马良配将攻略",
+   "quote": "博浪仁心"
+  },
+  {
+   "hero": "XP马良",
+   "kind": "treasure",
+   "payload": {
+    "v": "仁风",
+    "affix": "艮止"
+   },
+   "src": "web:XP马良配将攻略",
+   "quote": "仁风艮止"
+  },
+  {
+   "hero": "XP马良",
+   "kind": "chenshou",
+   "payload": {
+    "v": "出师·持重"
+   },
+   "src": "web:XP马良配将攻略",
+   "quote": "陈寿出师持重"
+  },
+  {
+   "hero": "XP马良",
+   "kind": "chenshou",
+   "payload": {
+    "v": "精进·谋"
+   },
+   "src": "web:XP马良配将攻略",
+   "quote": "精进谋"
+  },
+  {
+   "hero": "黄忠",
+   "kind": "points",
+   "payload": {
+    "v": "全防"
+   },
+   "src": "web:老版黄忠武将解析",
+   "quote": "防御加点（前锋承伤位）"
+  },
+  {
+   "hero": "黄忠",
+   "kind": "troop",
+   "payload": {
+    "troop": "禁卫",
+    "traits": [
+     "勇毅",
+     "固阵"
+    ]
+   },
+   "src": "web:老版黄忠武将解析",
+   "quote": "禁卫 勇毅固阵"
+  },
+  {
+   "hero": "黄忠",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "坚忍"
+   },
+   "src": "web:老版黄忠武将解析",
+   "quote": "博浪坚忍"
+  },
+  {
+   "hero": "黄月英",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:黄月英配将攻略",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "黄月英",
+   "kind": "points",
+   "payload": {
+    "v": "全防"
+   },
+   "src": "web:黄月英前锋百战攻略",
+   "quote": "前锋百战全防"
+  },
+  {
+   "hero": "黄月英",
+   "kind": "troop",
+   "payload": {
+    "troop": "长枪兵",
+    "traits": [
+     "守备",
+     "勇毅"
+    ]
+   },
+   "src": "web:黄月英配将攻略",
+   "quote": "长枪 守备勇毅"
+  },
+  {
+   "hero": "黄月英",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "仁心"
+   },
+   "src": "web:黄月英配将攻略",
+   "quote": "博浪仁心"
+  },
+  {
+   "hero": "黄月英",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "颖悟"
+   },
+   "src": "web:黄月英配将攻略",
+   "quote": "游飘颖悟"
+  },
+  {
+   "hero": "蒋钦",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:蒋钦武将解析",
+   "quote": "全攻加点"
+  },
+  {
+   "hero": "蒋钦",
+   "kind": "troop",
+   "payload": {
+    "troop": "弩兵",
+    "traits": [
+     "地利",
+     "齐射"
+    ],
+    "alt": "长弓兵"
+   },
+   "src": "web:蒋钦武将解析",
+   "quote": "弩 地利齐射 / 长弓散射齐射"
+  },
+  {
+   "hero": "蒋钦",
+   "kind": "troop",
+   "payload": {
+    "troop": "长弓兵",
+    "traits": [
+     "散射",
+     "齐射"
+    ]
+   },
+   "src": "web:蒋钦武将解析",
+   "quote": "长弓散射齐射"
+  },
+  {
+   "hero": "蒋钦",
+   "kind": "treasure",
+   "payload": {
+    "v": "元戎",
+    "affix": "骁锐"
+   },
+   "src": "web:蒋钦武将解析",
+   "quote": "元戎 骁锐蓄锐"
+  },
+  {
+   "hero": "蒋钦",
+   "kind": "chenshou",
+   "payload": {
+    "v": "出师·持重"
+   },
+   "src": "web:蒋钦武将解析",
+   "quote": "陈寿出师持重"
+  },
+  {
+   "hero": "张昭",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:张昭武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "张昭",
+   "kind": "troop",
+   "payload": {
+    "troop": "长弓兵",
+    "traits": [
+     "地利",
+     "迂回"
+    ]
+   },
+   "src": "web:张昭武将解析",
+   "quote": "长弓 地利迂回"
+  },
+  {
+   "hero": "张昭",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "坚忍"
+   },
+   "src": "web:张昭武将解析",
+   "quote": "博浪坚忍/机敏"
+  },
+  {
+   "hero": "张昭",
+   "kind": "treasure",
+   "payload": {
+    "v": "大将"
+   },
+   "src": "web:张昭武将解析",
+   "quote": "大将"
+  },
+  {
+   "hero": "张昭",
+   "kind": "chenshou",
+   "payload": {
+    "v": "出师·持重"
+   },
+   "src": "web:张昭武将解析",
+   "quote": "陈寿持重"
+  },
+  {
+   "hero": "何太后",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:何太后武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "何太后",
+   "kind": "points",
+   "payload": {
+    "v": "全防"
+   },
+   "src": "web:何太后前锋攻略",
+   "quote": "前锋全防"
+  },
+  {
+   "hero": "何太后",
+   "kind": "troop",
+   "payload": {
+    "troop": "禁卫",
+    "traits": [
+     "固阵",
+     "守备",
+     "勇毅"
+    ]
+   },
+   "src": "web:何太后武将解析",
+   "quote": "禁卫 固阵守备勇毅"
+  },
+  {
+   "hero": "何太后",
+   "kind": "treasure",
+   "payload": {
+    "v": "徐氏匕首",
+    "affix": "天资"
+   },
+   "src": "web:何太后武将解析",
+   "quote": "天资匕首"
+  },
+  {
+   "hero": "何太后",
+   "kind": "treasure",
+   "payload": {
+    "v": "通用宝物",
+    "affix": "艮止"
+   },
+   "src": "web:何太后武将解析",
+   "quote": "艮止词条宝物"
+  },
+  {
+   "hero": "何太后",
+   "kind": "treasure",
+   "payload": {
+    "v": "通用宝物",
+    "affix": "仁心"
+   },
+   "src": "web:何太后武将解析",
+   "quote": "仁心词条宝物"
+  },
+  {
+   "hero": "颜良＆文丑",
+   "kind": "points",
+   "payload": {
+    "v": "全防"
+   },
+   "src": "web:颜良文丑形兵攻略",
+   "quote": "前锋形兵重步全防"
+  },
+  {
+   "hero": "颜良＆文丑",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:颜良文丑骑版攻略",
+   "quote": "骑版全攻"
+  },
+  {
+   "hero": "颜良＆文丑",
+   "kind": "troop",
+   "payload": {
+    "troop": "重步兵",
+    "traits": []
+   },
+   "src": "web:颜良文丑形兵攻略",
+   "quote": "前锋形兵重步"
+  },
+  {
+   "hero": "颜良＆文丑",
+   "kind": "treasure",
+   "payload": {
+    "v": "铁钺"
+   },
+   "src": "web:颜良文丑武将解析",
+   "quote": "铁钺/防御反击词条"
+  },
+  {
+   "hero": "孙策",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:孙策武将解析",
+   "quote": "全攻加点"
+  },
+  {
+   "hero": "孙策",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "扰后"
+    ],
+    "alt": "重骑兵"
+   },
+   "src": "web:孙策武将解析",
+   "quote": "轻骑 疾行扰后"
+  },
+  {
+   "hero": "孙策",
+   "kind": "troop",
+   "payload": {
+    "troop": "重骑兵",
+    "traits": [
+     "出奇",
+     "难测"
+    ]
+   },
+   "src": "web:孙策武将解析",
+   "quote": "重骑 出奇难测"
+  },
+  {
+   "hero": "孙策",
+   "kind": "treasure",
+   "payload": {
+    "v": "钜黍",
+    "affix": "骁锐"
+   },
+   "src": "web:孙策武将解析",
+   "quote": "钜黍骁锐"
+  },
+  {
+   "hero": "孙策",
+   "kind": "treasure",
+   "payload": {
+    "v": "彤素"
+   },
+   "src": "web:孙策武将解析",
+   "quote": "彤素"
+  },
+  {
+   "hero": "孙策",
+   "kind": "treasure",
+   "payload": {
+    "v": "屈卢"
+   },
+   "src": "web:孙策武将解析",
+   "quote": "屈卢"
+  },
+  {
+   "hero": "褒姒",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:褒姒武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "褒姒",
+   "kind": "points",
+   "payload": {
+    "v": "速度超曹操后全谋"
+   },
+   "src": "web:褒姒武将解析",
+   "quote": "速度超曹操后全谋"
+  },
+  {
+   "hero": "褒姒",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "扰后",
+     "疾行"
+    ],
+    "alt": "象兵"
+   },
+   "src": "web:褒姒武将解析",
+   "quote": "轻骑 扰后疾行/象兵"
+  },
+  {
+   "hero": "褒姒",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "天资"
+   },
+   "src": "web:褒姒武将解析",
+   "quote": "游飘天资"
+  },
+  {
+   "hero": "褒姒",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "颖悟"
+   },
+   "src": "web:褒姒武将解析",
+   "quote": "游飘颖悟"
+  },
+  {
+   "hero": "褒姒",
+   "kind": "chenshou",
+   "payload": {
+    "v": "精进·谋"
+   },
+   "src": "web:褒姒武将解析",
+   "quote": "精进谋"
+  },
+  {
+   "hero": "褒姒",
+   "kind": "chenshou",
+   "payload": {
+    "v": "纵横",
+    "note": "转魏阵营"
+   },
+   "src": "web:褒姒武将解析",
+   "quote": "纵横转魏"
+  },
+  {
+   "hero": "孙鲁班",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:孙鲁班武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "孙鲁班",
+   "kind": "troop",
+   "payload": {
+    "troop": "长弓兵",
+    "traits": [
+     "地利",
+     "迂回"
+    ],
+    "alt": "死士"
+   },
+   "src": "web:孙鲁班武将解析",
+   "quote": "长弓/死士 地利迂回"
+  },
+  {
+   "hero": "孙鲁班",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "筹算"
+   },
+   "src": "web:孙鲁班武将解析",
+   "quote": "游飘筹算"
+  },
+  {
+   "hero": "马云禄",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:马云禄武将解析",
+   "quote": "全攻加点"
+  },
+  {
+   "hero": "马云禄",
+   "kind": "points",
+   "payload": {
+    "v": "速度超马岱后全攻"
+   },
+   "src": "web:马云禄武将解析",
+   "quote": "速度超马岱后全攻"
+  },
+  {
+   "hero": "马云禄",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "扰后"
+    ],
+    "alt": "轻骑兵"
+   },
+   "src": "web:马云禄武将解析",
+   "quote": "轻骑 疾行扰后/侧击乱阵"
+  },
+  {
+   "hero": "马云禄",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "侧击",
+     "乱阵"
+    ]
+   },
+   "src": "web:马云禄武将解析",
+   "quote": "侧击乱阵"
+  },
+  {
+   "hero": "马云禄",
+   "kind": "treasure",
+   "payload": {
+    "v": "屈卢",
+    "affix": "无畏"
+   },
+   "src": "web:马云禄武将解析",
+   "quote": "屈卢无畏"
+  },
+  {
+   "hero": "马云禄",
+   "kind": "treasure",
+   "payload": {
+    "v": "狰角枪"
+   },
+   "src": "web:马云禄武将解析",
+   "quote": "狰角枪"
+  },
+  {
+   "hero": "马云禄",
+   "kind": "treasure",
+   "payload": {
+    "v": "彤素"
+   },
+   "src": "web:马云禄武将解析",
+   "quote": "彤素"
+  },
+  {
+   "hero": "徐晃",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:徐晃武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "徐晃",
+   "kind": "troop",
+   "payload": {
+    "troop": "重骑兵",
+    "traits": [
+     "出奇",
+     "难测"
+    ],
+    "alt": "轻骑兵"
+   },
+   "src": "web:徐晃武将解析",
+   "quote": "重骑 出奇难测"
+  },
+  {
+   "hero": "徐晃",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "出奇"
+    ]
+   },
+   "src": "web:徐晃武将解析",
+   "quote": "轻骑 疾行出奇"
+  },
+  {
+   "hero": "徐晃",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣",
+    "affix": "机敏"
+   },
+   "src": "web:徐晃武将解析",
+   "quote": "别鸣机敏"
+  },
+  {
+   "hero": "徐晃",
+   "kind": "treasure",
+   "payload": {
+    "v": "大将",
+    "affix": "稳固"
+   },
+   "src": "web:徐晃武将解析",
+   "quote": "大将稳固"
+  },
+  {
+   "hero": "田丰",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:田丰武将解析",
+   "quote": "卷速全谋"
+  },
+  {
+   "hero": "田丰",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "难测"
+    ],
+    "alt": "轻骑兵"
+   },
+   "src": "web:田丰武将解析",
+   "quote": "轻骑 疾行难测/出奇"
+  },
+  {
+   "hero": "田丰",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "出奇"
+    ]
+   },
+   "src": "web:田丰武将解析",
+   "quote": "疾行出奇"
+  },
+  {
+   "hero": "田丰",
+   "kind": "treasure",
+   "payload": {
+    "v": "徐氏匕首",
+    "affix": "天资"
+   },
+   "src": "web:田丰武将解析",
+   "quote": "徐氏匕首天资"
+  },
+  {
+   "hero": "田丰",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣",
+    "affix": "坚忍"
+   },
+   "src": "web:田丰武将解析",
+   "quote": "别鸣坚忍"
+  },
+  {
+   "hero": "田丰",
+   "kind": "treasure",
+   "payload": {
+    "v": "大将"
+   },
+   "src": "web:田丰武将解析",
+   "quote": "大将"
+  },
+  {
+   "hero": "SP祝融夫人",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:祝融夫人全面解析（16163/公众号）",
+   "quote": "加点方案全攻击加点，不用纠结"
+  },
+  {
+   "hero": "SP祝融夫人",
+   "kind": "troop",
+   "payload": {
+    "troop": "蛮兵",
+    "traits": [
+     "利刃",
+     "勇毅"
+    ]
+   },
+   "src": "web:祝融夫人全面解析（16163/公众号）",
+   "quote": "兵种特性固定搭配：利刃+勇毅；转蛮兵"
+  },
+  {
+   "hero": "SP祝融夫人",
+   "kind": "treasure",
+   "payload": {
+    "v": "少府",
+    "affix": "陷阵"
+   },
+   "src": "web:祝融夫人全面解析（16163）",
+   "quote": "宝物最好是少府，词条最好是陷阵，骁锐也可以"
+  },
+  {
+   "hero": "SP祝融夫人",
+   "kind": "treasure",
+   "payload": {
+    "v": "狰角枪",
+    "affix": "骁锐"
+   },
+   "src": "web:祝融夫人全面解析（16163）",
+   "quote": "其次是狰角枪"
+  },
+  {
+   "hero": "胡芳",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:胡芳程昱郭嘉队攻略（公众号）",
+   "quote": "胡芳：全谋略"
+  },
+  {
+   "hero": "胡芳",
+   "kind": "troop",
+   "payload": {
+    "troop": "禁卫",
+    "traits": [
+     "守备",
+     "勇毅"
+    ],
+    "alt": "长弓兵"
+   },
+   "src": "web:胡芳程昱郭嘉队攻略（公众号）",
+   "quote": "禁卫【守备勇毅】"
+  },
+  {
+   "hero": "胡芳",
+   "kind": "troop",
+   "payload": {
+    "troop": "长弓兵",
+    "traits": [
+     "地利",
+     "迂回"
+    ]
+   },
+   "src": "web:胡芳司马霸府PLUS攻略（大神）",
+   "quote": "长弓兵 地利+迂回"
+  },
+  {
+   "hero": "胡芳",
+   "kind": "treasure",
+   "payload": {
+    "v": "铭鸿",
+    "affix": "筹算"
+   },
+   "src": "web:胡芳程昱郭嘉队攻略（公众号）",
+   "quote": "宝物【铭鸿·筹算】"
+  },
+  {
+   "hero": "胡芳",
+   "kind": "chenshou",
+   "payload": {
+    "v": "纵横"
+   },
+   "src": "web:胡芳程昱郭嘉队攻略（公众号）",
+   "quote": "特性—纵横"
+  },
+  {
+   "hero": "裴秀",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:裴秀晋步攻略（公众号/16163）",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "裴秀",
+   "kind": "troop",
+   "payload": {
+    "troop": "禁卫",
+    "traits": [
+     "守备",
+     "勇毅"
+    ]
+   },
+   "src": "web:裴秀晋步攻略（公众号/16163）",
+   "quote": "禁卫，守备、勇毅"
+  },
+  {
+   "hero": "裴秀",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "仁心"
+   },
+   "src": "web:裴秀晋步攻略（公众号/16163）",
+   "quote": "宝物博浪(仁心：增加恢复)"
+  },
+  {
+   "hero": "裴秀",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "坚忍"
+   },
+   "src": "web:裴秀及锋司马炎攻略（公众号）",
+   "quote": "宝物博浪·坚忍"
+  },
+  {
+   "hero": "XP左慈",
+   "kind": "treasure",
+   "payload": {
+    "v": "通用宝物",
+    "affix": "机敏"
+   },
+   "src": "web:XP左慈攻略（仅一条、证据较弱）",
+   "quote": "搭配宝物只能是机敏"
+  },
+  {
+   "hero": "孙坚",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:孙坚武将解析",
+   "quote": "全攻加点"
+  },
+  {
+   "hero": "孙坚",
+   "kind": "troop",
+   "payload": {
+    "troop": "禁卫",
+    "traits": [
+     "利刃",
+     "勇毅"
+    ]
+   },
+   "src": "web:孙坚武将解析",
+   "quote": "禁卫 利刃勇毅"
+  },
+  {
+   "hero": "孙坚",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "坚忍"
+   },
+   "src": "web:孙坚武将解析",
+   "quote": "坚忍博浪"
+  },
+  {
+   "hero": "孙坚",
+   "kind": "treasure",
+   "payload": {
+    "v": "大将"
+   },
+   "src": "web:孙坚武将解析",
+   "quote": "大将"
+  },
+  {
+   "hero": "鲁肃",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:鲁肃武将解析",
+   "quote": "全谋卡阈值234/301/367"
+  },
+  {
+   "hero": "鲁肃",
+   "kind": "troop",
+   "payload": {
+    "troop": "重步兵",
+    "traits": [
+     "守备",
+     "勇毅"
+    ],
+    "alt": "长枪兵"
+   },
+   "src": "web:鲁肃武将解析",
+   "quote": "重步 守备勇毅；大张鲁转长枪"
+  },
+  {
+   "hero": "鲁肃",
+   "kind": "troop",
+   "payload": {
+    "troop": "长枪兵",
+    "traits": []
+   },
+   "src": "web:鲁肃武将解析",
+   "quote": "大张鲁转长枪"
+  },
+  {
+   "hero": "鲁肃",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "艮止"
+   },
+   "src": "web:鲁肃武将解析",
+   "quote": "博浪艮止"
+  },
+  {
+   "hero": "鲁肃",
+   "kind": "treasure",
+   "payload": {
+    "v": "仁风"
+   },
+   "src": "web:鲁肃武将解析",
+   "quote": "仁风"
+  },
+  {
+   "hero": "鲁肃",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣"
+   },
+   "src": "web:鲁肃武将解析",
+   "quote": "别鸣"
+  },
+  {
+   "hero": "鲁肃",
+   "kind": "chenshou",
+   "payload": {
+    "v": "精进·谋"
+   },
+   "src": "web:鲁肃武将解析",
+   "quote": "精进谋"
+  },
+  {
+   "hero": "冯嫽",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:冯嫽武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "冯嫽",
+   "kind": "points",
+   "payload": {
+    "v": "一速后全谋"
+   },
+   "src": "web:冯嫽武将解析",
+   "quote": "速度一速后全谋"
+  },
+  {
+   "hero": "冯嫽",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "出奇"
+    ],
+    "alt": "禁卫"
+   },
+   "src": "web:冯嫽武将解析",
+   "quote": "轻骑 疾行出奇"
+  },
+  {
+   "hero": "冯嫽",
+   "kind": "troop",
+   "payload": {
+    "troop": "禁卫",
+    "traits": [
+     "守备",
+     "勇毅"
+    ]
+   },
+   "src": "web:冯嫽武将解析",
+   "quote": "禁卫 守备勇毅"
+  },
+  {
+   "hero": "冯嫽",
+   "kind": "treasure",
+   "payload": {
+    "v": "徐氏匕首",
+    "affix": "天资"
+   },
+   "src": "web:冯嫽武将解析",
+   "quote": "徐氏匕首天资"
+  },
+  {
+   "hero": "冯嫽",
+   "kind": "treasure",
+   "payload": {
+    "v": "仁风",
+    "affix": "仁心"
+   },
+   "src": "web:冯嫽武将解析",
+   "quote": "仁风仁心"
+  },
+  {
+   "hero": "冯嫽",
+   "kind": "treasure",
+   "payload": {
+    "v": "比翼",
+    "affix": "艮止"
+   },
+   "src": "web:冯嫽武将解析",
+   "quote": "比翼艮止"
+  },
+  {
+   "hero": "XP周仓",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:XP周仓加点攻略（狼图网）",
+   "quote": "周仓固定全攻击加点"
+  },
+  {
+   "hero": "XP周仓",
+   "kind": "troop",
+   "payload": {
+    "troop": "长枪兵",
+    "traits": [
+     "利刃",
+     "勇毅"
+    ]
+   },
+   "src": "web:XP周仓加点攻略（狼图网）",
+   "quote": "兵种选择长枪兵，搭配利刃与勇毅特性"
+  },
+  {
+   "hero": "XP周仓",
+   "kind": "treasure",
+   "payload": {
+    "v": "通用宝物",
+    "affix": "坚忍"
+   },
+   "src": "web:XP周仓加点攻略（狼图网）",
+   "quote": "宝物选择带坚忍词条，补足生存短板"
+  },
+  {
+   "hero": "XP献帝",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:XP献帝武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "XP献帝",
+   "kind": "troop",
+   "payload": {
+    "troop": "铁骑兵",
+    "traits": [
+     "出奇",
+     "难测"
+    ],
+    "alt": "禁卫"
+   },
+   "src": "web:XP献帝武将解析",
+   "quote": "铁骑 出奇难测"
+  },
+  {
+   "hero": "XP献帝",
+   "kind": "troop",
+   "payload": {
+    "troop": "禁卫",
+    "traits": [
+     "守备",
+     "勇毅"
+    ]
+   },
+   "src": "web:XP献帝武将解析",
+   "quote": "禁卫守备勇毅"
+  },
+  {
+   "hero": "XP献帝",
+   "kind": "treasure",
+   "payload": {
+    "v": "钜黍",
+    "affix": "天资"
+   },
+   "src": "web:XP献帝武将解析",
+   "quote": "钜黍天资"
+  },
+  {
+   "hero": "XP献帝",
+   "kind": "treasure",
+   "payload": {
+    "v": "徐氏匕首",
+    "affix": "天资"
+   },
+   "src": "web:XP献帝武将解析",
+   "quote": "匕首天资"
+  },
+  {
+   "hero": "XP献帝",
+   "kind": "treasure",
+   "payload": {
+    "v": "仁风",
+    "affix": "坚忍"
+   },
+   "src": "web:XP献帝武将解析",
+   "quote": "仁风坚忍"
+  },
+  {
+   "hero": "XP献帝",
+   "kind": "chenshou",
+   "payload": {
+    "v": "出师·持重"
+   },
+   "src": "web:XP献帝武将解析",
+   "quote": "陈寿出师持重"
+  },
+  {
+   "hero": "张姬",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:张姬姬无敌体系攻略（大神）/张姬张机姜维",
+   "quote": "张姬：全攻击"
+  },
+  {
+   "hero": "张姬",
+   "kind": "troop",
+   "payload": {
+    "troop": "长弓兵",
+    "traits": [
+     "地利",
+     "齐射"
+    ],
+    "alt": "长弓兵"
+   },
+   "src": "web:张姬姬无敌体系攻略（大神）",
+   "quote": "长弓兵【地利】【齐射】"
+  },
+  {
+   "hero": "张姬",
+   "kind": "troop",
+   "payload": {
+    "troop": "长弓兵",
+    "traits": [
+     "迂回",
+     "齐射"
+    ]
+   },
+   "src": "web:张姬张机姜维（大神）",
+   "quote": "长弓兵 迂回齐射"
+  },
+  {
+   "hero": "张姬",
+   "kind": "treasure",
+   "payload": {
+    "v": "彤素",
+    "affix": "英勇"
+   },
+   "src": "web:张姬姬无敌体系攻略（大神）",
+   "quote": "宝物【彤素·英勇】，英勇彤素最优"
+  },
+  {
+   "hero": "张姬",
+   "kind": "treasure",
+   "payload": {
+    "v": "玄翦",
+    "affix": "英勇"
+   },
+   "src": "web:Queen张姬解析（大神）",
+   "quote": "玄翦、锟铻、铭鸿，词条英勇/亢厉"
+  },
+  {
+   "hero": "张姬",
+   "kind": "chenshou",
+   "payload": {
+    "v": "出师·持重"
+   },
+   "src": "web:张姬张机姜维（大神）",
+   "quote": "陈寿特性 张姬 持重"
+  },
+  {
+   "hero": "司马徽",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:司马徽武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "司马徽",
+   "kind": "troop",
+   "payload": {
+    "troop": "重步兵",
+    "traits": [
+     "守备",
+     "勇毅"
+    ]
+   },
+   "src": "web:司马徽武将解析",
+   "quote": "重步 守备勇毅"
+  },
+  {
+   "hero": "司马徽",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣",
+    "affix": "艮止"
+   },
+   "src": "web:司马徽武将解析",
+   "quote": "别鸣艮止"
+  },
+  {
+   "hero": "司马徽",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "艮止"
+   },
+   "src": "web:司马徽武将解析",
+   "quote": "博浪艮止"
+  },
+  {
+   "hero": "司马徽",
+   "kind": "chenshou",
+   "payload": {
+    "v": "纵横"
+   },
+   "src": "web:司马徽武将解析",
+   "quote": "陈寿纵横"
+  },
+  {
+   "hero": "吕姬",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:吕姬武将分析（网易）/骑吕布吕姬攻略",
+   "quote": "吕姬加点建议全攻或少量加点防御"
+  },
+  {
+   "hero": "吕姬",
+   "kind": "points",
+   "payload": {
+    "v": "辅防御"
+   },
+   "src": "web:吕姬武将分析（网易）",
+   "quote": "或少量加点防御"
+  },
+  {
+   "hero": "吕姬",
+   "kind": "troop",
+   "payload": {
+    "troop": "长枪兵",
+    "traits": [
+     "列阵",
+     "固阵"
+    ],
+    "alt": "轻骑兵"
+   },
+   "src": "web:骑吕布吕姬攻略（玩手游网）",
+   "quote": "兵种转换为长枪兵，学习列阵固阵提升坦度"
+  },
+  {
+   "hero": "吕姬",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "列阵"
+    ]
+   },
+   "src": "web:骑吕布吕姬攻略（it-serveyou）",
+   "quote": "轻骑兵搭配疾行、列阵"
+  },
+  {
+   "hero": "吕姬",
+   "kind": "treasure",
+   "payload": {
+    "v": "通用宝物",
+    "affix": "迅捷"
+   },
+   "src": "web:骑吕布吕姬攻略（it-serveyou）",
+   "quote": "吕姬、高顺选择迅捷词条宝物进一步拉开速度线"
+  },
+  {
+   "hero": "SP徐庶",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:SP徐庶武将解析",
+   "quote": "主谋辅速"
+  },
+  {
+   "hero": "SP徐庶",
+   "kind": "points",
+   "payload": {
+    "v": "辅速"
+   },
+   "src": "web:SP徐庶武将解析",
+   "quote": "辅速"
+  },
+  {
+   "hero": "SP徐庶",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "乱阵"
+    ]
+   },
+   "src": "web:SP徐庶武将解析",
+   "quote": "轻骑 疾行乱阵"
+  },
+  {
+   "hero": "SP徐庶",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪"
+   },
+   "src": "web:SP徐庶武将解析",
+   "quote": "博浪谋略暴击/减伤词条"
+  },
+  {
+   "hero": "张宝",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:张宝武将解析",
+   "quote": "全谋/预留10-20速"
+  },
+  {
+   "hero": "张宝",
+   "kind": "points",
+   "payload": {
+    "v": "预留10-20点速度"
+   },
+   "src": "web:张宝武将解析",
+   "quote": "预留10-20速"
+  },
+  {
+   "hero": "张宝",
+   "kind": "troop",
+   "payload": {
+    "troop": "弩兵",
+    "traits": [
+     "地利",
+     "迂回"
+    ]
+   },
+   "src": "web:张宝武将解析",
+   "quote": "弩 地利迂回"
+  },
+  {
+   "hero": "张宝",
+   "kind": "treasure",
+   "payload": {
+    "v": "通用宝物",
+    "affix": "天资"
+   },
+   "src": "web:张宝武将解析",
+   "quote": "天资词条"
+  },
+  {
+   "hero": "张宝",
+   "kind": "treasure",
+   "payload": {
+    "v": "通用宝物",
+    "affix": "筹算"
+   },
+   "src": "web:张宝武将解析",
+   "quote": "筹算词条"
+  },
+  {
+   "hero": "张梁",
+   "kind": "points",
+   "payload": {
+    "v": "全防"
+   },
+   "src": "web:张梁武将解析",
+   "quote": "全防加点"
+  },
+  {
+   "hero": "张梁",
+   "kind": "troop",
+   "payload": {
+    "troop": "重步兵",
+    "traits": [
+     "利刃",
+     "固阵"
+    ],
+    "alt": "长枪兵"
+   },
+   "src": "web:张梁武将解析",
+   "quote": "重步 利刃固阵"
+  },
+  {
+   "hero": "张梁",
+   "kind": "troop",
+   "payload": {
+    "troop": "长枪兵",
+    "traits": [
+     "守备",
+     "勇毅"
+    ]
+   },
+   "src": "web:张梁武将解析",
+   "quote": "长枪守备勇毅"
+  },
+  {
+   "hero": "张梁",
+   "kind": "treasure",
+   "payload": {
+    "v": "铁钺",
+    "affix": "骁锐"
+   },
+   "src": "web:张梁武将解析",
+   "quote": "铁钺 骁锐破敌"
+  },
+  {
+   "hero": "SP张角",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:SP张角武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "SP张角",
+   "kind": "troop",
+   "payload": {
+    "troop": "死士",
+    "traits": [
+     "地利"
+    ],
+    "alt": "轻骑兵"
+   },
+   "src": "web:SP张角武将解析",
+   "quote": "死士 地利/轻骑 疾行乱阵"
+  },
+  {
+   "hero": "SP张角",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "乱阵"
+    ]
+   },
+   "src": "web:SP张角武将解析",
+   "quote": "轻骑 疾行乱阵"
+  },
+  {
+   "hero": "SP张角",
+   "kind": "treasure",
+   "payload": {
+    "v": "掩日",
+    "affix": "熟虑"
+   },
+   "src": "web:SP张角武将解析",
+   "quote": "掩日熟虑刚需"
+  },
+  {
+   "hero": "司马昭",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:司马昭武将解析",
+   "quote": "全谋加点"
+  },
+  {
+   "hero": "司马昭",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "扰后"
+    ],
+    "alt": "轻骑兵"
+   },
+   "src": "web:司马昭武将解析",
+   "quote": "轻骑 疾行扰后/出奇"
+  },
+  {
+   "hero": "司马昭",
+   "kind": "troop",
+   "payload": {
+    "troop": "轻骑兵",
+    "traits": [
+     "疾行",
+     "出奇"
+    ]
+   },
+   "src": "web:司马昭武将解析",
+   "quote": "疾行出奇"
+  },
+  {
+   "hero": "司马昭",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "筹算"
+   },
+   "src": "web:司马昭武将解析",
+   "quote": "游飘筹算"
+  },
+  {
+   "hero": "司马昭",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣",
+    "affix": "灵动"
+   },
+   "src": "web:司马昭武将解析",
+   "quote": "别鸣灵动"
+  },
+  {
+   "hero": "XP周瑜",
+   "kind": "points",
+   "payload": {
+    "v": "全谋"
+   },
+   "src": "web:XP周瑜武将解析",
+   "quote": "全谋或速度180-185后全谋"
+  },
+  {
+   "hero": "XP周瑜",
+   "kind": "points",
+   "payload": {
+    "v": "速度180-185后全谋"
+   },
+   "src": "web:XP周瑜武将解析",
+   "quote": "速度180-185后全谋"
+  },
+  {
+   "hero": "XP周瑜",
+   "kind": "troop",
+   "payload": {
+    "troop": "长枪兵",
+    "traits": [
+     "文韬",
+     "勇毅"
+    ],
+    "alt": "长枪兵"
+   },
+   "src": "web:XP周瑜武将解析",
+   "quote": "长枪 文韬勇毅/守备文韬"
+  },
+  {
+   "hero": "XP周瑜",
+   "kind": "troop",
+   "payload": {
+    "troop": "长枪兵",
+    "traits": [
+     "守备",
+     "文韬"
+    ]
+   },
+   "src": "web:XP周瑜武将解析",
+   "quote": "守备文韬"
+  },
+  {
+   "hero": "XP周瑜",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "艮止"
+   },
+   "src": "web:XP周瑜武将解析",
+   "quote": "博浪艮止"
+  },
+  {
+   "hero": "XP周瑜",
+   "kind": "treasure",
+   "payload": {
+    "v": "徐氏匕首",
+    "affix": "天资"
+   },
+   "src": "web:XP周瑜武将解析",
+   "quote": "天资匕首"
+  },
+  {
+   "hero": "XP周瑜",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣",
+    "affix": "灵动"
+   },
+   "src": "web:XP周瑜武将解析",
+   "quote": "别鸣灵动"
+  },
+  {
+   "hero": "XP周瑜",
+   "kind": "chenshou",
+   "payload": {
+    "v": "精进·谋"
+   },
+   "src": "web:XP周瑜武将解析",
+   "quote": "陈寿精进谋"
+  },
+  {
+   "hero": "孙坚",
+   "kind": "points",
+   "payload": {
+    "v": "全攻"
+   },
+   "src": "web:汉孙坚搭配与潜龙三皇解析",
+   "quote": "汉孙坚转死士步兵,加点全攻击"
+  },
+  {
+   "hero": "孙坚",
+   "kind": "treasure",
+   "payload": {
+    "v": "大将",
+    "affix": ""
+   },
+   "src": "web:克制骑兵汉三皇开荒顺滑转型（大神）",
+   "quote": "除了前锋带了个大将"
+  },
+  {
+   "hero": "袁绍",
+   "kind": "troop",
+   "payload": {
+    "troop": "重步兵",
+    "traits": []
+   },
+   "src": "web:武将志·汉袁绍（大神）",
+   "quote": "S赛季使用时重步兵和禁卫均可"
+  },
+  {
+   "hero": "曹操",
+   "kind": "troop",
+   "payload": {
+    "troop": "",
+    "traits": [
+     "挫锐",
+     "扰后"
+    ]
+   },
+   "src": "用户截图：大神@cc芒橙 汉三皇部队阵容图",
+   "quote": "曹操（汉·大营）特性：挫锐/扰后（骑兵系）"
+  },
+  {
+   "hero": "曹操",
+   "kind": "treasure",
+   "payload": {
+    "v": "大柯斧",
+    "affix": ""
+   },
+   "src": "用户截图：大神@cc芒橙 汉三皇部队阵容图",
+   "quote": "曹操（汉·大营）宝物：大柯斧"
+  },
+  {
+   "hero": "刘备",
+   "kind": "troop",
+   "payload": {
+    "troop": "",
+    "traits": [
+     "勇毅"
+    ]
+   },
+   "src": "用户截图：大神@cc芒橙 汉三皇部队阵容图",
+   "quote": "刘备（汉·中军）特性：勇毅（步兵系）"
+  },
+  {
+   "hero": "刘备",
+   "kind": "treasure",
+   "payload": {
+    "v": "白羽扇",
+    "affix": ""
+   },
+   "src": "用户截图：大神@cc芒橙 汉三皇部队阵容图",
+   "quote": "刘备（汉·中军）宝物：白羽扇"
+  },
+  {
+   "hero": "孙坚",
+   "kind": "troop",
+   "payload": {
+    "troop": "",
+    "traits": [
+     "直射",
+     "地利"
+    ]
+   },
+   "src": "用户截图：大神@cc芒橙 汉三皇部队阵容图",
+   "quote": "孙坚（汉·前锋）特性：直射/地利（弓兵系）"
+  },
+  {
+   "hero": "张飞",
+   "kind": "points",
+   "payload": {
+    "v": "加攻"
+   },
+   "src": "web:用户确认·缺加点补录（2026-12-06）",
+   "quote": "主战法长坂之吼，用户确认加攻"
+  },
+  {
+   "hero": "张绣",
+   "kind": "points",
+   "payload": {
+    "v": "加攻"
+   },
+   "src": "web:用户确认·缺加点补录（2026-12-06）",
+   "quote": "主战法宣威再战，用户确认加攻"
+  },
+  {
+   "hero": "兀突骨",
+   "kind": "points",
+   "payload": {
+    "v": "加攻"
+   },
+   "src": "web:用户确认·缺加点补录（2026-12-06）",
+   "quote": "主战法藤甲突击，用户确认加攻"
+  },
+  {
+   "hero": "曹仁",
+   "kind": "points",
+   "payload": {
+    "v": "加攻"
+   },
+   "src": "web:用户确认·缺加点补录（2026-12-06）",
+   "quote": "主战法平壑拒吴，用户确认加攻"
+  },
+  {
+   "hero": "骊姬",
+   "kind": "points",
+   "payload": {
+    "v": "加攻"
+   },
+   "src": "web:用户确认·缺加点补录（2026-12-06）",
+   "quote": "主战法陷储立齐，用户确认加攻"
+  },
+  {
+   "hero": "法正",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣",
+    "affix": "灵动"
+   },
+   "src": "web:宝物推荐·蜀阵营（大神六大阵营）",
+   "quote": "法正：别鸣灵动"
+  },
+  {
+   "hero": "庞德",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣",
+    "affix": "灵动"
+   },
+   "src": "web:率土全角色宝物推荐·群阵营（大神）",
+   "quote": "庞德速度越快辅助加成越高。带别鸣灵动，防御和速度都加比较好"
+  },
+  {
+   "hero": "李儒",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "筹算"
+   },
+   "src": "web:宝物推荐·群阵营（大神六大阵营）",
+   "quote": "李儒：游飘筹算"
+  },
+  {
+   "hero": "严颜",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "灵动"
+   },
+   "src": "web:宝物推荐·蜀阵营（大神六大阵营）",
+   "quote": "严颜：有垒石博浪灵动 无垒石大将灵动"
+  },
+  {
+   "hero": "陈宫",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "筹算"
+   },
+   "src": "web:宝物推荐·群阵营（大神六大阵营）",
+   "quote": "陈宫：游飘筹算"
+  },
+  {
+   "hero": "羊祜",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "天资"
+   },
+   "src": "web:宝物推荐·晋阵营（大神六大阵营）",
+   "quote": "羊祜：游飘天资"
+  },
+  {
+   "hero": "司马师",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "天资"
+   },
+   "src": "web:宝物推荐·晋阵营（大神六大阵营）",
+   "quote": "司马师：游飘天资"
+  },
+  {
+   "hero": "凌统",
+   "kind": "treasure",
+   "payload": {
+    "v": "彤素",
+    "affix": "骁锐"
+   },
+   "src": "web:宝物推荐·吴阵营（大神六大阵营）",
+   "quote": "凌统：彤素骁锐"
+  },
+  {
+   "hero": "SP姜维",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "机敏"
+   },
+   "src": "web:宝物推荐·蜀阵营（大神六大阵营）",
+   "quote": "姜维：博浪机敏"
+  },
+  {
+   "hero": "贾充",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "坚忍"
+   },
+   "src": "web:宝物推荐·晋阵营（大神六大阵营）",
+   "quote": "贾充：博浪坚忍/大橹济世"
+  },
+  {
+   "hero": "沙摩柯",
+   "kind": "treasure",
+   "payload": {
+    "v": "掩日",
+    "affix": "熟虑"
+   },
+   "src": "web:宝物推荐·蜀阵营（大神六大阵营）",
+   "quote": "沙摩柯：掩日熟虑"
+  },
+  {
+   "hero": "小乔",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣",
+    "affix": "灵动"
+   },
+   "src": "web:宝物推荐·吴阵营（大神六大阵营）",
+   "quote": "小乔：别鸣灵动"
+  },
+  {
+   "hero": "XP黄忠",
+   "kind": "treasure",
+   "payload": {
+    "v": "博浪",
+    "affix": "坚忍"
+   },
+   "src": "web:宝物推荐·蜀阵营（大神六大阵营）",
+   "quote": "黄忠：有垒石博浪坚忍 无垒石大将稳固"
+  },
+  {
+   "hero": "孙尚香",
+   "kind": "treasure",
+   "payload": {
+    "v": "掩日",
+    "affix": "熟虑"
+   },
+   "src": "web:宝物推荐·蜀阵营（大神六大阵营）",
+   "quote": "孙尚香：掩日熟虑"
+  },
+  {
+   "hero": "张宝",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "筹算"
+   },
+   "src": "web:宝物推荐·群阵营（大神六大阵营）",
+   "quote": "张宝：游飘筹算"
+  },
+  {
+   "hero": "董白",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "筹算"
+   },
+   "src": "web:宝物推荐·群阵营（大神六大阵营）",
+   "quote": "董白：游飘筹算"
+  },
+  {
+   "hero": "XP周仓",
+   "kind": "treasure",
+   "payload": {
+    "v": "乌号",
+    "affix": "骁锐"
+   },
+   "src": "web:宝物推荐·蜀阵营·周仓篇（官方）",
+   "quote": "周仓最好的宝物一定是加攻击力的乌号"
+  },
+  {
+   "hero": "袁绍",
+   "kind": "treasure",
+   "payload": {
+    "v": "彤素",
+    "affix": "英勇"
+   },
+   "src": "web:宝物推荐·群阵营（大神六大阵营）",
+   "quote": "袁绍：彤素/真刚 英勇"
+  },
+  {
+   "hero": "诸葛亮",
+   "kind": "treasure",
+   "payload": {
+    "v": "游飘",
+    "affix": "天资"
+   },
+   "src": "web:率土所有武将的宝物选择·歩诸葛（大神优神）",
+   "quote": "歩诸葛现版本就是大营打输出使用，直接游飘配合天资加谋略打伤害就可以"
+  },
+  {
+   "hero": "曹丕",
+   "kind": "treasure",
+   "payload": {
+    "v": "别鸣",
+    "affix": "机敏"
+   },
+   "src": "web:宝物推荐·魏阵营（大神六大阵营）",
+   "quote": "曹丕自带战法几率越高越好，直接别鸣加机敏"
+  },
+  {
+   "hero": "董卓",
+   "kind": "treasure",
+   "payload": {
+    "v": "惊鲵",
+    "affix": "骁锐"
+   },
+   "src": "web:率土所有武将的宝物选择·群董（大神优神）",
+   "quote": "群董只有在哪个英雄纵横赛季比较好用，变成距离3配合戚加陷阵打反击，其他赛季惊鲵骁锐打攻击吸血就行"
+  },
+  {
+   "hero": "吕姬",
+   "kind": "treasure",
+   "payload": {
+    "v": "通用宝物",
+    "affix": "英勇"
+   },
+   "src": "web:宝物推荐·群阵营（大神六大阵营）",
+   "quote": "吕姬：英勇词条"
+  }
+ ]
+}

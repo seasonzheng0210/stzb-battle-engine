@@ -1,0 +1,322 @@
+/**
+ * 语料队伍直配页专属样式（`corpus.html` → `web/corpusView.ts`）
+ * ---------------------------------------------------------------------------
+ * 主题色一律从 `--pa-*` 变量出（调色板在 `web/planAgent.css` 的 `:root[data-theme=…]`），
+ * 本文件**不写死任何主题色值**——切主题整页跟着换。
+ * 选择器带 `.pa-page` 前缀防主站 styles.css 反盖（同 planAgent.css 的坑）。
+ */
+
+/* ── 截图识别建档 ── */
+.pa-page .cp-ocr-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.pa-page .cp-file { flex: 1; min-width: 200px; }
+.pa-page .cp-warn {
+  font-size: 13px;
+  color: var(--pa-warn);
+  margin: 6px 0;
+}
+.pa-page .pa-ocr-notes {
+  margin: 6px 0 10px;
+  padding-left: 20px;
+  font-size: 12.5px;
+  color: var(--pa-faint);
+}
+
+/* ── 控制台行 ── */
+.pa-page .cp-console { padding: 16px 20px; }
+.pa-page .cp-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.pa-page .cp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--pa-accent-hi);
+  letter-spacing: 0.05em;
+}
+.pa-page .cp-num { width: 84px !important; min-width: 84px !important; }
+.pa-page .cp-run { margin-bottom: 1px; }
+.pa-page .cp-state { padding-bottom: 6px; font-size: 12.5px; }
+
+/* ── 号档自定义下拉 ── */
+.pa-page .cp-boxsel { position: relative; margin-bottom: 1px; }
+.pa-page .cp-box-btn {
+  min-width: 260px;
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pa-page .cp-box-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 30;
+  min-width: 100%;
+  max-height: 320px;
+  overflow-y: auto;
+  background: var(--pa-surface);
+  border: 1px solid var(--pa-line, rgba(128, 128, 128, 0.35));
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  padding: 4px;
+}
+.pa-page .cp-box-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--pa-text);
+}
+.pa-page .cp-box-item:hover { background: rgba(var(--pa-accent-rgb, 128 128 128), 0.12); }
+.pa-page .cp-box-item.is-cur { background: rgba(var(--pa-accent-rgb, 128 128 128), 0.2); }
+.pa-page .cp-box-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pa-page .cp-box-act {
+  flex: none;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1;
+  padding: 3px 5px;
+  border-radius: 5px;
+  color: var(--pa-muted);
+}
+.pa-page .cp-box-act:hover { background: rgba(128, 128, 128, 0.2); }
+.pa-page .cp-box-x:hover { color: var(--pa-bad); }
+.pa-page .cp-box-empty {
+  padding: 10px 12px;
+  font-size: 12px;
+  color: var(--pa-muted);
+}
+
+/* ── 统计卡 ── */
+.pa-page .cp-meta {
+  font-size: 12px;
+  color: var(--pa-faint);
+  margin: 4px 0 14px;
+}
+.pa-page .cp-cards {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+.pa-page .cp-card {
+  flex: 1;
+  min-width: 150px;
+  background: linear-gradient(180deg, var(--pa-surface-2), var(--pa-surface));
+  border: 1px solid var(--pa-line);
+  border-radius: 12px;
+  padding: 14px 18px;
+  box-shadow: 0 1px 0 var(--pa-inset) inset;
+}
+.pa-page .cp-card .n { font-size: 28px; font-weight: 700; color: var(--pa-ink); }
+.pa-page .cp-card .t { font-size: 12px; color: var(--pa-muted); margin-top: 2px; }
+.pa-page .cp-card.hot .n { color: var(--pa-bad); }
+.pa-page .cp-card.mid .n { color: var(--pa-warn); }
+.pa-page .cp-card.okk .n { color: var(--pa-ok); }
+
+/* ── 区块标题 ── */
+.pa-page #cp-result h2 {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--pa-ink);
+  margin: 26px 0 10px;
+  padding-left: 12px;
+  border-left: 4px solid var(--pa-accent);
+}
+.pa-page .cp-note {
+  font-size: 12.5px;
+  color: var(--pa-faint);
+  margin: 4px 0 12px;
+}
+
+/* ── 队伍卡 ── */
+.pa-page .cp-team {
+  background: linear-gradient(180deg, var(--pa-surface-2), var(--pa-surface));
+  border: 1px solid var(--pa-line);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 0 var(--pa-inset) inset;
+}
+.pa-page .cp-team.pick { border-color: rgba(var(--pa-ok-rgb), 0.4); }
+.pa-page .cp-team .thead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.pa-page .cp-team .thead b { font-size: 15px; color: var(--pa-ink); }
+.pa-page .cp-team .meta { font-size: 12px; color: var(--pa-muted); }
+.pa-page .cp-team .badge {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--pa-accent-ink);
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--pa-accent);
+}
+.pa-page .cp-team .badge.b2 { background: var(--pa-ok); color: var(--pa-bg); }
+.pa-page .cp-team .badge.b3 { background: var(--pa-warn); color: var(--pa-bg); }
+.pa-page .cp-team .badge.b4 { background: var(--pa-bad); color: var(--pa-bg); }
+
+.pa-page .cp-slot {
+  padding: 6px 0;
+  border-top: 1px dashed var(--pa-line);
+  font-size: 13.5px;
+  color: var(--pa-body);
+}
+.pa-page .cp-slot b { color: var(--pa-ink); }
+.pa-page .cp-slot .pos {
+  display: inline-block;
+  width: 42px;
+  font-size: 12px;
+  color: var(--pa-faint);
+}
+.pa-page .heroMiss {
+  font-size: 12.5px;
+  color: var(--pa-warn);
+  margin-top: 6px;
+}
+
+/* ── 战法 chip ── */
+.pa-page .chip {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  margin: 0 4px 4px 0;
+  white-space: nowrap;
+}
+.pa-page .chip.ok {
+  background: rgba(var(--pa-ok-rgb), 0.14);
+  color: var(--pa-ok);
+  border: 1px solid rgba(var(--pa-ok-rgb), 0.3);
+}
+.pa-page .chip.miss {
+  background: rgba(var(--pa-bad-rgb), 0.14);
+  color: var(--pa-bad);
+  border: 1px solid rgba(var(--pa-bad-rgb), 0.35);
+  font-weight: 600;
+}
+.pa-page .chip.none { background: var(--pa-surface-3); color: var(--pa-faint); }
+.pa-page .chip.orphan {
+  background: var(--pa-surface-2);
+  color: var(--pa-muted);
+  border: 1px solid var(--pa-line);
+}
+
+/* 缺口提示行 */
+.pa-page .gap {
+  font-size: 13px;
+  color: var(--pa-bad);
+}
+.pa-page .src {
+  display: block;
+  font-size: 11.5px;
+  color: var(--pa-faint);
+  margin-top: 2px;
+}
+
+/* ── 表格 ── */
+.pa-page #cp-result table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--pa-surface);
+  border: 1px solid var(--pa-line);
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 13px;
+}
+.pa-page #cp-result th {
+  background: var(--pa-surface-3);
+  text-align: left;
+  padding: 7px 12px;
+  font-size: 12.5px;
+  color: var(--pa-accent-hi);
+  font-weight: 600;
+}
+.pa-page #cp-result td {
+  padding: 6px 12px;
+  border-top: 1px solid var(--pa-line);
+  vertical-align: top;
+  color: var(--pa-body);
+}
+.pa-page .oktxt { color: var(--pa-ok); font-weight: 600; }
+.pa-page .misstxt { color: var(--pa-bad); font-size: 12.5px; }
+
+/* details / summary */
+.pa-page #cp-result summary {
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--pa-accent-hi);
+  padding: 8px 0;
+}
+.pa-page #cp-result details { margin-top: 4px; }
+
+/* 弃队行 */
+.pa-page .cp-reject {
+  font-size: 13px;
+  color: var(--pa-bad);
+  padding: 6px 12px;
+  border-left: 3px solid rgba(var(--pa-bad-rgb), 0.5);
+  background: rgba(var(--pa-bad-rgb), 0.06);
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 8px;
+}
+
+/* 号档武将清单（名字·阵营·兵种——同名多版本一眼可见） */
+.pa-page .cp-roster {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--pa-line);
+}
+.pa-page .cp-roster-title {
+  color: var(--pa-muted);
+  margin-right: 4px;
+}
+.pa-page .cp-chip {
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--pa-line);
+  background: var(--pa-surface-2);
+  color: var(--pa-body);
+  white-space: nowrap;
+}
+/* 配将结果里每将的阵营·兵种标注 */
+.pa-page .cp-slot-tag {
+  margin-left: 6px;
+  font-size: 11px;
+  color: var(--pa-accent-hi);
+  border: 1px solid var(--pa-line);
+  border-radius: 6px;
+  padding: 0 5px;
+  white-space: nowrap;
+}
+
+/* 移动端微调 */
+@media (max-width: 640px) {
+  .pa-page .cp-card { min-width: 130px; }
+}

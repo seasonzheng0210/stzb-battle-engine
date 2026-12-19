@@ -1,0 +1,83 @@
+{
+ "_doc": "官方源 _official_hero.json 缺失/缺面板的补丁。每条必须带 evidence（官网武将库或官方攻略链接），build_hero_versions.mjs 会把它当官方数据用。 releaseOverrides = 官方公告确认的「绝版」覆盖（is_release 置 0，理由+链接必填）。",
+ "generatedAt": "2026-12-06",
+ "records": [
+  {
+   "hero_id": 100840,
+   "name": "许褚",
+   "country": "2",
+   "hero_type": 2,
+   "cost": 35,
+   "quality": 5,
+   "hit_range": 2,
+   "season": "N",
+   "is_season_card": 0,
+   "is_sp_card": 0,
+   "is_release": 1,
+   "base_hero_id": 0,
+   "skill_init": null,
+   "mainSkillName": "裸衣鏖战",
+   "base": {
+    "attack": 97,
+    "defense": 88,
+    "strategy": 53,
+    "speed": 51
+   },
+   "growth": {
+    "attack": 2.2,
+    "defense": 1.95,
+    "strategy": 0.48,
+    "speed": 0.46
+   },
+   "secondTroops": "重步兵、禁卫",
+   "evidence": "https://stzb.163.com/herolist/100840.html（官网武将库：许褚-魏-步 C3.5 距离2 初始97/88/53/51 裸衣鏖战）；成长值据大神解析 https://m.ds.163.com/article/6aa9609ebd7c39655e139a7e（2026-09-16 重做上线后：攻2.20/防1.95/谋0.48/速0.46）",
+   "note": "⚠ 2026-10-23 import_cdn_heroes.mjs 判「官方源无 100840、系孟获拼凑」是**过时结论**：官网现在就是许褚-魏-步，2026-09 重做后上线。该卡历史身份争议不影响现有面板（与库内 h840 完全一致）。"
+  }
+ ],
+ "panels": [
+  {
+   "hero_id": 100011,
+   "mainSkillName": "算无遗策",
+   "base": {
+    "attack": 52,
+    "defense": 81,
+    "strategy": 98,
+    "speed": 34
+   },
+   "growth": {
+    "attack": 0.96,
+    "defense": 1.64,
+    "strategy": 2.48,
+    "speed": 0.45
+   },
+   "evidence": "https://stzb.163.com/herolist/100011.html（官网武将库：贾诩-群-步 C3.0 距离3 初始攻52/防81/谋98/速34 算无遗策）；成长值据官方攻略 https://stzb.163.com/strategy/wjxd/2019/07/07/21005_821540.html（攻0.96/防1.64/谋2.48/速0.45）",
+   "note": "is_release=0 = 不可再获取，但已拥有的号仍可使用（用户 2026-12-06 口径）。主战法【算无遗策】尚未在 SKILL_REGISTRY 实现 ⇒ 只能做版本/展示层，不能进引擎战斗池。"
+  }
+ ],
+ "releaseOverrides": [
+  {
+   "hero_id": 100586,
+   "is_release": 0,
+   "name": "庞德",
+   "faction": "群",
+   "reason": "2026-09-30 官方公告：从全赛季卡包移除，无法招募获得，已拥有的武将卡可继续使用",
+   "evidence": "https://news.17173.com/content/09302026/125357589.shtml（《率土之滨》09月30日例行更新预告：移除【5星·群·庞德】）"
+  },
+  {
+   "hero_id": 100011,
+   "is_release": 0,
+   "name": "贾诩",
+   "faction": "群",
+   "reason": "2025-11-26 官方公告：从全赛季卡包移除，无法招募获得，已拥有的武将卡可继续使用",
+   "evidence": "https://stzb.163.com/news/20251117/20395_1271355.html（11月26日部分XP武将下放全赛季预告：移除【5星·群·贾诩】）"
+  },
+  {
+   "hero_id": 100674,
+   "is_release": 0,
+   "name": "夏侯霸",
+   "faction": "蜀",
+   "reason": "2025-11-26 官方公告：与群贾诩同批移出全赛季卡包（语料未引用）",
+   "evidence": "https://stzb.163.com/news/20251117/20395_1271355.html"
+  }
+ ]
+}

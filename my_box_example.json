@@ -1,0 +1,185 @@
+{
+  "heroes": [
+    {
+      "name": "吕布",
+      "mainSkill": "辕门射戟",
+      "red": 0,
+      "stat": "attack",
+      "troop": "长弓兵",
+      "traits": [
+        "地利"
+      ],
+      "treasure": "大柯斧",
+      "skills": [
+        "汜水关",
+        "胜负先征"
+      ]
+    },
+    {
+      "name": "孙权",
+      "red": 0,
+      "stat": "speed",
+      "troop": "长弓兵",
+      "traits": [
+        "地利"
+      ],
+      "treasure": "两仪刀",
+      "affix": "灵动",
+      "skills": [
+        "始计",
+        "浑水摸鱼"
+      ]
+    },
+    {
+      "name": "甄洛",
+      "red": 0,
+      "stat": "strategy",
+      "troop": "弩兵",
+      "traits": [
+        "地利"
+      ],
+      "treasure": "白团扇",
+      "skills": [
+        "战必断金",
+        "磐阵善守"
+      ],
+      "mainSkill": "洛水佳人"
+    },
+    {
+      "name": "荀彧",
+      "red": 4,
+      "stat": "strategy",
+      "troop": "轻骑兵",
+      "traits": [
+        "扰后"
+      ],
+      "treasure": "寒金匕首",
+      "skills": [
+        "众谋不懈",
+        "楚歌四起"
+      ],
+      "mainSkill": "驱虎吞狼"
+    },
+    {
+      "name": "郭嘉",
+      "red": 1,
+      "stat": "speed",
+      "troop": "轻骑兵",
+      "traits": [
+        "疾行"
+      ],
+      "treasure": "白羽扇",
+      "skills": [
+        "锋矢",
+        "迷阵"
+      ],
+      "mainSkill": "奇佐鬼谋"
+    },
+    {
+      "name": "曹植",
+      "red": 2,
+      "stat": "strategy",
+      "troop": "铁骑兵",
+      "traits": [
+        "难测"
+      ],
+      "treasure": "白羽扇",
+      "skills": [
+        "落雷",
+        "迷阵"
+      ],
+      "mainSkill": "七步释嫌"
+    },
+    {
+      "name": "太史慈",
+      "red": 2,
+      "stat": "attack",
+      "troop": "弩兵",
+      "traits": [
+        "齐射"
+      ],
+      "treasure": "铁槊",
+      "affix": "陷阵",
+      "skills": [
+        "疾击其后",
+        "温酒斩将"
+      ],
+      "mainSkill": "方阵掩杀"
+    },
+    {
+      "name": "卫瓘",
+      "red": 1,
+      "stat": "attack",
+      "troop": "重步兵",
+      "traits": [
+        "利刃"
+      ],
+      "treasure": "犀角弓",
+      "skills": [
+        "反计之策",
+        "知己知彼"
+      ],
+      "mainSkill": "持节镇西"
+    },
+    {
+      "name": "张辽",
+      "red": 0,
+      "stat": "speed",
+      "troop": "轻骑兵",
+      "traits": [
+        "出奇"
+      ],
+      "treasure": "两刃匕首",
+      "skills": [
+        "长兵方阵",
+        "一夫当关"
+      ],
+      "mainSkill": "其疾如风"
+    },
+    {
+      "name": "庞统",
+      "red": 0,
+      "stat": "strategy",
+      "troop": "弩兵",
+      "traits": [
+        "地利"
+      ],
+      "treasure": "位至三公",
+      "skills": [
+        "深谋远虑",
+        "声东击西"
+      ],
+      "mainSkill": "密谋定蜀"
+    },
+    {
+      "name": "赵云",
+      "red": 0,
+      "stat": "attack",
+      "troop": "长枪兵",
+      "traits": [
+        "列阵"
+      ],
+      "treasure": "木鸠车",
+      "skills": [
+        "蓄盈待竭",
+        "折戟强攻"
+      ],
+      "mainSkill": "银龙冲阵"
+    },
+    {
+      "name": "刘禅",
+      "red": 0,
+      "stat": "strategy",
+      "troop": "禁卫",
+      "traits": [
+        "勇毅"
+      ],
+      "treasure": "铁首锤",
+      "skills": [
+        "避其锋芒",
+        "重整旗鼓"
+      ],
+      "mainSkill": "赐剑长驱"
+    }
+  ]
+}

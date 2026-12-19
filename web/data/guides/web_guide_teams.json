@@ -1,0 +1,191 @@
+{
+ "version": "wg-1",
+ "generatedAt": "2026-12-06",
+ "note": "攻略收录队伍（非语料原文）：玩家攻略帖实测队，独立于 verified_teams.json，配将引擎/评分/审计不消费此文件。生成器 _gen_team_list.mjs 合并渲染，列表垫底带「攻略收录」标。",
+ "teams": [
+  {
+   "id": "wg-001",
+   "name": "曹操·刘备·孙坚（三皇·克制骑兵开荒）",
+   "aliases": [
+    "汉三皇",
+    "潜龙在渊"
+   ],
+   "sources": [
+    {
+     "title": "克制骑兵，汉三皇开荒顺滑转型（老碧·大神）",
+     "url": "https://m.ds.163.com/article/6a125b9b3da3af5607ce4edf",
+     "how": "web"
+    },
+    {
+     "title": "用户截图：大神@cc芒橙 汉三皇部队阵容图",
+     "url": "",
+     "how": "user-screenshot"
+    }
+   ],
+   "confidence": "低",
+   "key": "wg-001",
+   "slots": [
+    {
+     "pos": "大营",
+     "heroName": "曹操",
+     "heroIds": [
+      "h804"
+     ],
+     "faction": "汉",
+     "troop": "骑",
+     "priority": [
+      "令无空悬",
+      "一骑当千"
+     ],
+     "required": [],
+     "alternatives": [],
+     "tiers": {
+      "令无空悬": "攻略",
+      "一骑当千": "攻略"
+     },
+     "todo": [],
+     "_skillsFixedPriority": [
+      "一骑当千"
+     ],
+     "_skillsFixedAlternatives": [],
+     "_skillsFixedTiers": {
+      "一骑当千": "攻略"
+     },
+     "_skillsFixedBy": "_wg001_evidence.mjs",
+     "_skillsFixNote": "原文「分别带令无…」的简称未映射到全名，曹操漏了第二战法",
+     "suggest": {
+      "traits": {
+       "value": [
+        "挫锐",
+        "扰后"
+       ],
+       "source": "引证·用户截图：大神@cc芒橙 汉三皇部队阵容图",
+       "filledBy": "own-advice"
+      },
+      "treasure": {
+       "name": "大柯斧",
+       "affix": "",
+       "source": "引证·用户截图：大神@cc芒橙 汉三皇部队阵容图",
+       "filledBy": "own-advice"
+      }
+     },
+     "points": "全攻",
+     "_src": {
+      "points": "规则推断·2026-12-11 用户加点规则（夏侯惇/赵云/典韦→攻；神兵大赏→谋；战法写明属性影响→该属性；其余默认攻）"
+     },
+     "pointsSource": "规则推断",
+     "pointsRule": "skill",
+     "pointsInferredAt": "2026-12-11"
+    },
+    {
+     "pos": "中军",
+     "heroName": "刘备",
+     "heroIds": [
+      "h803"
+     ],
+     "faction": "汉",
+     "troop": "步",
+     "priority": [
+      "形兵之极",
+      "擅兵不寡"
+     ],
+     "required": [],
+     "alternatives": [],
+     "tiers": {
+      "形兵之极": "攻略",
+      "擅兵不寡": "攻略"
+     },
+     "todo": [],
+     "_skillsFixedPriority": [
+      "擅兵不寡"
+     ],
+     "_skillsFixedAlternatives": [
+      "形兵之极"
+     ],
+     "_skillsFixedTiers": {
+      "擅兵不寡": "攻略"
+     },
+     "_skillsFixedBy": "_wg001_evidence.mjs",
+     "_skillsFixNote": "形兵之极被降级成备选，原文是必带的开荒战法",
+     "suggest": {
+      "traits": {
+       "value": [
+        "勇毅"
+       ],
+       "source": "引证·用户截图：大神@cc芒橙 汉三皇部队阵容图",
+       "filledBy": "own-advice"
+      },
+      "treasure": {
+       "name": "白羽扇",
+       "affix": "",
+       "source": "引证·用户截图：大神@cc芒橙 汉三皇部队阵容图",
+       "filledBy": "own-advice"
+      }
+     },
+     "points": "全谋",
+     "_src": {
+      "points": "规则推断·2026-12-11 用户加点规则（夏侯惇/赵云/典韦→攻；神兵大赏→谋；战法写明属性影响→该属性；其余默认攻）"
+     },
+     "pointsSource": "规则推断",
+     "pointsRule": "skill",
+     "pointsInferredAt": "2026-12-11"
+    },
+    {
+     "pos": "前锋",
+     "heroName": "孙坚",
+     "heroIds": [
+      "h805"
+     ],
+     "faction": "汉",
+     "troop": "弓",
+     "priority": [
+      "垒实迎击",
+      "百战无怯"
+     ],
+     "required": [],
+     "alternatives": [],
+     "tiers": {
+      "垒实迎击": "攻略",
+      "百战无怯": "攻略"
+     },
+     "suggest": {
+      "treasure": {
+       "name": "大将",
+       "affix": "",
+       "source": "引证·web:克制骑兵汉三皇开荒顺滑转型（大神）"
+      },
+      "traits": {
+       "value": [
+        "直射",
+        "地利"
+       ],
+       "source": "引证·用户截图：大神@cc芒橙 汉三皇部队阵容图",
+       "filledBy": "own-advice"
+      }
+     },
+     "todo": [],
+     "points": "全攻",
+     "_src": {
+      "points": "规则推断·2026-12-11 用户加点规则（夏侯惇/赵云/典韦→攻；神兵大赏→谋；战法写明属性影响→该属性；其余默认攻）"
+     },
+     "pointsSource": "规则推断",
+     "pointsRule": "skill",
+     "pointsInferredAt": "2026-12-11"
+    }
+   ],
+   "engineScore": {
+    "winRate": 0.5875,
+    "halfWidth": 0.07628022966339312,
+    "battles": 160
+   },
+   "rank": 216,
+   "engineScoreFull": {
+    "winRate": 0.5875,
+    "halfWidth": 0.07628022966339312,
+    "battles": 160
+   },
+   "rankFull": 236,
+   "wg": true
+  }
+ ]
+}

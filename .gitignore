@@ -1,0 +1,121 @@
+node_modules/
+dist/
+# 临时构建产物目录（本地预览用，避免每次重建触发清空确认）
+dist_m*/
+*.snap
+!__snapshots__/golden.json
+
+# 截图识别工作区：截图不入库（只入库识别结果 JSON）
+敌对队伍集/*.png
+敌对队伍集/*.jpg
+敌对队伍集/*.jpeg
+敌对队伍集/*.webp
+已识别敌对队伍集/*.png
+已识别敌对队伍集/*.jpg
+已识别敌对队伍集/*.jpeg
+已识别敌对队伍集/*.webp
+
+# 页面视觉自检产物（scripts/_optimize_shot.mjs 等）：截图不入库
+shots*/
+# 各会话的真机自检落盘目录（截图 / 临时驱动脚本 / 报告 json）——同样不入库
+verify-shots/
+
+# 本地构建 / 测试日志（临时产物，不入库）
+/tsc.log
+/tsc_final.log
+/vitest_all.log
+/vitest_final.log
+/vitest_targeted.log
+/.dsh-test-out.txt
+
+# 会话自检截图目录（临时产物，不入库）
+/.resume-verify/
+
+# 生成物备份文件（*.bak-<epoch>）
+*.bak-*
+
+# 会话自检副本（整仓拷贝含 tests/，会被 vitest 重复收集）
+/.verify-*/
+
+# 设计稿截图 / Playwright 临时脚本（临时产物，不入库）
+/.shot/
+
+# 配将 Agent 页面 UI 截图（scripts/shot_agent_ui.mjs 产出，人眼复核用，不入库）
+_ui_shots/
+
+# 本机推理服务配置（可能带内网地址，不入库）
+/web/data/local-llm.json
+
+# 开机自启（scripts/autostart_web.mjs）的运行产物
+/.autostart.log
+/.autostart.pid
+
+# 一次性诊断脚本（`scripts/_*` 前缀）—— 临时探针，不入库
+scripts/_*.mts
+scripts/_*.mjs
+# ⚠️ 例外：`scripts/_bench_cost.mts`（配将流水线成本基准）是要复用的工具
+#    —— `!` 例外必须写在 ignore 规则**之后**才生效
+!scripts/_bench_cost.mts
+# ⚠️ 例外：循环赛「全池分片重跑」是**可复用的运维工具**（语料扩容后必须重跑，
+#    旧 base 存档的池子口径已不自洽，镜像补边不再成立）
+!scripts/_merge_cross_shards.mts
+# ⚠️ 例外：同队多配法共存登记的**生成器**（语料扩容后要重新生成，手写条目保留）
+!scripts/_build_same_team_links.mts
+# ⚠️ 例外：语料维护工具（队名规范化落盘 / 不可配队标记）—— 语料扩容后要重跑
+!scripts/_normalize_team_names.mts
+!scripts/_drop_dup_hero_teams.mts
+# 根目录下的临时探针
+/_probe_*.mts
+.tmp_*.mts
+.tmp_*.ts
+.box5.json
+.box5.log
+# 工作区记忆（不入库）
+.workbuddy/
+
+# ── 跑测输出与盲评记录（2026-11-22 归档迁移时补充，避免入库）──
+_out_*/
+scripts/_out_*/
+scripts/_probe_*/
+_probe_*/
+*.out
+_summary_*.json
+_b[0-9]*.txt
+_fresh.txt
+kb-report.html
+.superpowers/
+_backup_*
+
+# ── 临时扫描/探针产物（2026-12-05 提交清理时补充）──
+_scan/
+/_*.log
+/_*.txt
+/_*.png
+/_cmp*.mts
+scripts/_pipeline*.sh
+scripts/_main_five_built.json
+scripts/_verified_candidates.json
+web/data/guides/evidence/
+/_probe_*.mjs
+# ⚠ 例外：诗料比赛池规模计算器（被分片脚本引用）
+!scripts/_pool_size.mts
+
+# ⚠ 例外：只重跑白板/满红口径的分片脚本（诉料所有的战斗满红在跑完之后才加 engineNote → 池统一推）
+!scripts/_run_cross_base.sh
+!scripts/_run_cross_r5.sh
+
+# ── 根目录一次性探针 / 中间产物（2026-12-13 语料扩容收尾时补充）──
+# 上方规则只盖了 `scripts/_*`（且仅 .mts/.mjs）和 `/_probe_*`，导致根目录下的
+# `_xxx.py` / `_xxx.mjs` / `_xxx.json` 与 `scripts/_xxx.py` 一直以未跟踪状态堆积
+# （本轮 52 个未跟踪项里 27 个属于此类）。这里补齐，策略与既有「一次性诊断脚本不入库」一致：
+# 文件仍留在磁盘上，只是不让它们污染 git status。可复用工具请用 `!` 例外单独放行。
+/_*.py
+/_*.mjs
+/_*.mts
+/_*.json
+/scripts/_*.py
+# APK / NPK 二进制转储工作区（老项目探针产物）
+/_dump/
+.vitest-cache/
+.vitest-tmp/
+.vite-cache/

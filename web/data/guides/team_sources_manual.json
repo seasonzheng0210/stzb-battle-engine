@@ -1,0 +1,6 @@
+{
+ "_note": "预设来源的队伍一条出处都没有时，在这里按三将 heroId（排序后 + 连接）补出处。title 只写文章标题本身（会进 verified_teams.json 的 sources，用《》包起来展示），链接放到 source_links_manual.json。",
+ "h771+h794+h807": [
+  { "title": "26年2月:司马懿配队大全" }
+ ]
+}

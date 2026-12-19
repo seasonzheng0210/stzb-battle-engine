@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大张鲁斜杠备选拆分 · 10 支配法（2026-12-17）</title>
+<style>
+:root{--fg:#1f2428;--mut:#5b6570;--line:#d8dee4;--bg:#fff;--soft:#f6f8fa}
+*{box-sizing:border-box}body{margin:0;background:#eef1f4;color:var(--fg);font:14px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:22px 18px 60px}
+h1{font-size:22px;margin:6px 0 4px} h2{font-size:17px;margin:24px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.sub{color:var(--mut);font-size:13px;margin:0 0 10px}
+.hero{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.kpis{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.kpi{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px} .kpi b{font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--bg);font-size:13px}
+th,td{border:1px solid var(--line);padding:5px 7px;vertical-align:top;text-align:left} th{background:var(--soft)}
+td.num{text-align:right;font-variant-numeric:tabular-nums} td.sm{font-size:12px;color:var(--mut)}
+code{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:0 4px;font:12px ui-monospace,Consolas,monospace}
+blockquote{margin:6px 0;padding:8px 12px;border-left:3px solid #94a3b8;background:var(--soft);font-size:13px;white-space:pre-wrap;word-break:break-all}
+.pick{display:inline-flex;gap:6px;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:5px 9px;margin:4px 6px 4px 0;font-size:13px}
+textarea{width:100%;min-height:110px;font:12px ui-monospace,Consolas,monospace;border:1px solid var(--line);border-radius:6px;padding:8px;margin-top:6px}
+button{font:13px inherit;border:1px solid #c4cbd3;background:#fff;border-radius:6px;padding:5px 10px;cursor:pointer} button:hover{background:#f0f6ff;border-color:#60a5fa}
+#selftest{display:none;white-space:pre-wrap;font:12px ui-monospace,Consolas,monospace;margin-top:10px;background:#f0fdf4;border:1px solid #bbf7d0;padding:8px;border-radius:6px}
+ul{margin:6px 0 0 18px;padding:0} li{margin:3px 0}
+</style></head><body><main>
+<h1>大张鲁「斜杠备选」拆成 10 支配法 · 2026-12-17</h1>
+<p class="sub">数据 <code>web/data/guides/verified_teams.json</code> v42（1010 队）｜ 原文 <code>_out_cbg/guide_texts/8086a5ac3235.txt</code>（《率土之滨鲁肃封神之路：从材料卡到版本T0辅核全解析》，老农民的倔强，2026-04）｜ 用户裁定：拆成 8 / 10 支</p>
+<div class="hero">
+  <div class="kpis">
+    <div class="kpi">新增 <b>9</b> 支（vt-609..vt-617）· 保留 vt-435 为组合 1 · 共 <b>10</b> 支</div>
+    <div class="kpi">主配网格 2×2×2 = <b>8</b> · 无正始之变版 <b>2</b></div>
+    <div class="kpi">语料 1010 队（+9）· 池 978 → <b>987</b>（含待排名 9 支）</div>
+    <div class="kpi">硬闸 HITS <b>39</b> 不变 · vitest 807 过 / 1 红（存量重复对）</div>
+  </div>
+  <p class="sub" style="margin:0">拆分规则：每个槽位 <code>priority</code> 只留<b>该组合选定的 2 本</b>（原文斜杠「A/B」= 二选一，已实体化为不同配法）；加点/兵种特性/宝物等不随组合变化的字段沿用 vt-435；新队 <code>_splitFrom=&quot;vt-435&quot;</code> + <code>_pendingRank</code>，排名待全池重跑写入（本轮不重跑）。</p>
+</div>
+
+<h2>一、原文（阵容一 · 完全体大张鲁）</h2>
+<div class="hero">
+<blockquote>大营-大乔 ：【三术奇谋】 + 【不攻/避锐治气】；兵种：长枪兵（文韬+列阵）；宝物：游飘·筹算（最优）；加点：全谋略。 ⏎  中军-张机 ：【垒实迎击】 + 【三军之众/利兵谋胜】；兵种：长弓兵（地利+迂回）；宝物：博浪·仁心；加点：15-30点速度（保证先手），其余全谋略。 ⏎  前锋-鲁肃 ：【正始之变】 + 【绝水遏敌/无心恋战】；兵种：长枪兵（守备+勇毅）；宝物：博浪·艮止/别鸣·艮止；加点：全谋略。 ⏎  阵容变种与平民选择 ： ⏎  无【正始之变】版 ：鲁肃可携带【久战熟谋】+【绝水遏敌】，大乔可用【始计】替代【避锐治气】，强度依然在线。 ⏎  无【敛众定气】版 ：张机用【三军之众】，实测胜平率依然可观。 ⏎  核心逻辑 ：张机保前期血量，鲁肃中后期叠加增伤减伤，大乔作为唯一输出核心享受全部增益，伤害越打越高。  ⏎  阵容二：法伤新贵——XP陆逊、鲁肃、程昱  ⏎  利用鲁肃增伤对 所有伤害 生效的特性，搭配XP</blockquote>
+<p class="sub" style="margin:6px 0 0">原文三处斜杠各 2 选 → 主配 8 种；变种「无【正始之变】版：鲁肃可携带【久战熟谋】+【绝水遏敌】，大乔可用【始计】替代【避锐治气】」→ 2 种。</p>
+</div>
+
+<h2>二、10 支配法（逐队战法链）</h2>
+<div class="hero"><table><thead><tr><th>#</th><th>id</th><th>名称</th><th>来源标签</th><th>类型</th><th>大营</th><th>中军</th><th>前锋</th><th>排名</th></tr></thead><tbody><tr data-id='vt-435'><td class='num'>1</td><td><code>vt-435</code></td><td><b>大乔·张机·鲁肃（配法2）</b></td><td>主配1</td><td class='sm'>主配（阵容一）</td><td>三术奇谋 + 不攻</td><td>垒实迎击 + 三军之众</td><td>正始之变 + 绝水遏敌</td><td class='sm'>已排名 base #102 / R5 #43</td></tr><tr data-id='vt-609'><td class='num'>2</td><td><code>vt-609</code></td><td><b>大乔·张机·鲁肃（配法5）</b></td><td>主配2</td><td class='sm'>主配（阵容一）</td><td>三术奇谋 + 不攻</td><td>垒实迎击 + 三军之众</td><td>正始之变 + 无心恋战</td><td class='sm'>待排名（_pendingRank）</td></tr><tr data-id='vt-610'><td class='num'>3</td><td><code>vt-610</code></td><td><b>大乔·张机·鲁肃（配法6）</b></td><td>主配3</td><td class='sm'>主配（阵容一）</td><td>三术奇谋 + 不攻</td><td>垒实迎击 + 利兵谋胜</td><td>正始之变 + 绝水遏敌</td><td class='sm'>待排名（_pendingRank）</td></tr><tr data-id='vt-611'><td class='num'>4</td><td><code>vt-611</code></td><td><b>大乔·张机·鲁肃（配法7）</b></td><td>主配4</td><td class='sm'>主配（阵容一）</td><td>三术奇谋 + 不攻</td><td>垒实迎击 + 利兵谋胜</td><td>正始之变 + 无心恋战</td><td class='sm'>待排名（_pendingRank）</td></tr><tr data-id='vt-612'><td class='num'>5</td><td><code>vt-612</code></td><td><b>大乔·张机·鲁肃（配法8）</b></td><td>主配5</td><td class='sm'>主配（阵容一）</td><td>三术奇谋 + 避锐治气</td><td>垒实迎击 + 三军之众</td><td>正始之变 + 绝水遏敌</td><td class='sm'>待排名（_pendingRank）</td></tr><tr data-id='vt-613'><td class='num'>6</td><td><code>vt-613</code></td><td><b>大乔·张机·鲁肃（配法9）</b></td><td>主配6</td><td class='sm'>主配（阵容一）</td><td>三术奇谋 + 避锐治气</td><td>垒实迎击 + 三军之众</td><td>正始之变 + 无心恋战</td><td class='sm'>待排名（_pendingRank）</td></tr><tr data-id='vt-614'><td class='num'>7</td><td><code>vt-614</code></td><td><b>大乔·张机·鲁肃（配法10）</b></td><td>主配7</td><td class='sm'>主配（阵容一）</td><td>三术奇谋 + 避锐治气</td><td>垒实迎击 + 利兵谋胜</td><td>正始之变 + 绝水遏敌</td><td class='sm'>待排名（_pendingRank）</td></tr><tr data-id='vt-615'><td class='num'>8</td><td><code>vt-615</code></td><td><b>大乔·张机·鲁肃（配法11）</b></td><td>主配8</td><td class='sm'>主配（阵容一）</td><td>三术奇谋 + 避锐治气</td><td>垒实迎击 + 利兵谋胜</td><td>正始之变 + 无心恋战</td><td class='sm'>待排名（_pendingRank）</td></tr><tr data-id='vt-616'><td class='num'>9</td><td><code>vt-616</code></td><td><b>大乔·张机·鲁肃（配法12）</b></td><td>无正始版1</td><td class='sm'>无正始之变版</td><td>三术奇谋 + 始计</td><td>垒实迎击 + 三军之众</td><td>久战熟谋 + 绝水遏敌</td><td class='sm'>待排名（_pendingRank）</td></tr><tr data-id='vt-617'><td class='num'>10</td><td><code>vt-617</code></td><td><b>大乔·张机·鲁肃（配法13）</b></td><td>无正始版2</td><td class='sm'>无正始之变版</td><td>三术奇谋 + 始计</td><td>垒实迎击 + 利兵谋胜</td><td>久战熟谋 + 绝水遏敌</td><td class='sm'>待排名（_pendingRank）</td></tr></tbody></table></div>
+
+<h2>三、注意事项</h2>
+<div class="hero"><ul>
+  <li><b>vt-435（配法2）</b>现为「主配1」：三槽 priority 截到 2 格（三术奇谋+不攻 / 垒实迎击+三军之众 / 正始之变+绝水遏敌），原来的第 3/4 格（避锐治气、利兵谋胜、无心恋战、久战熟谋）与 <code>alternatives</code>（始计替代）已实体化为其它配法；留 <code>_splitInto</code>。</li>
+  <li><b>vt-522（配法4）</b>与本页「主配1」战法链完全相同（同队同链、来源为《web:鲁肃武将解析》同文另一次登记）→ 属重复对，与 gt-252+vt-564 同类；按用户既有口径「先记在案不动」，本页只登记不处理。</li>
+  <li><b>vt-427（正名后）</b>与 vt-521 战法链也变成相同（原错字「正史之变」掩盖了重复）→ 同上记在案；单测 <code>corpus_naming</code> 现列出 2 组：gt-252+vt-564、vt-427+vt-521。</li>
+  <li><b>新队 9 支无排名</b>：带 <code>_pendingRank</code>，<code>rankCross / engineScoreCross / rankCrossR5 / engineScoreR5</code> 均为 null；单测口径已改为「无 engineNote 且无 _pendingRank 的参赛队覆盖率必须 100%」→ 重跑写回后移除该标记即自动回归。</li>
+  <li><b>待重跑（未启动，等指令）</b>：本轮净变化 = vt-438 标不可配（池 −1）+ vt-427 正名（第 2 格进引擎）+ 大张鲁拆 9 支（池 +9）→ 池 978 → 987。</li>
+</ul></div>
+
+<h2>四、反馈（可勾选 / 复制）</h2>
+<div class="hero">
+  <label class="pick"><input type="checkbox" class="ok" data-t="split10"> 10 支拆分认可</label>
+  <label class="pick"><input type="checkbox" class="ok" data-t="rerun"> 启动全池重跑（987 池 两口径，约 1h45m）</label>
+  <label class="pick"><input type="checkbox" class="ok" data-t="only8"> 只要 8 支主配，撤掉 2 支无正始变种</label>
+  <div><button id="btnCopy">复制勾选</button> <span id="hint" class="sub" style="margin-left:6px"></span></div>
+  <textarea id="fb" readonly></textarea>
+  <pre id="selftest">running…</pre>
+</div>
+</main>
+<script>
+(function(){
+  var el=function(id){return document.getElementById(id)};
+  function collect(){ var a=[]; document.querySelectorAll('input.ok').forEach(function(cb){ a.push((cb.checked?'[同意] ':'[未勾选] ')+cb.getAttribute('data-t')); }); return a.join('\n'); }
+  function refresh(){ el('fb').value=collect(); el('hint').textContent='已勾选 '+document.querySelectorAll('input.ok:checked').length+' / '+document.querySelectorAll('input.ok').length; }
+  document.addEventListener('change',function(e){ if(e.target && e.target.classList.contains('ok')) refresh(); });
+  el('btnCopy').addEventListener('click',function(){ refresh(); var t=el('fb'); t.select(); try{document.execCommand('copy')}catch(e){} if(navigator.clipboard) navigator.clipboard.writeText(t.value).catch(function(){}); el('hint').textContent='已复制'; });
+  var ST={ run:function(){
+    var out=[], ok=true, txt=document.body.textContent;
+    function T(n,c){ out.push((c?'PASS':'FAIL')+' '+n); if(!c) ok=false; }
+    T('10 行（vt-435 + vt-609..617）', document.querySelectorAll('tbody tr').length===10);
+    T('版本 v42 / 队数 1010', txt.indexOf('v42')>=0 && txt.indexOf('1010 队')>=0);
+    T('原文引文含「不攻/避锐治气」', txt.indexOf('不攻/避锐治气')>=0 && txt.indexOf('正始之变')>=0);
+    T('无正始之变版 2 支（vt-616 / vt-617）', txt.indexOf('vt-616')>=0 && txt.indexOf('vt-617')>=0 && txt.indexOf('久战熟谋')>=0);
+    T('vt-522 重复对记在案', txt.indexOf('vt-522（配法4）')>=0);
+    T('vt-427+vt-521 记在案', txt.indexOf('vt-427+vt-521')>=0);
+    T('待重跑 987 池提示', txt.indexOf('987')>=0 && txt.indexOf('等指令')>=0);
+    T('勾选框 3', document.querySelectorAll('input.ok').length===3);
+    out.push(ok?'SELFTEST OK':'SELFTEST FAILED');
+    return out.join('\n');
+  } };
+  try{ var r=ST.run(); var pre=el('selftest'); pre.textContent=r; if(location.hash.indexOf('selftest')>=0) pre.style.display='block'; }
+  catch(e){ el('selftest').style.display='block'; el('selftest').textContent='SELFTEST 崩溃：'+e.message; }
+})();
+</script></body></html>

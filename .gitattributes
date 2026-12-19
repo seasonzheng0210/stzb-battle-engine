@@ -1,0 +1,37 @@
+# ── 行尾统一为 LF ──────────────────────────────────────────────────────────
+# Windows 下脚本 / 编辑器把行尾翻成 CRLF 会造成成百上千行「假 diff」：
+# 2026-12-13 已踩过一次 —— Python 改写三个文件时把 LF 全写成 CRLF，提交显示
+# 1105 行改动，`git diff -w` 实际只有 83 行，还得单独提交一次修回来。
+# 这里从根上兜住：所有文本按 LF 入库、按 LF 检出（core.autocrlf=false）。
+* text=auto eol=lf
+
+# shell 脚本必须 LF —— 在 Windows 上被 CRLF 化会直接跑不了（bad interpreter）
+*.sh text eol=lf
+
+# 已归档的历史快照保持原样，不做行尾归一化（避免一次重写几百个历史文件）
+_archive_system_2026-12-05/** -text
+
+# ── 二进制资源 ──────────────────────────────────────────────────────────────
+# 明确标注，避免 git 内容嗅探误判后在末尾加/删换行，损坏图片与字体
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.bmp binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.mp4 binary
+*.mp3 binary
+*.wav binary
+*.zip binary
+*.gz binary
+*.pdf binary
+*.xls binary
+*.xlsx binary
+*.docx binary
+*.pptx binary
+*.apk binary

@@ -1,0 +1,4 @@
+{
+  "model": "kinfra-office-agent",
+  "note": "WorkBuddy 内置模型（免密钥）+ 服务端 RAG：本次配将结果 / 当前号 / KB 攻略卡。stzb-agent 已移除。"
+}

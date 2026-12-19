@@ -1,0 +1,338 @@
+{
+  "generatedAt": "2026-10-27T13:05:19.589Z",
+  "docs": 479,
+  "totalChars": 758709,
+  "heroes": {
+    "total": 159,
+    "covered": 141,
+    "coverage": 0.887,
+    "uncovered": [
+      "XP关兴＆张苞",
+      "小乔＆大乔",
+      "XP丁奉",
+      "XP周仓",
+      "XP孟获",
+      "XP程昱",
+      "XP程普",
+      "XP蒋琬",
+      "XP黄忠",
+      "冯嫽",
+      "刘徽",
+      "SP祝融夫人",
+      "XP献帝",
+      "XP王朗",
+      "XP马良",
+      "SP周姬",
+      "妺喜",
+      "刘秀"
+    ],
+    "top": [
+      {
+        "name": "刘备",
+        "docs": 161,
+        "count": 842
+      },
+      {
+        "name": "张机",
+        "docs": 156,
+        "count": 604
+      },
+      {
+        "name": "曹操",
+        "docs": 146,
+        "count": 713
+      },
+      {
+        "name": "吕布",
+        "docs": 144,
+        "count": 564
+      },
+      {
+        "name": "孙权",
+        "docs": 136,
+        "count": 541
+      },
+      {
+        "name": "吕蒙",
+        "docs": 121,
+        "count": 375
+      },
+      {
+        "name": "马超",
+        "docs": 116,
+        "count": 531
+      },
+      {
+        "name": "荀彧",
+        "docs": 116,
+        "count": 516
+      },
+      {
+        "name": "关羽",
+        "docs": 113,
+        "count": 642
+      },
+      {
+        "name": "赵云",
+        "docs": 113,
+        "count": 407
+      },
+      {
+        "name": "张辽",
+        "docs": 82,
+        "count": 352
+      },
+      {
+        "name": "孙策",
+        "docs": 73,
+        "count": 345
+      },
+      {
+        "name": "周泰",
+        "docs": 70,
+        "count": 343
+      },
+      {
+        "name": "甄洛",
+        "docs": 70,
+        "count": 216
+      },
+      {
+        "name": "貂蝉",
+        "docs": 69,
+        "count": 204
+      },
+      {
+        "name": "郭嘉",
+        "docs": 68,
+        "count": 274
+      },
+      {
+        "name": "关银屏",
+        "docs": 67,
+        "count": 242
+      },
+      {
+        "name": "灵帝",
+        "docs": 63,
+        "count": 221
+      },
+      {
+        "name": "大乔",
+        "docs": 61,
+        "count": 208
+      },
+      {
+        "name": "法正",
+        "docs": 61,
+        "count": 232
+      },
+      {
+        "name": "庞统",
+        "docs": 59,
+        "count": 129
+      },
+      {
+        "name": "贾诩",
+        "docs": 59,
+        "count": 242
+      },
+      {
+        "name": "王异",
+        "docs": 58,
+        "count": 177
+      },
+      {
+        "name": "甘宁",
+        "docs": 57,
+        "count": 182
+      },
+      {
+        "name": "陆逊",
+        "docs": 55,
+        "count": 265
+      },
+      {
+        "name": "董卓",
+        "docs": 54,
+        "count": 208
+      },
+      {
+        "name": "郝昭",
+        "docs": 53,
+        "count": 291
+      },
+      {
+        "name": "马岱",
+        "docs": 52,
+        "count": 240
+      },
+      {
+        "name": "魏延",
+        "docs": 51,
+        "count": 157
+      },
+      {
+        "name": "夏侯渊",
+        "docs": 50,
+        "count": 201
+      }
+    ]
+  },
+  "skills": {
+    "total": 417,
+    "covered": 298,
+    "top": [
+      {
+        "name": "反计",
+        "docs": 179,
+        "count": 548
+      },
+      {
+        "name": "追击",
+        "docs": 126,
+        "count": 380
+      },
+      {
+        "name": "始计",
+        "docs": 125,
+        "count": 477
+      },
+      {
+        "name": "反计之策",
+        "docs": 124,
+        "count": 334
+      },
+      {
+        "name": "妖术",
+        "docs": 123,
+        "count": 325
+      },
+      {
+        "name": "规避",
+        "docs": 122,
+        "count": 341
+      },
+      {
+        "name": "一骑当千",
+        "docs": 121,
+        "count": 357
+      },
+      {
+        "name": "击势",
+        "docs": 115,
+        "count": 312
+      },
+      {
+        "name": "战必断金",
+        "docs": 94,
+        "count": 244
+      },
+      {
+        "name": "浑水摸鱼",
+        "docs": 93,
+        "count": 256
+      },
+      {
+        "name": "重整旗鼓",
+        "docs": 91,
+        "count": 188
+      },
+      {
+        "name": "反击",
+        "docs": 90,
+        "count": 263
+      },
+      {
+        "name": "攻其不备",
+        "docs": 88,
+        "count": 291
+      },
+      {
+        "name": "洞察",
+        "docs": 81,
+        "count": 263
+      },
+      {
+        "name": "避其锋芒",
+        "docs": 80,
+        "count": 199
+      },
+      {
+        "name": "神兵天降",
+        "docs": 73,
+        "count": 176
+      },
+      {
+        "name": "强攻",
+        "docs": 72,
+        "count": 153
+      },
+      {
+        "name": "大赏三军",
+        "docs": 68,
+        "count": 195
+      },
+      {
+        "name": "河内世泽",
+        "docs": 66,
+        "count": 163
+      },
+      {
+        "name": "折戟强攻",
+        "docs": 66,
+        "count": 140
+      },
+      {
+        "name": "健卒不殆",
+        "docs": 64,
+        "count": 174
+      },
+      {
+        "name": "白刃",
+        "docs": 64,
+        "count": 199
+      },
+      {
+        "name": "回马",
+        "docs": 63,
+        "count": 144
+      },
+      {
+        "name": "不攻",
+        "docs": 63,
+        "count": 145
+      },
+      {
+        "name": "绝水遏敌",
+        "docs": 62,
+        "count": 125
+      },
+      {
+        "name": "援护",
+        "docs": 61,
+        "count": 159
+      },
+      {
+        "name": "一夫当关",
+        "docs": 60,
+        "count": 140
+      },
+      {
+        "name": "反间",
+        "docs": 59,
+        "count": 141
+      },
+      {
+        "name": "愈战愈勇",
+        "docs": 58,
+        "count": 125
+      },
+      {
+        "name": "人中吕布",
+        "docs": 57,
+        "count": 91
+      }
+    ]
+  }
+}

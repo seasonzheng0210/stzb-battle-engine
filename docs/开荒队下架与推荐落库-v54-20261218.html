@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开荒队下架与推荐落库-v54-20261218</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.65 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:#f6f7f9;color:#1f2328}
+main{max-width:1180px;margin:0 auto;padding:22px 16px 80px}
+h1{font-size:22px;margin:0 0 4px}
+h2{font-size:17px;margin:26px 0 10px;border-left:4px solid #2563eb;padding-left:8px}
+.sub{color:#57606a;font-size:13px;margin:0 0 10px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 4px}
+.kpi{background:#f0f6ff;border:1px solid #bfdbfe;border-radius:8px;padding:8px 12px;font-size:12.5px}
+.kpi b{display:block;font-size:18px;color:#1d4ed8}
+table{border-collapse:collapse;width:100%;margin:6px 0;font-size:13px}
+th,td{border:1px solid #d8dee4;padding:4px 7px;vertical-align:top;text-align:left}
+th{background:#f3f5f8;font-weight:600;position:sticky;top:0}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+code{font:12px ui-monospace,Consolas,monospace;color:#57606a}
+.muted{color:#57606a}
+.ok{color:#166534;font-weight:600}
+.wrap{max-height:520px;overflow:auto;border:1px solid #d8dee4;border-radius:8px;background:#fff}
+.box{background:#fff;border:1px solid #d0d7de;border-radius:10px;padding:12px 14px;margin:12px 0}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+input[type=search],input[type=text]{font:13px inherit;border:1px solid #c4cbd3;border-radius:6px;padding:5px 8px;width:260px}
+button{font:13px inherit;border:1px solid #c4cbd3;background:#fff;border-radius:6px;padding:5px 10px;cursor:pointer}
+button:hover{background:#f0f6ff;border-color:#60a5fa}
+.note{font-size:12.5px;color:#57606a}
+.flag{background:#fef3c7;border:1px solid #fcd34d;border-radius:8px;padding:10px 12px;margin:10px 0;font-size:13px}
+#selftest{display:none;white-space:pre-wrap;font:12px ui-monospace,Consolas,monospace;margin-top:10px;background:#f0fdf4;border:1px solid #bbf7d0;padding:8px;border-radius:6px}
+a{color:#2563eb}
+</style>
+</head>
+<body>
+<main>
+<h1>开荒队下架 + 判断单推荐落库（v53 → v54）</h1>
+<p class="sub">2026-12-18 ｜ 语料 <code>web/data/guides/verified_teams.json</code> ｜ 备份 <code>verified_teams.json.bak-20261218-before-v54</code> 等 ｜ 留痕 <code>_out_cbg/v54_apply_trail_20261218.json</code><br>
+按《语料待定修改判断单-20261218》弹窗选择执行：<b>删除范围=出处开荒 36 支</b> ｜ <b>加点=7 槽 + ②③④ 全按推荐</b> ｜ <b>先落库不重跑</b>。</p>
+
+<div class="kpis">
+  <div class="kpi"><b>36 支</b>下架开荒队</div>
+  <div class="kpi"><b>7 槽</b>推荐加点写回</div>
+  <div class="kpi"><b>1 库 + 3 队</b>六守精兵补库接回</div>
+  <div class="kpi"><b>42 槽 / 25 支</b>builtin 残留清空</div>
+  <div class="kpi"><b>161 → 155</b>same_team_links</div>
+  <div class="kpi"><b>v53 → v54</b>池 1046 → 1010 支</div>
+</div>
+
+<div class="flag"><b>⚠ 本轮未重跑全池排名。</b>1010 支参赛队（无 engineNote）名次仍是 v53（池 1046）的重跑结果：min 1 / max 1046 / 唯一，中间缺 36 个号（即被下架 36 支的旧名次，见 <a href="#tDrop">第一节</a>）。重跑后才回到 1..1010 连续；重跑算力预估（供参考）：6 并发 ≈ 2h50m、单 worker 285MB 内存、不占 GPU。</div>
+
+<div class="box">
+  <div class="toolbar"><b>改动摘要</b>
+    <button id="btnCopy" type="button">复制改动摘要</button>
+    <span class="note">（点表格任意行可高亮）</span>
+  </div>
+  <textarea id="summaryTxt" rows="7" style="width:100%;font:12px ui-monospace,Consolas,monospace;border:1px solid #d0d7de;border-radius:6px;padding:8px">【v54 落库摘要 2026-12-18】
+语料 v53→v54：teams 1033（池 1010 支参赛 + 23 engineNote）；delisted[] 73→109
+① 开荒队下架 36 支（出处攻略标题含「开荒」的在架参赛队）：gt-002, gt-004, gt-058, gt-101, gt-176, gt-195, gt-196, gt-262, gt-267, gt-297, gt-305, gt-306, gt-307, gt-315, gt-339, gt-351, gt-354, gt-407, gt-445, gt-448, gt-472, vt-029, vt-037, vt-040, vt-237, vt-283, vt-306, vt-464, vt-465, vt-466, vt-467, vt-476, vt-477, vt-478, vt-514, vt-562
+② 7 槽推荐加点已写回（vt-464 大营·马云禄 全攻；vt-476 中军·貂蝉 全谋；vt-477 中军·黄月英 全谋 / 前锋·张机 全谋；vt-478 大营·黄月英 全速 / 中军·吕蒙 全谋 / 前锋·张机 全速）；因 4 支所属队已随①下架，现存池内无效果（留痕 _out_cbg/v54_apply_trail_20261218.json）
+③ 六守精兵补库：官方战法库 skill_extra id=200855（A 级，满级四围+80 / 1级+40，初始统率&lt;3）；src/data/skills.ts 新注册表条目 liushou_jingbing(+80, clone 百战精兵)；三支接回：gt-341 中军貂蝉（自动生效）、vt-459 前锋貂蝉 priority=[白楼独舞,六守精兵,安抚军心]、vt-461 中军黄月英 priority=[匠心不竭,六守精兵,避其锋芒]
+④ builtin 非别名残留清空 42 槽 / 25 支（原 44 槽 / 27 支 / 36 类，其中 2 槽六守精兵已先迁 priority）
+⑤ same_team_links 161→155（删 6 条 all-in，更新 7 条剔除下架 id）
+验证：vitest 72 文件 / 809 测试全过；硬闸 HITS 37（12/27/5）；golden 快照 +2 场景（skill:liushou_jingbing duel/inert），其余 878 条 digest 0 变化
+未做：本轮未重跑全池排名 → 1010 支队名次仍为 v53（池 1046）时名次：min 1 / max 1046 / 唯一，中间缺 36 个号（即下架队旧名次）</textarea>
+</div>
+
+<h2 id="s1">一、开荒队下架 36 支（出处攻略标题含「开荒」的在架参赛队）</h2>
+<p class="sub">口径：<code>!engineNote &amp;&amp; !delisted &amp;&amp; sources[].title 匹配 /开荒/</code> → 36 支（teams 数组剔除 → 写入 <code>delisted[]</code> 记条，<code>delisted[]</code> 73 → 109；原队战法/加点/出处全文在 git 上一版可恢复）。星标 ★ 为判断单①类 7 槽所在队。</p>
+<div class="toolbar"><input id="qDrop" type="search" placeholder="搜索：id / 队名 / 武将 / 出处标题"><span id="qCnt" class="note">显示 36 / 36</span></div>
+<div class="wrap"><table id="tDrop"><thead><tr><th>id</th><th>队伍</th><th>三将</th><th class="num">base 名次</th><th class="num">R5 名次</th><th>开荒出处标题</th></tr></thead>
+<tbody><tr data-id='vt-040'><td><code>vt-040</code></td><td>斩龙刀｜祝融夫人·华雄·曹操</td><td>祝融夫人·华雄·曹操</td><td class='num'>109</td><td class='num'>118</td><td class='muted'>超级细节的斩龙刀开荒攻略</td></tr><tr data-id='vt-467'><td><code>vt-467</code></td><td>张机·孙权·吕布（配法5）</td><td>吕布·孙权·张机</td><td class='num'>133</td><td class='num'>141</td><td class='muted'>发育战斗两开花！新型开荒队让你征服赛季快速冲榜！ 《率土之滨》手游官网</td></tr><tr data-id='vt-037'><td><code>vt-037</code></td><td>大张张｜大乔·张机·张昭</td><td>大乔·张机·张昭</td><td class='num'>165</td><td class='num'>129</td><td class='muted'>率土之滨大乔全面攻略:从开荒到巅峰,国色天香的全能女神</td></tr><tr data-id='gt-101'><td><code>gt-101</code></td><td>关银屏·刘备·严颜</td><td>关银屏·刘备·严颜</td><td class='num'>178</td><td class='num'>185</td><td class='muted'>严颜带领蜀步强势开荒转型队（攻略转语料·组1）</td></tr><tr data-id='vt-514'><td><code>vt-514</code></td><td>大乔·鲁肃·张机（配法3）</td><td>大乔·鲁肃·张机</td><td class='num'>311</td><td class='num'>184</td><td class='muted'>率土之滨大乔全面攻略：从开荒到巅峰，国色天香的全能女神</td></tr><tr data-id='gt-445'><td><code>gt-445</code></td><td>马云禄·曹操·夏侯惇</td><td>马云禄·曹操·夏侯惇</td><td class='num'>341</td><td class='num'>451</td><td class='muted'>【率土之滨】只配开荒？马云禄版&quot;刺猬队&quot;也能玩（攻略转语料·组1）</td></tr><tr data-id='vt-306'><td><code>vt-306</code></td><td>语料·关银屏刘备孙权</td><td>关银屏·刘备·孙权</td><td class='num'>368</td><td class='num'>290</td><td class='muted'>率土之滨S2开荒怎么配将呀（微头条）</td></tr><tr data-id='gt-004'><td><code>gt-004</code></td><td>关银屏·甄洛·孙权</td><td>关银屏·甄洛·孙权</td><td class='num'>373</td><td class='num'>342</td><td class='muted'>击势无缝链接兵无常势？三大阵容从开荒到转型手把手教你！（攻略转语料·组1）</td></tr><tr data-id='gt-306'><td><code>gt-306</code></td><td>黄月英·刘备·董卓（配法3）</td><td>黄月英·刘备·董卓</td><td class='num'>410</td><td class='num'>333</td><td class='muted'>发育战斗两开花！新型开荒队让你征服赛季快速冲榜！（攻略转语料·组3）</td></tr><tr data-id='vt-466'><td><code>vt-466</code></td><td>董卓·刘备·黄月英（配法4）</td><td>黄月英·刘备·董卓</td><td class='num'>446</td><td class='num'>362</td><td class='muted'>发育战斗两开花！新型开荒队让你征服赛季快速冲榜！ 《率土之滨》手游官网</td></tr><tr data-id='gt-262'><td><code>gt-262</code></td><td>马超·甄洛·陆抗</td><td>马超·甄洛·陆抗</td><td class='num'>454</td><td class='num'>501</td><td class='muted'>新型强势开荒队！【西陵克晋】加持马超恢复输出两不误！（攻略转语料·组1）</td></tr><tr data-id='vt-029'><td><code>vt-029</code></td><td>大黄乐｜大乔·黄月英·乐进</td><td>大乔·黄月英·乐进</td><td class='num'>477</td><td class='num'>552</td><td class='muted'>率土之滨大乔全面攻略:从开荒到巅峰,国色天香的全能女神</td></tr><tr data-id='gt-354'><td><code>gt-354</code></td><td>于禁·大乔·乐进</td><td>于禁·大乔·乐进</td><td class='num'>483</td><td class='num'>545</td><td class='muted'>全网最细乐进于禁开荒运营详解！（满红篇）（攻略转语料·组1）</td></tr><tr data-id='gt-307'><td><code>gt-307</code></td><td>黄月英·孙权·张机</td><td>黄月英·孙权·张机</td><td class='num'>572</td><td class='num'>538</td><td class='muted'>发育战斗两开花！新型开荒队让你征服赛季快速冲榜！（攻略转语料·组4）</td></tr><tr data-id='vt-476'><td><code>vt-476</code></td><td>关银屏·貂蝉·张机 ★含7槽</td><td>关银屏·貂蝉·张机</td><td class='num'>623</td><td class='num'>599</td><td class='muted'>新开荒队无缝转型主力，减伤暴走恢复三体系强势加成！ 《率土之滨》手游官网</td></tr><tr data-id='gt-448'><td><code>gt-448</code></td><td>曹操·刘备·孙坚</td><td>曹操·刘备·孙坚</td><td class='num'>656</td><td class='num'>665</td><td class='muted'>克制骑兵汉三皇开荒顺滑转型（攻略转语料·组1）</td></tr><tr data-id='vt-562'><td><code>vt-562</code></td><td>祝融夫人·华雄·甄洛（配法3）</td><td>甄洛·华雄·祝融夫人</td><td class='num'>666</td><td class='num'>691</td><td class='muted'>超级细节的斩龙刀开荒攻略，你确定不来看看吗？_来自大神率土之滨圈子</td></tr><tr data-id='vt-237'><td><code>vt-237</code></td><td>语料·吕蒙张辽马超</td><td>张辽·吕蒙·马超</td><td class='num'>721</td><td class='num'>723</td><td class='muted'>率土之滨最新配将图开荒阵容搭配与战法选择</td></tr><tr data-id='gt-339'><td><code>gt-339</code></td><td>祝融夫人·华雄·甄洛</td><td>祝融夫人·华雄·甄洛</td><td class='num'>769</td><td class='num'>776</td><td class='muted'>率土之滨：斩龙刀开荒教学，前期战神（强度不多说）！（攻略转语料·组1）</td></tr><tr data-id='vt-464'><td><code>vt-464</code></td><td>张机·黄月英·马云禄（配法3） ★含7槽</td><td>马云禄·黄月英·张机</td><td class='num'>786</td><td class='num'>831</td><td class='muted'>发育战斗两开花！新型开荒队让你征服赛季快速冲榜！ 《率土之滨》手游官网</td></tr><tr data-id='gt-297'><td><code>gt-297</code></td><td>马云禄·张机·大乔</td><td>马云禄·张机·大乔</td><td class='num'>788</td><td class='num'>823</td><td class='muted'>大张张开荒细节及冲榜详细教程（攻略转语料·组2）</td></tr><tr data-id='vt-465'><td><code>vt-465</code></td><td>张机·吕蒙·黄月英（配法2）</td><td>黄月英·吕蒙·张机</td><td class='num'>845</td><td class='num'>803</td><td class='muted'>发育战斗两开花！新型开荒队让你征服赛季快速冲榜！ 《率土之滨》手游官网</td></tr><tr data-id='vt-478'><td><code>vt-478</code></td><td>黄月英·吕蒙·张机（配法3） ★含7槽</td><td>黄月英·吕蒙·张机</td><td class='num'>847</td><td class='num'>854</td><td class='muted'>三栖多功能开荒队！从前期到后期都全程适用！ 《率土之滨》手游官网</td></tr><tr data-id='gt-195'><td><code>gt-195</code></td><td>马云禄·黄月英·张机</td><td>马云禄·黄月英·张机</td><td class='num'>855</td><td class='num'>888</td><td class='muted'>三栖多功能开荒队！从前期到后期都全程适用！（攻略转语料·组1）</td></tr><tr data-id='gt-407'><td><code>gt-407</code></td><td>SP姜维·大乔·严颜</td><td>SP姜维·大乔·严颜</td><td class='num'>861</td><td class='num'>887</td><td class='muted'>SP姜维形兵开荒除姜维外白板就行效果还可以，不需要转型（攻略转语料·组1）</td></tr><tr data-id='gt-196'><td><code>gt-196</code></td><td>黄月英·吕蒙·张机</td><td>黄月英·吕蒙·张机</td><td class='num'>876</td><td class='num'>941</td><td class='muted'>三栖多功能开荒队！从前期到后期都全程适用！（攻略转语料·组2）</td></tr><tr data-id='gt-305'><td><code>gt-305</code></td><td>马云禄·黄月英·张机（配法2）</td><td>马云禄·黄月英·张机</td><td class='num'>877</td><td class='num'>881</td><td class='muted'>发育战斗两开花！新型开荒队让你征服赛季快速冲榜！（攻略转语料·组2）</td></tr><tr data-id='vt-283'><td><code>vt-283</code></td><td>语料·夏侯惇曹操马云禄</td><td>马云禄·夏侯惇·曹操</td><td class='num'>895</td><td class='num'>912</td><td class='muted'>【率土之滨】只配开荒?马云禄版“刺猬队”也能玩</td></tr><tr data-id='gt-267'><td><code>gt-267</code></td><td>马云禄·祝融夫人·张机</td><td>马云禄·祝融夫人·张机</td><td class='num'>902</td><td class='num'>896</td><td class='muted'>百搭开荒双刀流体系，全新蛮兵肉刀阵容全解析！（攻略转语料·组1）</td></tr><tr data-id='gt-351'><td><code>gt-351</code></td><td>关银屏·貂蝉·张机</td><td>关银屏·貂蝉·张机</td><td class='num'>921</td><td class='num'>928</td><td class='muted'>新开荒队无缝转型主力，减伤暴走恢复三体系强势加成！（攻略转语料·组1）</td></tr><tr data-id='vt-477'><td><code>vt-477</code></td><td>马云禄·黄月英·张机（配法4） ★含7槽</td><td>马云禄·黄月英·张机</td><td class='num'>981</td><td class='num'>1002</td><td class='muted'>三栖多功能开荒队！从前期到后期都全程适用！ 《率土之滨》手游官网</td></tr><tr data-id='gt-472'><td><code>gt-472</code></td><td>文鸯·魏延·甄洛</td><td>文鸯·魏延·甄洛</td><td class='num'>986</td><td class='num'>991</td><td class='muted'>文鸯魏延甄洛开荒实录战报（试师本）（攻略转语料·组1）</td></tr><tr data-id='gt-058'><td><code>gt-058</code></td><td>关银屏·甄洛·张机</td><td>关银屏·甄洛·张机</td><td class='num'>997</td><td class='num'>979</td><td class='muted'>关银屏张机强势开荒队组合，快速转型不惧高阶蜀之智！（攻略转语料·组1）</td></tr><tr data-id='gt-315'><td><code>gt-315</code></td><td>马云禄·黄月英·甄洛</td><td>马云禄·黄月英·甄洛</td><td class='num'>1013</td><td class='num'>1012</td><td class='muted'>桃园结义值得换吗？强大的恢复机制让开荒队成主力！（攻略转语料·组1）</td></tr><tr data-id='gt-002'><td><code>gt-002</code></td><td>太史慈·蔡文姬·魏延</td><td>太史慈·蔡文姬·魏延</td><td class='num'>1015</td><td class='num'>1020</td><td class='muted'>率土之滨青春服S1赛季开荒攻略及队伍推荐（攻略转语料·组1）</td></tr><tr data-id='gt-176'><td><code>gt-176</code></td><td>太史慈·蔡文姬·魏延（配法2）</td><td>太史慈·蔡文姬·魏延</td><td class='num'>1026</td><td class='num'>1026</td><td class='muted'>率土之滨青春服开荒攻略_来自大神率土之滨圈子（攻略转语料·组1）</td></tr></tbody></table></div>
+
+<h2 id="s2">二、7 槽推荐加点（判断单①类）</h2>
+<p class="sub">按用户选择「7 槽 + ②③④ 全按推荐」写回：<code>points</code>=推荐值，<code>pointsSource</code>='判断单推荐·2026-12-18（用户采纳）'，<code>pointsFilledBy</code>='pending-judge'，<code>_src.points</code> 记来源。注意：4 支所属队（vt-464 / vt-476 / vt-477 / vt-478）全部随第一节 36 支下架 → 写回值只在留痕/git 前版可见，现存池内不产生影响。</p>
+<div class="wrap"><table id="tP7"><thead><tr><th>id</th><th>队伍</th><th>槽位 · 武将</th><th>推荐加点</th><th>该队现状</th></tr></thead>
+<tbody><tr data-tid='vt-464'><td><code>vt-464</code></td><td>张机·黄月英·马云禄（配法3）</td><td>大营 · 马云禄</td><td><b>全攻</b></td><td>是（随开荒下架）</td></tr><tr data-tid='vt-476'><td><code>vt-476</code></td><td>关银屏·貂蝉·张机</td><td>中军 · 貂蝉</td><td><b>全谋</b></td><td>是（随开荒下架）</td></tr><tr data-tid='vt-477'><td><code>vt-477</code></td><td>马云禄·黄月英·张机（配法4）</td><td>中军 · 黄月英</td><td><b>全谋</b></td><td>是（随开荒下架）</td></tr><tr data-tid='vt-477'><td><code>vt-477</code></td><td>马云禄·黄月英·张机（配法4）</td><td>前锋 · 张机</td><td><b>全谋</b></td><td>是（随开荒下架）</td></tr><tr data-tid='vt-478'><td><code>vt-478</code></td><td>黄月英·吕蒙·张机（配法3）</td><td>大营 · 黄月英</td><td><b>全速</b></td><td>是（随开荒下架）</td></tr><tr data-tid='vt-478'><td><code>vt-478</code></td><td>黄月英·吕蒙·张机（配法3）</td><td>中军 · 吕蒙</td><td><b>全谋</b></td><td>是（随开荒下架）</td></tr><tr data-tid='vt-478'><td><code>vt-478</code></td><td>黄月英·吕蒙·张机（配法3）</td><td>前锋 · 张机</td><td><b>全速</b></td><td>是（随开荒下架）</td></tr></tbody></table></div>
+
+<h2 id="s3">三、六守精兵补库 + 三支接回（判断单②类）</h2>
+<div class="box">
+  <table>
+    <tr><th style="width:130px">官方战法库</th><td><code>scripts/skill_extra.json</code> id=200855 ｜ 品质 <b>A</b> ｜ 类型 被动 ｜ 描述「武将初始统率值低于3时，使自身攻击属性、防御属性、谋略属性、速度属性全部提高80.0」 ｜ 1 级「武将初始统率值低于3时，使自身攻击属性、防御属性、谋略属性、速度属性全部提高40.0」 ｜ 获取「该战法可通过征服赛季内市井获得」</td></tr>
+    <tr><th>语料口径对照</th><td>本库 2019 官方语料写「四围增加 70 点…初始统率值低于 3」→ <b>旧值</b>；以官方库 <b>+80（满级）/ +40（1 级）</b>为准。</td></tr>
+    <tr><th>引擎注册</th><td><code>src/data/skills.ts</code> 新增 <code>liushou_jingbing</code>：passive · battle_start · self · 攻/防/谋/速各 +80（clone 百战精兵 +32 → +80）。cost&lt;3 的携带限制引擎未建模（同百战精兵亦不校验）。</td></tr>
+    <tr><th>数据产物</th><td>重跑 <code>scripts/gen_skill_data.mjs</code>：<code>skill_grades.json</code> +<code>liushou_jingbing:"A"</code>；<code>skill_desc.json</code> +官方描述；重跑 <code>scripts/_gap_dump_skillnames.mjs</code>：418 → 419 名；重跑 <code>scripts/build_skill_dismantling.mjs</code>：六守精兵 dismantling 为空 → 归 <code>exclusive</code>（脚本口径）。</td></tr>
+  </table>
+</div>
+<div class="wrap"><table id="tL6"><thead><tr><th>id</th><th>队伍</th><th>槽位 · 武将</th><th>priority 改前</th><th>priority 改后</th><th>说明</th></tr></thead>
+<tbody><tr><td><code>vt-459</code></td><td>灵帝·陈宫·貂蝉</td><td>前锋 · 貂蝉</td><td>白楼独舞 / 安抚军心</td><td><b>白楼独舞 / 六守精兵 / 安抚军心</b></td><td class='muted'>priority 第2位插入六守精兵；builtin 清空</td></tr><tr><td><code>vt-461</code></td><td>灵帝·黄月英·SP赵云</td><td>中军 · 黄月英</td><td>匠心不竭 / 避其锋芒</td><td><b>匠心不竭 / 六守精兵 / 避其锋芒</b></td><td class='muted'>priority 第2位插入六守精兵；builtin 清空</td></tr><tr><td><code>gt-341</code></td><td>郭嘉·貂蝉·祝融夫人</td><td>中军 · 貂蝉</td><td>六守精兵 / 避其锋芒</td><td><b>六守精兵 / 避其锋芒</b></td><td class='muted'>无需改数据；注册表补上 liushou_jingbing 后自动生效</td></tr></tbody></table></div>
+<p class="note">生效口径：循环赛 <code>skillIds = priority.map(byName).filter(Boolean).slice(0,2)</code> → vt-459 / vt-461 改后前两格 = 自带 + 六守精兵（第 3 格 安抚军心 / 避其锋芒 按全库通用口径不进模拟）；gt-341 原 priority 已含六守精兵，注册表补上后自动生效。</p>
+
+<h2 id="s4">四、builtin 非别名残留清空（判断单③类）</h2>
+<p class="sub">判断单①口径 44 槽 / 27 支 / 36 类；其中 2 槽（vt-459、vt-461 六守精兵）已在第三步迁 priority 并清空 → 本步实清 <b>42 槽 / 25 支 / 35 组 / 52 个词元</b>（全部置为 <code>builtin: []</code>，与库内 547 个既有空数组同形）。引擎只读 priority + points，builtin 不参与战斗，清空零风险。</p>
+<div class="wrap"><table id="tBuiltin"><thead><tr><th>id</th><th>队伍</th><th>槽位 · 武将</th><th>被清空的 builtin 值</th></tr></thead>
+<tbody><tr><td><code>vt-442</code></td><td>灵帝·李儒·何太后</td><td>中军 · 李儒</td><td>逆反毒杀</td></tr><tr><td><code>vt-445</code></td><td>灵帝·李儒·甄洛</td><td>中军 · 李儒</td><td>逆反毒杀</td></tr><tr><td><code>vt-447</code></td><td>灵帝·李儒·吕布</td><td>中军 · 李儒</td><td>逆反毒杀</td></tr><tr><td><code>vt-451</code></td><td>灵帝·甄洛·贾诩（配法2）</td><td>前锋 · 贾诩</td><td>算无遗策</td></tr><tr><td><code>vt-476</code></td><td>关银屏·貂蝉·张机</td><td>中军 · 貂蝉</td><td>河内市泽</td></tr><tr><td><code>vt-476</code></td><td>关银屏·貂蝉·张机</td><td>前锋 · 张机</td><td>健足不殆</td></tr><tr><td><code>vt-480</code></td><td>关银屏·张机·妲己（配法3）</td><td>中军 · 张机</td><td>转“弩兵”</td></tr><tr><td><code>vt-480</code></td><td>关银屏·张机·妲己（配法3）</td><td>前锋 · 妲己</td><td>转“重步兵”</td></tr><tr><td><code>vt-480</code></td><td>关银屏·张机·妲己（配法3）</td><td>大营 · 关银屏</td><td>转“禁卫”</td></tr><tr><td><code>vt-502</code></td><td>张辽·马超·曹纯（配法4）</td><td>中军 · 马超</td><td>“疾行”, “乱阵”</td></tr><tr><td><code>vt-512</code></td><td>陆抗·张机·皇甫嵩（配法4）</td><td>大营 · 陆抗</td><td>桃源结义</td></tr><tr><td><code>vt-518</code></td><td>甄洛·孙鲁班·贾诩（配法2）</td><td>中军 · 孙鲁班</td><td>死士·地利, 迂回</td></tr><tr><td><code>vt-518</code></td><td>甄洛·孙鲁班·贾诩（配法2）</td><td>前锋 · 甄洛</td><td>弩兵·地利, 迂回</td></tr><tr><td><code>vt-518</code></td><td>甄洛·孙鲁班·贾诩（配法2）</td><td>大营 · 贾诩</td><td>重步·列阵, 近战</td></tr><tr><td><code>vt-519</code></td><td>孙鲁班·法正·张角</td><td>中军 · 法正</td><td>铁骑·难测, 出奇</td></tr><tr><td><code>vt-519</code></td><td>孙鲁班·法正·张角</td><td>前锋 · 孙鲁班</td><td>死士·地利, 迂回</td></tr><tr><td><code>vt-519</code></td><td>孙鲁班·法正·张角</td><td>大营 · 张角</td><td>轻骑·乱阵, 难测</td></tr><tr><td><code>vt-521</code></td><td>吕布·貂蝉·司马炎（配法2）</td><td>中军 · 貂蝉</td><td>正史之变</td></tr><tr><td><code>vt-523</code></td><td>马岱·冯嫽·张绣（配法2）</td><td>中军 · 冯嫽</td><td>合纵, 兵种轻骑, 特性出奇, 疾行</td></tr><tr><td><code>vt-523</code></td><td>马岱·冯嫽·张绣（配法2）</td><td>前锋 · 张绣</td><td>兵种轻骑, 特性出奇, 难测</td></tr><tr><td><code>vt-523</code></td><td>马岱·冯嫽·张绣（配法2）</td><td>大营 · 马岱</td><td>计险, 兵种轻骑, 特性出奇, 疾行</td></tr><tr><td><code>vt-531</code></td><td>赵云·关羽·黄忠（配法4）</td><td>中军 · 关羽</td><td>输出</td></tr><tr><td><code>vt-533</code></td><td>赵云·关羽·刘备（配法3）</td><td>大营 · 赵云</td><td>输出</td></tr><tr><td><code>vt-534</code></td><td>赵云·关羽·庞统（配法2）</td><td>大营 · 赵云</td><td>输出</td></tr><tr><td><code>vt-535</code></td><td>关羽·刘备·祝融夫人</td><td>大营 · 关羽</td><td>输出</td></tr><tr><td><code>vt-538</code></td><td>文鸯·司马昭·张绣（配法2）</td><td>大营 · 文鸯</td><td>盛气凌敌</td></tr><tr><td><code>vt-540</code></td><td>王允·张机·妲己</td><td>中军 · 张机</td><td>携带, 转长弓兵, 全谋加点, 15, 速左右</td></tr><tr><td><code>vt-540</code></td><td>王允·张机·妲己</td><td>前锋 · 妲己</td><td>携带, 转长枪兵</td></tr><tr><td><code>vt-540</code></td><td>王允·张机·妲己</td><td>大营 · 王允</td><td>携带, 转弩兵</td></tr><tr><td><code>vt-563</code></td><td>太史慈·吕蒙·周瑜（配法3）</td><td>中军 · 周瑜</td><td>长弓, 地利迂回, 筹算铭鸿</td></tr><tr><td><code>vt-563</code></td><td>太史慈·吕蒙·周瑜（配法3）</td><td>前锋 · 吕蒙</td><td>死侍, 地利迂回, 天资承影</td></tr><tr><td><code>vt-563</code></td><td>太史慈·吕蒙·周瑜（配法3）</td><td>大营 · 太史慈</td><td>弩兵, 地利齐射, 奔袭曲卢</td></tr><tr><td><code>vt-579</code></td><td>妲己·郝昭·蔡文姬</td><td>中军 · 郝昭</td><td>先驱</td></tr><tr><td><code>vt-581</code></td><td>赵云·华雄·孙权（配法2）</td><td>中军 · 华雄</td><td>将出西关</td></tr><tr><td><code>vt-582</code></td><td>马超·张辽·曹操（配法9）</td><td>中军 · 张辽</td><td>长兵</td></tr><tr><td><code>vt-582</code></td><td>马超·张辽·曹操（配法9）</td><td>前锋 · 曹操</td><td>一夫, 单骑</td></tr><tr><td><code>vt-582</code></td><td>马超·张辽·曹操（配法9）</td><td>大营 · 马超</td><td>怯心</td></tr><tr><td><code>vt-583</code></td><td>曹彰·田丰·曹操（配法3）</td><td>中军 · 田丰</td><td>轻骑兵</td></tr><tr><td><code>vt-583</code></td><td>曹彰·田丰·曹操（配法3）</td><td>前锋 · 曹操</td><td>重骑兵</td></tr><tr><td><code>vt-583</code></td><td>曹彰·田丰·曹操（配法3）</td><td>大营 · 曹彰</td><td>领无空悬, 轻骑兵</td></tr><tr><td><code>vt-594</code></td><td>张角·张宝·张梁（配法2）</td><td>中军 · 张宝</td><td>迅雷疾风</td></tr><tr><td><code>vt-660</code></td><td>关羽·刘备·祝融夫人（配法2）</td><td>大营 · 关羽</td><td>输出</td></tr></tbody></table></div>
+
+<h2 id="s5">五、same_team_links 同步剔除（下架队引用清理）</h2>
+<p class="sub">共 13 条链接命中下架 id：全部成员都在 36 支里 → 整条删除 6 条；仍有 ≥2 支在池 → 剔除下架 id 并在 reason 追加 2026-12-18 备注 7 条。链接总数 161 → 155。</p>
+<div class="wrap"><table id="tLinks"><thead><tr><th>改前 ids（或保留 ids）</th><th>处置 / 改后 ids</th></tr></thead>
+<tbody><tr><td><code>gt-002、gt-176</code></td><td>删（剩 &lt;2 支）</td></tr><tr><td><code>gt-004、gt-283</code></td><td>删（剩 &lt;2 支）</td></tr><tr><td><code>gt-195、gt-305、vt-464、vt-477</code></td><td>删（剩 &lt;2 支）</td></tr><tr><td><code>gt-196、vt-465、vt-478</code></td><td>删（剩 &lt;2 支）</td></tr><tr><td><code>gt-339、gt-362、vt-562</code></td><td>删（剩 &lt;2 支）</td></tr><tr><td><code>gt-445、vt-283、vt-462</code></td><td>删（剩 &lt;2 支）</td></tr><tr><td><code>gt-012、gt-200、vt-029</code></td><td class='ok'>gt-012、gt-200</td></tr><tr><td><code>gt-028、gt-113、gt-148、vt-018、vt-467</code></td><td class='ok'>gt-028、gt-113、gt-148、vt-018</td></tr><tr><td><code>gt-101、gt-173、gt-174、gt-191</code></td><td class='ok'>gt-173、gt-174、gt-191</td></tr><tr><td><code>gt-114、gt-319、vt-037</code></td><td class='ok'>gt-114、gt-319</td></tr><tr><td><code>gt-117、gt-154、gt-166、gt-209、vt-040</code></td><td class='ok'>gt-117、gt-154、gt-166、gt-209</td></tr><tr><td><code>gt-156、gt-189、gt-306、vt-466、vt-473</code></td><td class='ok'>gt-156、gt-189、vt-473</td></tr><tr><td><code>gt-203、vt-435、vt-514、vt-522</code></td><td class='ok'>gt-203、vt-435、vt-522</td></tr></tbody></table></div>
+
+<h2 id="s6">六、一致性与验证</h2>
+<div class="box">
+<table>
+  <tr><th style="width:190px">语料终态</th><td>version <b>54</b> ｜ teams <b>1033</b>（参赛池 <b>1010</b> 支 + 23 engineNote）｜ delisted[] <b>109</b>（73 + 36）｜ _pendingRank 0 ｜ 池内双口径名次缺失 0</td></tr>
+  <tr><th>硬闸 <code>_chk_sanity.mts</code></th><td>HITS 39 → <b>37</b>（DUP_HERO 12 / DUP_SKILL 27 / OVER_COST 5）；前缀 gt 34 → 32 / vt 5（随队下架命中 2 支：gt-354 DUP_SKILL、gt-448 OVER_COST）</td></tr>
+  <tr><th>vitest</th><td><b>72 文件 / 809 测试全过</b>（更新断言：playable 1046→1010、gt 队 429→408、名次缺号 36、HITS 37、移出已下架 vt-464/vt-467 两处旧断言）</td></tr>
+  <tr><th>黄金快照</th><td>重生成后：<b>+2 场景</b>（<code>skill:liushou_jingbing</code> duel / inert），其余 878 条 digest <b>0 变化</b>；旧快照备份 <code>_out_cbg/_backup_v54_20261218/scenarios.json.bak</code></td></tr>
+  <tr><th>类型检查</th><td>tsc --noEmit：仅 2 条<b>存量</b>报错（tests/corpus_data_sanity.test.ts 原行 237/360，非本次引入，未改）</td></tr>
+  <tr><th>未做（待用户指令）</th><td>全池重跑（用户选「先落库不重跑」）→ 名次仍 v53；重跑后应把 1010 池名次重排成 1..1010 连续，并同步更新 tests 的名次缺号断言为 0</td></tr>
+</table>
+</div>
+
+<div id="selftest"></div>
+</main>
+<script>
+(function(){
+  function el(id){ return document.getElementById(id); }
+  var DROP = document.querySelectorAll('#tDrop tbody tr');
+  // 搜索过滤
+  var q = el('qDrop');
+  if (q) q.addEventListener('input', function(){
+    var v = q.value.trim().toLowerCase();
+    var n = 0;
+    DROP.forEach(function(tr){
+      var show = !v || tr.textContent.toLowerCase().indexOf(v) >= 0;
+      tr.style.display = show ? '' : 'none';
+      if (show) n++;
+    });
+    if (el('qCnt')) el('qCnt').textContent = '显示 ' + n + ' / ' + DROP.length;
+  });
+  // 复制摘要
+  var btn = el('btnCopy');
+  if (btn) btn.addEventListener('click', function(){
+    var txt = el('summaryTxt').value;
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function(){ btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = '复制改动摘要'; }, 1200); });
+    else { el('summaryTxt').select(); document.execCommand('copy'); }
+  });
+  // 行高亮（点哪行标黄）
+  document.querySelectorAll('table tbody').forEach(function(tb){
+    tb.addEventListener('click', function(e){
+      var tr = e.target.closest('tr'); if (!tr) return;
+      tr.classList.toggle('hit');
+      tr.style.background = tr.classList.contains('hit') ? '#fef9c3' : '';
+    });
+  });
+
+  function T(name, ok){ var d = el('selftest'); d.textContent += (ok ? 'PASS ' : 'FAIL ') + name + '\n'; if(!ok){ d.setAttribute('data-failed','1'); } }
+  var o = document.body.textContent.replace(/\s+/g, ' ');
+  T('KPI 下架 36 支', o.indexOf('下架开荒队 36 支') >= 0);
+  T('版本号 v54', o.indexOf('v54') >= 0);
+  T('下架表 36 行', document.querySelectorAll('#tDrop tbody tr').length === 36);
+  T('7 槽表 7 行', document.querySelectorAll('#tP7 tbody tr').length === 7);
+  T('六守精兵表 3 行', document.querySelectorAll('#tL6 tbody tr').length === 3);
+  T('builtin 表 42 行', document.querySelectorAll('#tBuiltin tbody tr').length === 42);
+  T('关联表 13 行', document.querySelectorAll('#tLinks tbody tr').length === 13);
+  T('池 1010 / teams 1033 / delisted 109', o.indexOf('1010 支参赛池') >= 0 && o.indexOf('1033') >= 0 && o.indexOf('109') >= 0);
+  T('未重跑声明', o.indexOf('本轮未重跑') >= 0);
+  T('golden 快照 +2', o.indexOf('+2 场景') >= 0 || o.indexOf('+2') >= 0);
+  // 搜索交互
+  var before = DROP.length;
+  if (q) {
+    q.value = 'vt-';
+    q.dispatchEvent(new Event('input'));
+    var shown = 0; DROP.forEach(function(tr){ if (tr.style.display !== 'none') shown++; });
+    T('搜索 vt- 命中 ' + shown + ' 行', shown > 0 && shown < before);
+    q.value = 'zzz-不存在';
+    q.dispatchEvent(new Event('input'));
+    var shown0 = 0; DROP.forEach(function(tr){ if (tr.style.display !== 'none') shown0++; });
+    T('搜索不存在 → 0 行', shown0 === 0);
+    q.value = '';
+    q.dispatchEvent(new Event('input'));
+  }
+  var ok = 0, bad = 0;
+  el('selftest').textContent.split('\n').forEach(function(l){ if (l.indexOf('PASS ') === 0) ok++; if (l.indexOf('FAIL ') === 0) bad++; });
+  el('selftest').setAttribute('data-result', ok + ' PASS / ' + bad + ' FAIL');
+  document.title = ok + 'PASS/' + bad + 'FAIL';
+})();
+</script>
+</body>
+</html>

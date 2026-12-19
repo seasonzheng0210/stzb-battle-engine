@@ -1,0 +1,4730 @@
+{
+ "generatedAt": "2026-12-04T04:08:58.997Z",
+ "model": "kinfra-office-agent",
+ "coverage": {
+  "articlesWithConfig": 93,
+  "sightings": 4959,
+  "heroesSeen": 1572,
+  "slotsFilled": 323,
+  "fieldsFilled": 523,
+  "byField": {
+   "traits": 247,
+   "treasure": 230,
+   "points": 10,
+   "troop": 36
+  },
+  "skipped": 213
+ },
+ "fills": [
+  {
+   "id": "yuanshu_liubei_dianwei",
+   "slot": 1,
+   "hero": "袁术",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e7c9d2c44754f374a45cf",
+   "note": "队友锚定:典韦/刘备 · 图证 3 张"
+  },
+  {
+   "id": "wangyi_fadao",
+   "slot": 0,
+   "hero": "王异",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:吕蒙/曹操 · 图证 1 张"
+  },
+  {
+   "id": "wangyi_fadao",
+   "slot": 1,
+   "hero": "吕蒙",
+   "fields": [
+    "traits"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:王异/曹操 · 图证 1 张"
+  },
+  {
+   "id": "wangyi_fadao",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:王异/吕蒙 · 图证 1 张"
+  },
+  {
+   "id": "pangzhangyu",
+   "slot": 1,
+   "hero": "程昱",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:庞统/张机 · 图证 2 张"
+  },
+  {
+   "id": "pangzhangyu",
+   "slot": 2,
+   "hero": "张机",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:庞统/程昱 · 图证 2 张"
+  },
+  {
+   "id": "baowendao",
+   "slot": 0,
+   "hero": "曹纯",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:张辽/文鸯 · 图证 1 张"
+  },
+  {
+   "id": "baowendao",
+   "slot": 1,
+   "hero": "张辽",
+   "fields": [
+    "traits"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:曹纯/文鸯 · 图证 1 张"
+  },
+  {
+   "id": "baowendao",
+   "slot": 2,
+   "hero": "文鸯",
+   "fields": [
+    "traits"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:曹纯/张辽 · 图证 1 张"
+  },
+  {
+   "id": "chengyu_weizhi",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:程昱/郭嘉 · 图证 1 张"
+  },
+  {
+   "id": "chengyu_weizhi",
+   "slot": 1,
+   "hero": "程昱",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:荀彧/郭嘉 · 图证 2 张"
+  },
+  {
+   "id": "chengyu_weizhi",
+   "slot": 2,
+   "hero": "郭嘉",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:荀彧/程昱 · 图证 1 张"
+  },
+  {
+   "id": "guilv_liumang",
+   "slot": 1,
+   "hero": "孙权",
+   "fields": [
+    "traits"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:张机 · 图证 1 张"
+  },
+  {
+   "id": "guilv_liumang",
+   "slot": 2,
+   "hero": "张机",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:孙权 · 图证 2 张"
+  },
+  {
+   "id": "guilv_liumang_zhenluo",
+   "slot": 1,
+   "hero": "甄洛",
+   "fields": [
+    "points",
+    "troop",
+    "traits"
+   ],
+   "art": "6852876244ca100200bd838d",
+   "note": "单队独占文 · 图证 14 张"
+  },
+  {
+   "id": "guilv_liumang_zhenluo",
+   "slot": 2,
+   "hero": "孙权",
+   "fields": [
+    "points",
+    "troop",
+    "traits"
+   ],
+   "art": "6852876244ca100200bd838d",
+   "note": "单队独占文 · 图证 14 张"
+  },
+  {
+   "id": "wugong_heyi",
+   "slot": 0,
+   "hero": "太史慈",
+   "fields": [
+    "traits"
+   ],
+   "art": "63db9050c3e1e50001c92a32",
+   "note": "单队独占文 · 图证 9 张"
+  },
+  {
+   "id": "wugong_heyi",
+   "slot": 1,
+   "hero": "周瑜",
+   "fields": [
+    "traits"
+   ],
+   "art": "63db9050c3e1e50001c92a32",
+   "note": "单队独占文 · 图证 9 张"
+  },
+  {
+   "id": "wugong_heyi",
+   "slot": 2,
+   "hero": "吕蒙",
+   "fields": [
+    "traits"
+   ],
+   "art": "63db9050c3e1e50001c92a32",
+   "note": "单队独占文 · 图证 9 张"
+  },
+  {
+   "id": "weizhi_zhanpan",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "treasure"
+   ],
+   "art": "67d99251c65aa862a94297c8",
+   "note": "单队独占文 · 图证 5 张"
+  },
+  {
+   "id": "weizhi_zhanpan",
+   "slot": 1,
+   "hero": "贾诩",
+   "fields": [
+    "treasure"
+   ],
+   "art": "67d99251c65aa862a94297c8",
+   "note": "单队独占文 · 图证 5 张"
+  },
+  {
+   "id": "weizhi_zhanpan",
+   "slot": 2,
+   "hero": "郭嘉",
+   "fields": [
+    "treasure"
+   ],
+   "art": "67d99251c65aa862a94297c8",
+   "note": "单队独占文 · 图证 4 张"
+  },
+  {
+   "id": "taijian_wangyun",
+   "slot": 0,
+   "hero": "王允",
+   "fields": [
+    "traits"
+   ],
+   "art": "677b2b155e06c563daa8e3bb",
+   "note": "单队独占文 · 图证 17 张"
+  },
+  {
+   "id": "taijian_wangyun",
+   "slot": 1,
+   "hero": "十常侍",
+   "fields": [
+    "traits"
+   ],
+   "art": "677b2b155e06c563daa8e3bb",
+   "note": "单队独占文 · 图证 18 张"
+  },
+  {
+   "id": "taijian_wangyun",
+   "slot": 2,
+   "hero": "甄洛",
+   "fields": [
+    "traits"
+   ],
+   "art": "677b2b155e06c563daa8e3bb",
+   "note": "单队独占文 · 图证 17 张"
+  },
+  {
+   "id": "taijian_zhangjiao",
+   "slot": 0,
+   "hero": "张角",
+   "fields": [
+    "traits"
+   ],
+   "art": "5e6ce49b7c87223faf438094",
+   "note": "单队独占文 · 图证 3 张"
+  },
+  {
+   "id": "taijian_zhangjiao",
+   "slot": 1,
+   "hero": "十常侍",
+   "fields": [
+    "traits"
+   ],
+   "art": "5e6ce49b7c87223faf438094",
+   "note": "单队独占文 · 图证 3 张"
+  },
+  {
+   "id": "taijian_zhangjiao",
+   "slot": 2,
+   "hero": "甄洛",
+   "fields": [
+    "traits"
+   ],
+   "art": "5e6ce49b7c87223faf438094",
+   "note": "单队独占文 · 图证 3 张"
+  },
+  {
+   "id": "taijian_liru",
+   "slot": 0,
+   "hero": "李儒",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6833cb3011d1003f44400092",
+   "note": "单队独占文 · 图证 13 张"
+  },
+  {
+   "id": "taijian_liru",
+   "slot": 1,
+   "hero": "十常侍",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6833cb3011d1003f44400092",
+   "note": "单队独占文 · 图证 13 张"
+  },
+  {
+   "id": "taijian_liru",
+   "slot": 2,
+   "hero": "甄洛",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6833cb3011d1003f44400092",
+   "note": "单队独占文 · 图证 13 张"
+  },
+  {
+   "id": "weizhi_chengyu_zhanpan",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "684858eb5e49e611d1fc7d27",
+   "note": "单队独占文 · 图证 6 张"
+  },
+  {
+   "id": "weizhi_chengyu_zhanpan",
+   "slot": 1,
+   "hero": "程昱",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "684858eb5e49e611d1fc7d27",
+   "note": "单队独占文 · 图证 6 张"
+  },
+  {
+   "id": "weizhi_chengyu_zhanpan",
+   "slot": 2,
+   "hero": "郭嘉",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "684858eb5e49e611d1fc7d27",
+   "note": "单队独占文 · 图证 6 张"
+  },
+  {
+   "id": "xingbing_dasunji",
+   "slot": 0,
+   "hero": "孙权",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e0d1ed2dde77a468ceca8",
+   "note": "队友锚定:木鹿大王/妲己 · 图证 2 张"
+  },
+  {
+   "id": "xingbing_dasunji",
+   "slot": 1,
+   "hero": "木鹿大王",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e0d1ed2dde77a468ceca8",
+   "note": "队友锚定:孙权/妲己 · 图证 2 张"
+  },
+  {
+   "id": "xingbing_dasunji",
+   "slot": 2,
+   "hero": "妲己",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e0d1ed2dde77a468ceca8",
+   "note": "队友锚定:孙权/木鹿大王 · 图证 2 张"
+  },
+  {
+   "id": "roubu_yanyan",
+   "slot": 0,
+   "hero": "赵云",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "675471082f6f8326457f30f2",
+   "note": "单队独占文 · 图证 13 张"
+  },
+  {
+   "id": "roubu_yanyan",
+   "slot": 1,
+   "hero": "张机",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "675471082f6f8326457f30f2",
+   "note": "单队独占文 · 图证 13 张"
+  },
+  {
+   "id": "roubu_yanyan",
+   "slot": 2,
+   "hero": "严颜",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "675471082f6f8326457f30f2",
+   "note": "单队独占文 · 图证 13 张"
+  },
+  {
+   "id": "caidao_zandao",
+   "slot": 0,
+   "hero": "马超",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6310c26ac3e1e500015c8b7c",
+   "note": "单队独占文 · 图证 10 张"
+  },
+  {
+   "id": "caidao_zandao",
+   "slot": 1,
+   "hero": "公孙瓒",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6310c26ac3e1e500015c8b7c",
+   "note": "单队独占文 · 图证 13 张"
+  },
+  {
+   "id": "caidao_zandao",
+   "slot": 2,
+   "hero": "张辽",
+   "fields": [
+    "troop",
+    "traits"
+   ],
+   "art": "6310c26ac3e1e500015c8b7c",
+   "note": "单队独占文 · 图证 12 张"
+  },
+  {
+   "id": "sanma",
+   "slot": 0,
+   "hero": "马岱",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:马谡/马腾 · 图证 1 张"
+  },
+  {
+   "id": "sanma",
+   "slot": 1,
+   "hero": "马谡",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:马岱/马腾 · 图证 1 张"
+  },
+  {
+   "id": "sanma",
+   "slot": 2,
+   "hero": "马腾",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:马岱/马谡 · 图证 1 张"
+  },
+  {
+   "id": "roubu_pangtong",
+   "slot": 0,
+   "hero": "庞统",
+   "fields": [
+    "troop",
+    "treasure"
+   ],
+   "art": "69d8c706fc3da47aaaa1b3df",
+   "note": "队友锚定:刘备 · 图证 2 张"
+  },
+  {
+   "id": "roubu_pangtong",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69d8c706fc3da47aaaa1b3df",
+   "note": "队友锚定:庞统 · 图证 1 张"
+  },
+  {
+   "id": "roubu_dongzhuo",
+   "slot": 0,
+   "hero": "庞统",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "67b563d04c206e55942a738e",
+   "note": "单队独占文 · 图证 14 张"
+  },
+  {
+   "id": "roubu_dongzhuo",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "troop",
+    "traits"
+   ],
+   "art": "67b563d04c206e55942a738e",
+   "note": "单队独占文 · 图证 14 张"
+  },
+  {
+   "id": "roubu_dongzhuo",
+   "slot": 2,
+   "hero": "董卓",
+   "fields": [
+    "troop",
+    "traits"
+   ],
+   "art": "67b563d04c206e55942a738e",
+   "note": "单队独占文 · 图证 14 张"
+  },
+  {
+   "id": "xingbing_huaxiong",
+   "slot": 0,
+   "hero": "李儒",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "67cd08e76a0a4051322b2258",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "xingbing_huaxiong",
+   "slot": 1,
+   "hero": "华雄",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "67cd08e76a0a4051322b2258",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "xingbing_huaxiong",
+   "slot": 2,
+   "hero": "魏延",
+   "fields": [
+    "traits"
+   ],
+   "art": "67cd08e76a0a4051322b2258",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "fadao_yuanshao",
+   "slot": 0,
+   "hero": "袁绍",
+   "fields": [
+    "troop",
+    "traits"
+   ],
+   "art": "688ce56dc3bae73e1d0f3b8a",
+   "note": "单队独占文 · 图证 54 张"
+  },
+  {
+   "id": "fadao_yuanshao",
+   "slot": 1,
+   "hero": "吕蒙",
+   "fields": [
+    "points",
+    "troop",
+    "traits"
+   ],
+   "art": "688ce56dc3bae73e1d0f3b8a",
+   "note": "单队独占文 · 图证 54 张"
+  },
+  {
+   "id": "fadao_yuanshao",
+   "slot": 2,
+   "hero": "卫瓘",
+   "fields": [
+    "points",
+    "troop",
+    "traits"
+   ],
+   "art": "688ce56dc3bae73e1d0f3b8a",
+   "note": "单队独占文 · 图证 33 张"
+  },
+  {
+   "id": "wugong_huanggai",
+   "slot": 0,
+   "hero": "刘徽",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a3fb388f544525bbbc6dfdd",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 1 张"
+  },
+  {
+   "id": "wugong_huanggai",
+   "slot": 1,
+   "hero": "吕蒙",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a3fb388f544525bbbc6dfdd",
+   "note": "队友锚定:刘徽/黄盖 · 图证 1 张"
+  },
+  {
+   "id": "wugong_huanggai",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a3fb388f544525bbbc6dfdd",
+   "note": "队友锚定:刘徽/吕蒙 · 图证 1 张"
+  },
+  {
+   "id": "y2026_baizhan_yuanshu",
+   "slot": 0,
+   "hero": "袁术",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e7c9d2c44754f374a45cf",
+   "note": "队友锚定:典韦/张机 · 图证 3 张"
+  },
+  {
+   "id": "y2026_baizhan_yuanshu",
+   "slot": 1,
+   "hero": "张机",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e7c9d2c44754f374a45cf",
+   "note": "队友锚定:袁术/典韦 · 图证 1 张"
+  },
+  {
+   "id": "y2026_leishi_pangliuma",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "traits"
+   ],
+   "art": "69703f8d4111131f305cb04c",
+   "note": "单队独占文 · 图证 4 张"
+  },
+  {
+   "id": "y2026_gongqi_sancao",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹操 · 图证 3 张"
+  },
+  {
+   "id": "y2026_gongqi_sancao",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹彰 · 图证 4 张"
+  },
+  {
+   "id": "y2026_shenshang_liuhui",
+   "slot": 0,
+   "hero": "刘徽",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 12 张"
+  },
+  {
+   "id": "y2026_shenshang_liuhui",
+   "slot": 1,
+   "hero": "吕蒙",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:黄盖/刘徽 · 图证 13 张"
+  },
+  {
+   "id": "y2026_shenshang_liuhui",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:吕蒙/刘徽 · 图证 13 张"
+  },
+  {
+   "id": "y2026_baizhan_lejin",
+   "slot": 0,
+   "hero": "魏延",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:刘备/乐进 · 图证 1 张"
+  },
+  {
+   "id": "y2026_baizhan_lejin",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:魏延/乐进 · 图证 3 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_zhudong_xunyu",
+   "slot": 2,
+   "hero": "朱儁",
+   "fields": [
+    "traits"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:荀彧/司马懿 · 图证 3 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_zhudong_caocao",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:荀彧/司马懿 · 图证 2 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_wangyi_caocao",
+   "slot": 0,
+   "hero": "王异",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿/曹操 · 图证 2 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_wangyi_caocao",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿/王异 · 图证 2 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_wangyi_zhangliao",
+   "slot": 0,
+   "hero": "王异",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿/张辽 · 图证 2 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_wangyi_zhangliao",
+   "slot": 2,
+   "hero": "张辽",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:王异/司马懿 · 图证 1 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_wangyi_caopi",
+   "slot": 0,
+   "hero": "王异",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿 · 图证 2 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_huangfu",
+   "slot": 0,
+   "hero": "皇甫嵩",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿/朱儁 · 图证 1 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_huangfu",
+   "slot": 2,
+   "hero": "朱儁",
+   "fields": [
+    "traits"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿/皇甫嵩 · 图证 3 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_weijia_zhu",
+   "slot": 0,
+   "hero": "贾诩",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿/朱儁 · 图证 1 张"
+  },
+  {
+   "id": "y2602_simayi_fadao_weijia_zhu",
+   "slot": 2,
+   "hero": "朱儁",
+   "fields": [
+    "traits"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿/贾诩 · 图证 3 张"
+  },
+  {
+   "id": "y2602_simayi_leishi_pangliuma",
+   "slot": 0,
+   "hero": "庞统",
+   "fields": [
+    "traits"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:刘备/司马懿 · 图证 1 张"
+  },
+  {
+   "id": "y2602_simayi_leishi_pangliuma",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:庞统/司马懿 · 图证 1 张"
+  },
+  {
+   "id": "y2602_simayi_leishi_daqiao_zhangji",
+   "slot": 0,
+   "hero": "大乔",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:张机/司马懿 · 图证 2 张"
+  },
+  {
+   "id": "y2602_simayi_leishi_daqiao_zhangji",
+   "slot": 1,
+   "hero": "张机",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:大乔/司马懿 · 图证 2 张"
+  },
+  {
+   "id": "y2602_simayi_weizhi_weijia",
+   "slot": 1,
+   "hero": "贾诩",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿 · 图证 1 张"
+  },
+  {
+   "id": "y2602_simayi_jinbu",
+   "slot": 1,
+   "hero": "贾充",
+   "fields": [
+    "traits"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿/羊祜 · 图证 3 张"
+  },
+  {
+   "id": "y2602_simayi_jinbu",
+   "slot": 2,
+   "hero": "羊祜",
+   "fields": [
+    "traits"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿/贾充 · 图证 3 张"
+  },
+  {
+   "id": "y2602_simayi_pangtong_chengyu",
+   "slot": 0,
+   "hero": "庞统",
+   "fields": [
+    "traits"
+   ],
+   "art": "69806a1cda83e478e4c3986b",
+   "note": "队友锚定:司马懿 · 图证 1 张"
+  },
+  {
+   "id": "img_6a1d4b15_01",
+   "slot": 0,
+   "hero": "太史慈",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a1d4b159008b014f1060fe8",
+   "note": "队友锚定:卫瓘/吕蒙 · 图证 1 张"
+  },
+  {
+   "id": "img_6a1d4b15_04",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a1d4b159008b014f1060fe8",
+   "note": "队友锚定:吕蒙/卫瓘 · 图证 2 张"
+  },
+  {
+   "id": "img_6a1d4b15_05",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a1d4b159008b014f1060fe8",
+   "note": "队友锚定:吕蒙/刘徽 · 图证 2 张"
+  },
+  {
+   "id": "img_6a1d4b15_11",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6a1d4b159008b014f1060fe8",
+   "note": "队友锚定:荀彧/田丰 · 图证 6 张"
+  },
+  {
+   "id": "img_6a1d4b15_14",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6a1d4b159008b014f1060fe8",
+   "note": "队友锚定:田丰/曹操 · 图证 6 张"
+  },
+  {
+   "id": "img_6a3fd3a0_02",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "troop"
+   ],
+   "art": "6a3fd3a0277cee393a5347e8",
+   "note": "队友锚定:司马懿/朱儁 · 图证 7 张"
+  },
+  {
+   "id": "img_6a3fd3a0_02",
+   "slot": 1,
+   "hero": "司马懿",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a3fd3a0277cee393a5347e8",
+   "note": "队友锚定:荀彧/朱儁 · 图证 4 张"
+  },
+  {
+   "id": "img_6a3fd3a0_02",
+   "slot": 2,
+   "hero": "朱儁",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a3fd3a0277cee393a5347e8",
+   "note": "队友锚定:荀彧/司马懿 · 图证 1 张"
+  },
+  {
+   "id": "img_6a3fd3a0_04",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "troop"
+   ],
+   "art": "6a3fd3a0277cee393a5347e8",
+   "note": "队友锚定:司马懿 · 图证 7 张"
+  },
+  {
+   "id": "img_6a3fd3a0_04",
+   "slot": 1,
+   "hero": "司马懿",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a3fd3a0277cee393a5347e8",
+   "note": "队友锚定:荀彧 · 图证 4 张"
+  },
+  {
+   "id": "img_69469596_10",
+   "slot": 0,
+   "hero": "马超",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "694695968cd97376bd860d8b",
+   "note": "队友锚定:张辽/曹操 · 图证 2 张"
+  },
+  {
+   "id": "img_69469596_10",
+   "slot": 1,
+   "hero": "张辽",
+   "fields": [
+    "traits"
+   ],
+   "art": "694695968cd97376bd860d8b",
+   "note": "队友锚定:马超/曹操 · 图证 3 张"
+  },
+  {
+   "id": "img_69469596_10",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "treasure"
+   ],
+   "art": "694695968cd97376bd860d8b",
+   "note": "队友锚定:马超/张辽 · 图证 3 张"
+  },
+  {
+   "id": "img_69469596_11",
+   "slot": 0,
+   "hero": "凌统",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "694695968cd97376bd860d8b",
+   "note": "队友锚定:张辽/曹操 · 图证 1 张"
+  },
+  {
+   "id": "img_69469596_11",
+   "slot": 1,
+   "hero": "张辽",
+   "fields": [
+    "traits"
+   ],
+   "art": "694695968cd97376bd860d8b",
+   "note": "队友锚定:曹操/凌统 · 图证 3 张"
+  },
+  {
+   "id": "img_69469596_11",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "treasure"
+   ],
+   "art": "694695968cd97376bd860d8b",
+   "note": "队友锚定:张辽/凌统 · 图证 3 张"
+  },
+  {
+   "id": "img_69469596_07",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "694695968cd97376bd860d8b",
+   "note": "队友锚定:程昱/郭嘉 · 图证 1 张"
+  },
+  {
+   "id": "img_69469596_07",
+   "slot": 1,
+   "hero": "程昱",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "694695968cd97376bd860d8b",
+   "note": "队友锚定:荀彧/郭嘉 · 图证 1 张"
+  },
+  {
+   "id": "img_69469596_07",
+   "slot": 2,
+   "hero": "郭嘉",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "694695968cd97376bd860d8b",
+   "note": "队友锚定:荀彧/程昱 · 图证 1 张"
+  },
+  {
+   "id": "img_6914e8df_02",
+   "slot": 0,
+   "hero": "黄盖",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6914e8dfe36fb9669dd19e0b",
+   "note": "单队独占文 · 图证 1 张"
+  },
+  {
+   "id": "img_6914e8df_02",
+   "slot": 1,
+   "hero": "司马懿",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6914e8dfe36fb9669dd19e0b",
+   "note": "单队独占文 · 图证 1 张"
+  },
+  {
+   "id": "img_6914e8df_02",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6914e8dfe36fb9669dd19e0b",
+   "note": "单队独占文 · 图证 1 张"
+  },
+  {
+   "id": "img_693b0cee_00",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "693b0cee2867b86da7817de0",
+   "note": "单队独占文 · 图证 8 张"
+  },
+  {
+   "id": "img_693b0cee_00",
+   "slot": 1,
+   "hero": "程昱",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "693b0cee2867b86da7817de0",
+   "note": "单队独占文 · 图证 8 张"
+  },
+  {
+   "id": "img_693b0cee_00",
+   "slot": 2,
+   "hero": "郭嘉",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "693b0cee2867b86da7817de0",
+   "note": "单队独占文 · 图证 8 张"
+  },
+  {
+   "id": "img_6a132dda_05",
+   "slot": 1,
+   "hero": "卫瓘",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 2 张"
+  },
+  {
+   "id": "img_6a132dda_05",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:吕蒙/卫瓘 · 图证 1 张"
+  },
+  {
+   "id": "img_6a132dda_06",
+   "slot": 1,
+   "hero": "卫瓘",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:吕蒙 · 图证 2 张"
+  },
+  {
+   "id": "img_6a132dda_07",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:华雄 · 图证 3 张"
+  },
+  {
+   "id": "img_6a132dda_09",
+   "slot": 0,
+   "hero": "袁绍",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:吕蒙/田丰 · 图证 1 张"
+  },
+  {
+   "id": "img_6a132dda_09",
+   "slot": 2,
+   "hero": "田丰",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:袁绍/吕蒙 · 图证 1 张"
+  },
+  {
+   "id": "img_6a132dda_10",
+   "slot": 0,
+   "hero": "王异",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:吕蒙/曹操 · 图证 2 张"
+  },
+  {
+   "id": "img_6a132dda_10",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:王异/吕蒙 · 图证 3 张"
+  },
+  {
+   "id": "img_6a132dda_11",
+   "slot": 0,
+   "hero": "甘宁",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:吕蒙/陆抗 · 图证 1 张"
+  },
+  {
+   "id": "img_6a132dda_13",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:司马懿/朱儁 · 图证 2 张"
+  },
+  {
+   "id": "img_6a132dda_14",
+   "slot": 0,
+   "hero": "王异",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:司马懿/张辽 · 图证 2 张"
+  },
+  {
+   "id": "img_6a132dda_14",
+   "slot": 2,
+   "hero": "张辽",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:王异/司马懿 · 图证 1 张"
+  },
+  {
+   "id": "img_6a132dda_15",
+   "slot": 0,
+   "hero": "皇甫嵩",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:司马懿/朱儁 · 图证 1 张"
+  },
+  {
+   "id": "img_6a132dda_16",
+   "slot": 0,
+   "hero": "张宁",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a132dda4581b403a85c30fa",
+   "note": "队友锚定:司马懿/朱儁 · 图证 1 张"
+  },
+  {
+   "id": "img_6a6f4180_08",
+   "slot": 1,
+   "hero": "程昱",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a6f418025d3fa6f7794c7f8",
+   "note": "单队独占文 · 图证 10 张"
+  },
+  {
+   "id": "img_69241dd7_01",
+   "slot": 0,
+   "hero": "吕布",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:胡芳/张机 · 图证 1 张"
+  },
+  {
+   "id": "img_69241dd7_01",
+   "slot": 1,
+   "hero": "胡芳",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:吕布/张机 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_01",
+   "slot": 2,
+   "hero": "张机",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:吕布/胡芳 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_03",
+   "slot": 1,
+   "hero": "乐进",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:刘备/于禁 · 图证 1 张"
+  },
+  {
+   "id": "img_69241dd7_03",
+   "slot": 2,
+   "hero": "于禁",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:刘备/乐进 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_05",
+   "slot": 0,
+   "hero": "司马炎",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:裴秀/羊祜 · 图证 1 张"
+  },
+  {
+   "id": "img_69241dd7_05",
+   "slot": 1,
+   "hero": "裴秀",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:司马炎/羊祜 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_05",
+   "slot": 2,
+   "hero": "羊祜",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:司马炎/裴秀 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_07",
+   "slot": 2,
+   "hero": "羊祜",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:贾充 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_09",
+   "slot": 0,
+   "hero": "马岱",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:马谡/马腾 · 图证 1 张"
+  },
+  {
+   "id": "img_69241dd7_09",
+   "slot": 1,
+   "hero": "马谡",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:马岱/马腾 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_09",
+   "slot": 2,
+   "hero": "马腾",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:马岱/马谡 · 图证 1 张"
+  },
+  {
+   "id": "img_69241dd7_11",
+   "slot": 2,
+   "hero": "孙权",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:大乔 · 图证 3 张"
+  },
+  {
+   "id": "img_69241dd7_13",
+   "slot": 1,
+   "hero": "荀彧",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:曹操/张宁 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_19",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:司马懿/朱儁 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_23",
+   "slot": 1,
+   "hero": "张机",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:鲁肃 · 图证 2 张"
+  },
+  {
+   "id": "img_69241dd7_23",
+   "slot": 2,
+   "hero": "鲁肃",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69241dd7ac84ad52f7112a3b",
+   "note": "队友锚定:张机 · 图证 1 张"
+  },
+  {
+   "id": "img_6a66f50a_02",
+   "slot": 0,
+   "hero": "刘徽",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:黄月英/黄盖 · 图证 2 张"
+  },
+  {
+   "id": "img_6a66f50a_02",
+   "slot": 1,
+   "hero": "黄月英",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:刘徽/黄盖 · 图证 2 张"
+  },
+  {
+   "id": "img_6a66f50a_02",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:刘徽/黄月英 · 图证 2 张"
+  },
+  {
+   "id": "img_6a66f50a_05",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:木鹿大王/徐晃 · 图证 2 张"
+  },
+  {
+   "id": "img_6a66f50a_05",
+   "slot": 1,
+   "hero": "木鹿大王",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:曹彰/徐晃 · 图证 2 张"
+  },
+  {
+   "id": "img_6a66f50a_05",
+   "slot": 2,
+   "hero": "徐晃",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:曹彰/木鹿大王 · 图证 2 张"
+  },
+  {
+   "id": "img_6a66f50a_06",
+   "slot": 0,
+   "hero": "吕布",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:貂蝉/张机 · 图证 2 张"
+  },
+  {
+   "id": "img_6a66f50a_06",
+   "slot": 1,
+   "hero": "貂蝉",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:吕布/张机 · 图证 2 张"
+  },
+  {
+   "id": "img_6a66f50a_06",
+   "slot": 2,
+   "hero": "张机",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:吕布/貂蝉 · 图证 3 张"
+  },
+  {
+   "id": "img_6a66f50a_10",
+   "slot": 0,
+   "hero": "司马师",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:司马懿/司马炎 · 图证 3 张"
+  },
+  {
+   "id": "img_6a66f50a_10",
+   "slot": 1,
+   "hero": "司马懿",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:司马师/司马炎 · 图证 3 张"
+  },
+  {
+   "id": "img_6a66f50a_10",
+   "slot": 2,
+   "hero": "司马炎",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a66f50a7443aa4da4b19dea",
+   "note": "队友锚定:司马师/司马懿 · 图证 3 张"
+  },
+  {
+   "id": "img_6aa3651f_00",
+   "slot": 0,
+   "hero": "吕布",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:张机/袁术 · 图证 5 张"
+  },
+  {
+   "id": "img_6aa3651f_00",
+   "slot": 1,
+   "hero": "张机",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:吕布/袁术 · 图证 8 张"
+  },
+  {
+   "id": "img_6aa3651f_00",
+   "slot": 2,
+   "hero": "袁术",
+   "fields": [
+    "traits"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:吕布/张机 · 图证 5 张"
+  },
+  {
+   "id": "img_6aa3651f_09",
+   "slot": 0,
+   "hero": "刘徽",
+   "fields": [
+    "traits"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 6 张"
+  },
+  {
+   "id": "img_6aa3651f_20",
+   "slot": 1,
+   "hero": "卫瓘",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 1 张"
+  },
+  {
+   "id": "img_6aa3651f_21",
+   "slot": 0,
+   "hero": "司马师",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:司马懿/司马炎 · 图证 7 张"
+  },
+  {
+   "id": "img_6aa3651f_21",
+   "slot": 1,
+   "hero": "司马懿",
+   "fields": [
+    "troop",
+    "traits"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:司马师/司马炎 · 图证 8 张"
+  },
+  {
+   "id": "img_6aa3651f_21",
+   "slot": 2,
+   "hero": "司马炎",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:司马师/司马懿 · 图证 7 张"
+  },
+  {
+   "id": "img_6aa3651f_33",
+   "slot": 0,
+   "hero": "庞统",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:刘备/司马懿 · 图证 6 张"
+  },
+  {
+   "id": "img_6aa3651f_33",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:司马懿/庞统 · 图证 8 张"
+  },
+  {
+   "id": "img_6aa3651f_33",
+   "slot": 2,
+   "hero": "司马懿",
+   "fields": [
+    "troop",
+    "traits"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:刘备/庞统 · 图证 8 张"
+  },
+  {
+   "id": "img_6aa3651f_34",
+   "slot": 0,
+   "hero": "马超",
+   "fields": [
+    "troop",
+    "traits"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:曹操 · 图证 8 张"
+  },
+  {
+   "id": "img_6aa3651f_34",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "troop"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:马超 · 图证 10 张"
+  },
+  {
+   "id": "img_6aa3651f_44",
+   "slot": 0,
+   "hero": "曹纯",
+   "fields": [
+    "troop"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:文鸯/张辽 · 图证 10 张"
+  },
+  {
+   "id": "img_6aa3651f_44",
+   "slot": 1,
+   "hero": "张辽",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:文鸯/曹纯 · 图证 2 张"
+  },
+  {
+   "id": "img_6aa3651f_44",
+   "slot": 2,
+   "hero": "文鸯",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:张辽/曹纯 · 图证 2 张"
+  },
+  {
+   "id": "img_6aa3651f_45",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "points",
+    "troop",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:关羽/徐晃 · 图证 8 张"
+  },
+  {
+   "id": "img_6aa3651f_45",
+   "slot": 1,
+   "hero": "关羽",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:曹彰/徐晃 · 图证 7 张"
+  },
+  {
+   "id": "img_6aa3651f_45",
+   "slot": 2,
+   "hero": "徐晃",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:曹彰/关羽 · 图证 7 张"
+  },
+  {
+   "id": "img_6aa3651f_57",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "points",
+    "troop",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:张春华/孙权 · 图证 8 张"
+  },
+  {
+   "id": "img_6aa3651f_57",
+   "slot": 1,
+   "hero": "张春华",
+   "fields": [
+    "traits"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:曹彰/孙权 · 图证 4 张"
+  },
+  {
+   "id": "img_6aa3651f_57",
+   "slot": 2,
+   "hero": "孙权",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "6aa3651ff192995fa95868e0",
+   "note": "队友锚定:曹彰/张春华 · 图证 1 张"
+  },
+  {
+   "id": "img_69b04b33_11",
+   "slot": 0,
+   "hero": "曹纯",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:张辽/文鸯 · 图证 3 张"
+  },
+  {
+   "id": "img_69b04b33_11",
+   "slot": 1,
+   "hero": "张辽",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹纯/文鸯 · 图证 4 张"
+  },
+  {
+   "id": "img_69b04b33_11",
+   "slot": 2,
+   "hero": "文鸯",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹纯/张辽 · 图证 1 张"
+  },
+  {
+   "id": "img_69b04b33_12",
+   "slot": 0,
+   "hero": "马超",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹纯/张辽 · 图证 2 张"
+  },
+  {
+   "id": "img_69b04b33_12",
+   "slot": 1,
+   "hero": "曹纯",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:张辽/马超 · 图证 3 张"
+  },
+  {
+   "id": "img_69b04b33_12",
+   "slot": 2,
+   "hero": "张辽",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹纯/马超 · 图证 4 张"
+  },
+  {
+   "id": "img_69b04b33_13",
+   "slot": 0,
+   "hero": "马超",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹纯/张辽 · 图证 2 张"
+  },
+  {
+   "id": "img_69b04b33_13",
+   "slot": 1,
+   "hero": "曹纯",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:张辽/马超 · 图证 3 张"
+  },
+  {
+   "id": "img_69b04b33_13",
+   "slot": 2,
+   "hero": "张辽",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹纯/马超 · 图证 4 张"
+  },
+  {
+   "id": "img_69b04b33_18",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:木鹿大王/曹操 · 图证 3 张"
+  },
+  {
+   "id": "img_69b04b33_18",
+   "slot": 1,
+   "hero": "木鹿大王",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹彰/曹操 · 图证 1 张"
+  },
+  {
+   "id": "img_69b04b33_18",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹彰/木鹿大王 · 图证 4 张"
+  },
+  {
+   "id": "img_69b04b33_20",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹操/夏侯惇 · 图证 3 张"
+  },
+  {
+   "id": "img_69b04b33_20",
+   "slot": 1,
+   "hero": "曹操",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹彰/夏侯惇 · 图证 4 张"
+  },
+  {
+   "id": "img_69b04b33_21",
+   "slot": 0,
+   "hero": "祝融夫人",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:曹操/夏侯惇 · 图证 1 张"
+  },
+  {
+   "id": "img_69b04b33_21",
+   "slot": 1,
+   "hero": "曹操",
+   "fields": [
+    "traits"
+   ],
+   "art": "69b04b33a242087314d41a21",
+   "note": "队友锚定:祝融夫人/夏侯惇 · 图证 4 张"
+  },
+  {
+   "id": "img_690d7463_04",
+   "slot": 0,
+   "hero": "黄月英",
+   "fields": [
+    "treasure"
+   ],
+   "art": "690d746307bd4a6fe2a630ff",
+   "note": "单队独占文 · 图证 18 张"
+  },
+  {
+   "id": "img_690d7463_04",
+   "slot": 2,
+   "hero": "周泰",
+   "fields": [
+    "treasure"
+   ],
+   "art": "690d746307bd4a6fe2a630ff",
+   "note": "单队独占文 · 图证 18 张"
+  },
+  {
+   "id": "img_69d852a0_04",
+   "slot": 1,
+   "hero": "司马炎",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69d852a049c35f4f0e640720",
+   "note": "单队独占文 · 图证 6 张"
+  },
+  {
+   "id": "img_69c13dc7_00",
+   "slot": 0,
+   "hero": "王异",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:吕蒙/曹操 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_00",
+   "slot": 1,
+   "hero": "吕蒙",
+   "fields": [
+    "traits"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:王异/曹操 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_00",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:王异/吕蒙 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_02",
+   "slot": 0,
+   "hero": "曹纯",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:张辽/文鸯 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_02",
+   "slot": 1,
+   "hero": "张辽",
+   "fields": [
+    "traits"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:曹纯/文鸯 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_02",
+   "slot": 2,
+   "hero": "文鸯",
+   "fields": [
+    "traits"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:曹纯/张辽 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_04",
+   "slot": 0,
+   "hero": "吕布",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:张机/孙权 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_04",
+   "slot": 1,
+   "hero": "张机",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:吕布/孙权 · 图证 2 张"
+  },
+  {
+   "id": "img_69c13dc7_04",
+   "slot": 2,
+   "hero": "孙权",
+   "fields": [
+    "traits"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:吕布/张机 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_05",
+   "slot": 0,
+   "hero": "马岱",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:马谡/马腾 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_05",
+   "slot": 1,
+   "hero": "马谡",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:马岱/马腾 · 图证 1 张"
+  },
+  {
+   "id": "img_69c13dc7_05",
+   "slot": 2,
+   "hero": "马腾",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69c13dc76e1494131b09469a",
+   "note": "队友锚定:马岱/马谡 · 图证 1 张"
+  },
+  {
+   "id": "img_6a9e0d1e_01",
+   "slot": 0,
+   "hero": "孙权",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e0d1ed2dde77a468ceca8",
+   "note": "队友锚定:木鹿大王/妲己 · 图证 2 张"
+  },
+  {
+   "id": "img_6a9e0d1e_01",
+   "slot": 1,
+   "hero": "木鹿大王",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e0d1ed2dde77a468ceca8",
+   "note": "队友锚定:孙权/妲己 · 图证 2 张"
+  },
+  {
+   "id": "img_6a9e0d1e_01",
+   "slot": 2,
+   "hero": "妲己",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e0d1ed2dde77a468ceca8",
+   "note": "队友锚定:孙权/木鹿大王 · 图证 2 张"
+  },
+  {
+   "id": "img_6932cff0_04",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6932cff0e273a427933eba33",
+   "note": "单队独占文 · 图证 3 张"
+  },
+  {
+   "id": "img_6932cff0_04",
+   "slot": 2,
+   "hero": "诸葛亮",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6932cff0e273a427933eba33",
+   "note": "单队独占文 · 图证 3 张"
+  },
+  {
+   "id": "img_696e1a22_02",
+   "slot": 0,
+   "hero": "董卓",
+   "fields": [
+    "traits"
+   ],
+   "art": "696e1a22315d635827ea0e2b",
+   "note": "队友锚定:庞德/张机 · 图证 19 张"
+  },
+  {
+   "id": "img_696e1a22_02",
+   "slot": 1,
+   "hero": "庞德",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "696e1a22315d635827ea0e2b",
+   "note": "队友锚定:董卓/张机 · 图证 19 张"
+  },
+  {
+   "id": "img_696e1a22_02",
+   "slot": 2,
+   "hero": "张机",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "696e1a22315d635827ea0e2b",
+   "note": "队友锚定:董卓/庞德 · 图证 16 张"
+  },
+  {
+   "id": "img_696e1a22_11",
+   "slot": 0,
+   "hero": "董卓",
+   "fields": [
+    "traits"
+   ],
+   "art": "696e1a22315d635827ea0e2b",
+   "note": "队友锚定:庞德/何太后 · 图证 19 张"
+  },
+  {
+   "id": "img_696e1a22_11",
+   "slot": 1,
+   "hero": "庞德",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "696e1a22315d635827ea0e2b",
+   "note": "队友锚定:董卓/何太后 · 图证 19 张"
+  },
+  {
+   "id": "img_69e61a7f_03",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "troop",
+    "traits",
+    "treasure"
+   ],
+   "art": "69e61a7f42d7e97707fd06cb",
+   "note": "队友锚定:张春华/典韦 · 图证 1 张"
+  },
+  {
+   "id": "img_69e61a7f_03",
+   "slot": 1,
+   "hero": "张春华",
+   "fields": [
+    "troop",
+    "treasure"
+   ],
+   "art": "69e61a7f42d7e97707fd06cb",
+   "note": "队友锚定:曹彰/典韦 · 图证 2 张"
+  },
+  {
+   "id": "img_69e61a7f_03",
+   "slot": 2,
+   "hero": "典韦",
+   "fields": [
+    "troop"
+   ],
+   "art": "69e61a7f42d7e97707fd06cb",
+   "note": "队友锚定:曹彰/张春华 · 图证 2 张"
+  },
+  {
+   "id": "img_69e61a7f_06",
+   "slot": 0,
+   "hero": "张春华",
+   "fields": [
+    "troop",
+    "treasure"
+   ],
+   "art": "69e61a7f42d7e97707fd06cb",
+   "note": "队友锚定:关银屏/严颜 · 图证 2 张"
+  },
+  {
+   "id": "img_69e61a7f_06",
+   "slot": 1,
+   "hero": "关银屏",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69e61a7f42d7e97707fd06cb",
+   "note": "队友锚定:张春华/严颜 · 图证 2 张"
+  },
+  {
+   "id": "img_69e61a7f_06",
+   "slot": 2,
+   "hero": "严颜",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69e61a7f42d7e97707fd06cb",
+   "note": "队友锚定:张春华/关银屏 · 图证 1 张"
+  },
+  {
+   "id": "img_69ef2bc1_02",
+   "slot": 2,
+   "hero": "董卓",
+   "fields": [
+    "traits"
+   ],
+   "art": "69ef2bc12f06e93da576dcb6",
+   "note": "队友锚定:庞统/冯嫽 · 图证 13 张"
+  },
+  {
+   "id": "img_69ef2bc1_03",
+   "slot": 2,
+   "hero": "严颜",
+   "fields": [
+    "traits"
+   ],
+   "art": "69ef2bc12f06e93da576dcb6",
+   "note": "队友锚定:庞统/冯嫽 · 图证 12 张"
+  },
+  {
+   "id": "img_6a786c33_03",
+   "slot": 0,
+   "hero": "曹纯",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a786c33dae8e149a84e2855",
+   "note": "队友锚定:张辽/文鸯 · 图证 2 张"
+  },
+  {
+   "id": "img_6a786c33_03",
+   "slot": 1,
+   "hero": "张辽",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a786c33dae8e149a84e2855",
+   "note": "队友锚定:曹纯/文鸯 · 图证 2 张"
+  },
+  {
+   "id": "img_6a786c33_03",
+   "slot": 2,
+   "hero": "文鸯",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a786c33dae8e149a84e2855",
+   "note": "队友锚定:曹纯/张辽 · 图证 2 张"
+  },
+  {
+   "id": "img_6a786c33_04",
+   "slot": 0,
+   "hero": "曹纯",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a786c33dae8e149a84e2855",
+   "note": "队友锚定:张辽/文鸯 · 图证 2 张"
+  },
+  {
+   "id": "img_6a786c33_04",
+   "slot": 1,
+   "hero": "张辽",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a786c33dae8e149a84e2855",
+   "note": "队友锚定:曹纯/文鸯 · 图证 2 张"
+  },
+  {
+   "id": "img_6a786c33_04",
+   "slot": 2,
+   "hero": "文鸯",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a786c33dae8e149a84e2855",
+   "note": "队友锚定:曹纯/张辽 · 图证 2 张"
+  },
+  {
+   "id": "img_695e0d09_01",
+   "slot": 0,
+   "hero": "沙摩柯",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "695e0d0967b5a37700621338",
+   "note": "单队独占文 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_00",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:沮授/张宁 · 图证 2 张"
+  },
+  {
+   "id": "img_69bcaa1b_00",
+   "slot": 1,
+   "hero": "沮授",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:荀彧/张宁 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_01",
+   "slot": 0,
+   "hero": "庞统",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:刘备 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_01",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:庞统 · 图证 3 张"
+  },
+  {
+   "id": "img_69bcaa1b_02",
+   "slot": 0,
+   "hero": "马岱",
+   "fields": [
+    "traits"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:马谡/马腾 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_02",
+   "slot": 1,
+   "hero": "马谡",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:马岱/马腾 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_02",
+   "slot": 2,
+   "hero": "马腾",
+   "fields": [
+    "traits"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:马岱/马谡 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_03",
+   "slot": 0,
+   "hero": "曹纯",
+   "fields": [
+    "traits"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:张辽/文鸯 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_03",
+   "slot": 1,
+   "hero": "张辽",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:曹纯/文鸯 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_03",
+   "slot": 2,
+   "hero": "文鸯",
+   "fields": [
+    "traits"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:曹纯/张辽 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_04",
+   "slot": 0,
+   "hero": "袁术",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:刘备/典韦 · 图证 1 张"
+  },
+  {
+   "id": "img_69bcaa1b_04",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:袁术/典韦 · 图证 3 张"
+  },
+  {
+   "id": "img_69bcaa1b_04",
+   "slot": 2,
+   "hero": "典韦",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69bcaa1b2f7a452cb50339f6",
+   "note": "队友锚定:袁术/刘备 · 图证 1 张"
+  },
+  {
+   "id": "img_69393faa_00",
+   "slot": 1,
+   "hero": "徐晃",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69393faa2867b86da77b2f6e",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "img_69393faa_00",
+   "slot": 2,
+   "hero": "夏侯惇",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69393faa2867b86da77b2f6e",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "img_69cb6a32_02",
+   "slot": 0,
+   "hero": "吕蒙",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69cb6a323767e0671c53f069",
+   "note": "队友锚定:卫瓘/黄盖 · 图证 1 张"
+  },
+  {
+   "id": "img_69cb6a32_02",
+   "slot": 1,
+   "hero": "卫瓘",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69cb6a323767e0671c53f069",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 1 张"
+  },
+  {
+   "id": "img_69cb6a32_02",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits"
+   ],
+   "art": "69cb6a323767e0671c53f069",
+   "note": "队友锚定:吕蒙/卫瓘 · 图证 1 张"
+  },
+  {
+   "id": "img_69dad4f0_02",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69dad4f0f42a32284493e36e",
+   "note": "队友锚定:司马懿/朱儁 · 图证 1 张"
+  },
+  {
+   "id": "img_69dad4f0_02",
+   "slot": 1,
+   "hero": "司马懿",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69dad4f0f42a32284493e36e",
+   "note": "队友锚定:荀彧/朱儁 · 图证 1 张"
+  },
+  {
+   "id": "img_69dad4f0_02",
+   "slot": 2,
+   "hero": "朱儁",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69dad4f0f42a32284493e36e",
+   "note": "队友锚定:荀彧/司马懿 · 图证 1 张"
+  },
+  {
+   "id": "img_69dad4f0_04",
+   "slot": 0,
+   "hero": "祝融夫人",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69dad4f0f42a32284493e36e",
+   "note": "队友锚定:华雄/曹操 · 图证 1 张"
+  },
+  {
+   "id": "img_69dad4f0_04",
+   "slot": 1,
+   "hero": "华雄",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69dad4f0f42a32284493e36e",
+   "note": "队友锚定:祝融夫人/曹操 · 图证 1 张"
+  },
+  {
+   "id": "img_69dad4f0_04",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69dad4f0f42a32284493e36e",
+   "note": "队友锚定:祝融夫人/华雄 · 图证 2 张"
+  },
+  {
+   "id": "img_6a26d716_05",
+   "slot": 0,
+   "hero": "吕蒙",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:卫瓘/黄盖 · 图证 13 张"
+  },
+  {
+   "id": "img_6a26d716_05",
+   "slot": 1,
+   "hero": "卫瓘",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 4 张"
+  },
+  {
+   "id": "img_6a26d716_05",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:吕蒙/卫瓘 · 图证 13 张"
+  },
+  {
+   "id": "img_6a26d716_28",
+   "slot": 0,
+   "hero": "刘徽",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 12 张"
+  },
+  {
+   "id": "img_6a26d716_28",
+   "slot": 1,
+   "hero": "吕蒙",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:黄盖/刘徽 · 图证 13 张"
+  },
+  {
+   "id": "img_6a26d716_28",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:吕蒙/刘徽 · 图证 13 张"
+  },
+  {
+   "id": "img_6a26d716_29",
+   "slot": 0,
+   "hero": "刘徽",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 12 张"
+  },
+  {
+   "id": "img_6a26d716_29",
+   "slot": 1,
+   "hero": "吕蒙",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:黄盖/刘徽 · 图证 13 张"
+  },
+  {
+   "id": "img_6a26d716_29",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a26d716ccb10e678755094e",
+   "note": "队友锚定:吕蒙/刘徽 · 图证 13 张"
+  },
+  {
+   "id": "img_6919df07_00",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6919df07ee8fb065e8382614",
+   "note": "队友锚定:司马懿/朱儁 · 图证 1 张"
+  },
+  {
+   "id": "img_6919df07_06",
+   "slot": 0,
+   "hero": "杜预",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6919df07ee8fb065e8382614",
+   "note": "队友锚定:司马懿/吕蒙 · 图证 3 张"
+  },
+  {
+   "id": "img_6919df07_06",
+   "slot": 2,
+   "hero": "吕蒙",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6919df07ee8fb065e8382614",
+   "note": "队友锚定:杜预/司马懿 · 图证 3 张"
+  },
+  {
+   "id": "img_690c0e28_05",
+   "slot": 1,
+   "hero": "卫瓘",
+   "fields": [
+    "points",
+    "traits",
+    "treasure"
+   ],
+   "art": "690c0e2863939e65bca5a6b8",
+   "note": "单队独占文 · 图证 18 张"
+  },
+  {
+   "id": "img_690c0e28_05",
+   "slot": 2,
+   "hero": "董卓",
+   "fields": [
+    "traits"
+   ],
+   "art": "690c0e2863939e65bca5a6b8",
+   "note": "单队独占文 · 图证 18 张"
+  },
+  {
+   "id": "img_6929a418_03",
+   "slot": 0,
+   "hero": "吕布",
+   "fields": [
+    "points",
+    "traits"
+   ],
+   "art": "6929a418e917a85335b8e08d",
+   "note": "单队独占文 · 图证 69 张"
+  },
+  {
+   "id": "img_6929a418_03",
+   "slot": 1,
+   "hero": "张机",
+   "fields": [
+    "points",
+    "traits"
+   ],
+   "art": "6929a418e917a85335b8e08d",
+   "note": "单队独占文 · 图证 69 张"
+  },
+  {
+   "id": "img_6929a418_03",
+   "slot": 2,
+   "hero": "孙权",
+   "fields": [
+    "points",
+    "traits"
+   ],
+   "art": "6929a418e917a85335b8e08d",
+   "note": "单队独占文 · 图证 69 张"
+  },
+  {
+   "id": "img_692bd2ac_02",
+   "slot": 0,
+   "hero": "沙摩柯",
+   "fields": [
+    "traits"
+   ],
+   "art": "692bd2ac0c92c15242dc773b",
+   "note": "单队独占文 · 图证 8 张"
+  },
+  {
+   "id": "img_692bd2ac_02",
+   "slot": 1,
+   "hero": "马谡",
+   "fields": [
+    "traits"
+   ],
+   "art": "692bd2ac0c92c15242dc773b",
+   "note": "单队独占文 · 图证 8 张"
+  },
+  {
+   "id": "img_692bd2ac_02",
+   "slot": 2,
+   "hero": "魏延",
+   "fields": [
+    "traits"
+   ],
+   "art": "692bd2ac0c92c15242dc773b",
+   "note": "单队独占文 · 图证 8 张"
+  },
+  {
+   "id": "img_695f0c49_02",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "treasure"
+   ],
+   "art": "695f0c49c4111d20eaaec584",
+   "note": "单队独占文 · 图证 9 张"
+  },
+  {
+   "id": "img_695f0c49_02",
+   "slot": 1,
+   "hero": "诸葛亮",
+   "fields": [
+    "treasure"
+   ],
+   "art": "695f0c49c4111d20eaaec584",
+   "note": "单队独占文 · 图证 9 张"
+  },
+  {
+   "id": "img_695f0c49_02",
+   "slot": 2,
+   "hero": "孙权",
+   "fields": [
+    "treasure"
+   ],
+   "art": "695f0c49c4111d20eaaec584",
+   "note": "单队独占文 · 图证 9 张"
+  },
+  {
+   "id": "img_6968122f_03",
+   "slot": 0,
+   "hero": "董卓",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6968122f2ceb4709c1ffc2e0",
+   "note": "单队独占文 · 图证 3 张"
+  },
+  {
+   "id": "img_6968122f_03",
+   "slot": 1,
+   "hero": "貂蝉",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6968122f2ceb4709c1ffc2e0",
+   "note": "单队独占文 · 图证 1 张"
+  },
+  {
+   "id": "img_6968122f_03",
+   "slot": 2,
+   "hero": "庞德",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6968122f2ceb4709c1ffc2e0",
+   "note": "单队独占文 · 图证 1 张"
+  },
+  {
+   "id": "img_69d30da9_01",
+   "slot": 0,
+   "hero": "张姬",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69d30da9b556d404071e73ed",
+   "note": "单队独占文 · 图证 17 张"
+  },
+  {
+   "id": "img_69d30da9_01",
+   "slot": 1,
+   "hero": "诸葛亮",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69d30da9b556d404071e73ed",
+   "note": "单队独占文 · 图证 17 张"
+  },
+  {
+   "id": "img_69d30da9_01",
+   "slot": 2,
+   "hero": "魏延",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69d30da9b556d404071e73ed",
+   "note": "单队独占文 · 图证 17 张"
+  },
+  {
+   "id": "img_69d8c706_12",
+   "slot": 0,
+   "hero": "庞统",
+   "fields": [
+    "troop",
+    "treasure"
+   ],
+   "art": "69d8c706fc3da47aaaa1b3df",
+   "note": "队友锚定:刘备/司马懿 · 图证 2 张"
+  },
+  {
+   "id": "img_69d8c706_12",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69d8c706fc3da47aaaa1b3df",
+   "note": "队友锚定:庞统/司马懿 · 图证 1 张"
+  },
+  {
+   "id": "img_69f9f1ca_07",
+   "slot": 0,
+   "hero": "庞统",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69f9f1caadd4467985de8efa",
+   "note": "单队独占文 · 图证 3 张"
+  },
+  {
+   "id": "img_69f9f1ca_07",
+   "slot": 1,
+   "hero": "刘备",
+   "fields": [
+    "treasure"
+   ],
+   "art": "69f9f1caadd4467985de8efa",
+   "note": "单队独占文 · 图证 2 张"
+  },
+  {
+   "id": "img_69fe871b_00",
+   "slot": 0,
+   "hero": "荀彧",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69fe871b2a15aa129ccc29c2",
+   "note": "单队独占文 · 图证 2 张"
+  },
+  {
+   "id": "img_69fe871b_00",
+   "slot": 1,
+   "hero": "木鹿大王",
+   "fields": [
+    "traits"
+   ],
+   "art": "69fe871b2a15aa129ccc29c2",
+   "note": "单队独占文 · 图证 2 张"
+  },
+  {
+   "id": "img_69fe871b_00",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "69fe871b2a15aa129ccc29c2",
+   "note": "单队独占文 · 图证 2 张"
+  },
+  {
+   "id": "img_6a1e7576_04",
+   "slot": 0,
+   "hero": "曹彰",
+   "fields": [
+    "troop"
+   ],
+   "art": "6a1e7576752cd654a82c1f5b",
+   "note": "单队独占文 · 图证 3 张"
+  },
+  {
+   "id": "img_6a3fb388_00",
+   "slot": 0,
+   "hero": "刘徽",
+   "fields": [
+    "traits"
+   ],
+   "art": "6a3fb388f544525bbbc6dfdd",
+   "note": "队友锚定:吕蒙/黄盖 · 图证 1 张"
+  },
+  {
+   "id": "img_6a3fb388_00",
+   "slot": 1,
+   "hero": "吕蒙",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a3fb388f544525bbbc6dfdd",
+   "note": "队友锚定:刘徽/黄盖 · 图证 1 张"
+  },
+  {
+   "id": "img_6a3fb388_00",
+   "slot": 2,
+   "hero": "黄盖",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a3fb388f544525bbbc6dfdd",
+   "note": "队友锚定:刘徽/吕蒙 · 图证 1 张"
+  },
+  {
+   "id": "txt_6aa3eca7_01",
+   "slot": 0,
+   "hero": "刘备",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6aa3eca7b6e01c625a8dd285",
+   "note": "单队独占文 · 图证 8 张"
+  },
+  {
+   "id": "txt_6aa3eca7_01",
+   "slot": 2,
+   "hero": "周泰",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6aa3eca7b6e01c625a8dd285",
+   "note": "单队独占文 · 图证 8 张"
+  },
+  {
+   "id": "txt_6a146116_03",
+   "slot": 1,
+   "hero": "曹纯",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6a1461166793b91fb5eb679c",
+   "note": "单队独占文 · 图证 16 张"
+  },
+  {
+   "id": "txt_6a9e7c9d_01",
+   "slot": 0,
+   "hero": "司马炎",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6a9e7c9d2c44754f374a45cf",
+   "note": "队友锚定:袁术/典韦 · 图证 1 张"
+  },
+  {
+   "id": "txt_6a9e7c9d_01",
+   "slot": 1,
+   "hero": "袁术",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e7c9d2c44754f374a45cf",
+   "note": "队友锚定:司马炎/典韦 · 图证 3 张"
+  },
+  {
+   "id": "txt_6a9e7c9d_04",
+   "slot": 0,
+   "hero": "黄月英",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e7c9d2c44754f374a45cf",
+   "note": "队友锚定:卫瓘/典韦 · 图证 1 张"
+  },
+  {
+   "id": "txt_6a9e7c9d_04",
+   "slot": 1,
+   "hero": "卫瓘",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6a9e7c9d2c44754f374a45cf",
+   "note": "队友锚定:黄月英/典韦 · 图证 1 张"
+  },
+  {
+   "id": "cs_1tla9rr",
+   "slot": 2,
+   "hero": "马超",
+   "fields": [
+    "treasure"
+   ],
+   "art": "61ebf6ff3408360001d45454",
+   "note": "队友锚定:张辽 · 图证 1 张"
+  },
+  {
+   "id": "cs_0klyu8o",
+   "slot": 2,
+   "hero": "张绣",
+   "fields": [
+    "treasure"
+   ],
+   "art": "61ebf6ff3408360001d45454",
+   "note": "队友锚定:马岱/张辽 · 图证 1 张"
+  },
+  {
+   "id": "cs_1tl2z5f",
+   "slot": 2,
+   "hero": "王异",
+   "fields": [
+    "treasure"
+   ],
+   "art": "61ebf6ff3408360001d45454",
+   "note": "队友锚定:吕蒙/张辽 · 图证 5 张"
+  },
+  {
+   "id": "cs_1ldt10n",
+   "slot": 1,
+   "hero": "荀彧",
+   "fields": [
+    "treasure"
+   ],
+   "art": "61ebf6ff3408360001d45454",
+   "note": "队友锚定:张辽 · 图证 1 张"
+  },
+  {
+   "id": "cs_02e4rad",
+   "slot": 0,
+   "hero": "文鸯",
+   "fields": [
+    "traits"
+   ],
+   "art": "677c6e86897d074496dda66c",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "cs_02e4rad",
+   "slot": 1,
+   "hero": "司马昭",
+   "fields": [
+    "traits"
+   ],
+   "art": "677c6e86897d074496dda66c",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "cs_02e4rad",
+   "slot": 2,
+   "hero": "张绣",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "677c6e86897d074496dda66c",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "cs_0emtqt7",
+   "slot": 0,
+   "hero": "张宁",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6756d790a41e9f41ca33d384",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "cs_0emtqt7",
+   "slot": 1,
+   "hero": "曹操",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6756d790a41e9f41ca33d384",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "cs_0emtqt7",
+   "slot": 2,
+   "hero": "木鹿大王",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "6756d790a41e9f41ca33d384",
+   "note": "单队独占文 · 图证 7 张"
+  },
+  {
+   "id": "cs_1tqmjea",
+   "slot": 0,
+   "hero": "张郃",
+   "fields": [
+    "traits"
+   ],
+   "art": "63e926657442470001dde5cd",
+   "note": "单队独占文 · 图证 16 张"
+  },
+  {
+   "id": "cs_1tqmjea",
+   "slot": 2,
+   "hero": "曹操",
+   "fields": [
+    "treasure"
+   ],
+   "art": "63e926657442470001dde5cd",
+   "note": "单队独占文 · 图证 6 张"
+  },
+  {
+   "id": "cs_10ftllp",
+   "slot": 2,
+   "hero": "张春华",
+   "fields": [
+    "treasure"
+   ],
+   "art": "6029deb24ebd8e608d7d758b",
+   "note": "队友锚定:郭嘉 · 图证 6 张"
+  },
+  {
+   "id": "cs_0vcersf",
+   "slot": 0,
+   "hero": "赵云",
+   "fields": [
+    "traits"
+   ],
+   "art": "67af36484f0aeb28645765c8",
+   "note": "队友锚定:华雄/孙权 · 图证 6 张"
+  },
+  {
+   "id": "cs_0vcersf",
+   "slot": 1,
+   "hero": "华雄",
+   "fields": [
+    "traits"
+   ],
+   "art": "67af36484f0aeb28645765c8",
+   "note": "队友锚定:赵云/孙权 · 图证 6 张"
+  },
+  {
+   "id": "cs_0vcersf",
+   "slot": 2,
+   "hero": "孙权",
+   "fields": [
+    "traits",
+    "treasure"
+   ],
+   "art": "67af36484f0aeb28645765c8",
+   "note": "队友锚定:赵云/华雄 · 图证 6 张"
+  }
+ ],
+ "skipped": [
+  {
+   "id": "yuanshu_liubei_dianwei",
+   "slot": 2,
+   "hero": "典韦",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "pangzhangyu",
+   "slot": 2,
+   "hero": "张机",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "guilv_liumang",
+   "slot": 2,
+   "hero": "张机",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "guilv_liumang_zhenluo",
+   "slot": 1,
+   "hero": "甄洛",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "guilv_liumang_zhenluo",
+   "slot": 2,
+   "hero": "孙权",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "wugong_heyi",
+   "slot": 0,
+   "hero": "太史慈",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "wugong_heyi",
+   "slot": 1,
+   "hero": "周瑜",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "wugong_heyi",
+   "slot": 2,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "taijian_wangyun",
+   "slot": 0,
+   "hero": "王允",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "taijian_wangyun",
+   "slot": 1,
+   "hero": "十常侍",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "taijian_wangyun",
+   "slot": 2,
+   "hero": "甄洛",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "zhanlongdao_wanzheng",
+   "slot": 2,
+   "hero": "曹操",
+   "why": "字段冲突(troop,pos)"
+  },
+  {
+   "id": "weizhi_chengyu_zhanpan",
+   "slot": 0,
+   "hero": "荀彧",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "weizhi_chengyu_zhanpan",
+   "slot": 1,
+   "hero": "程昱",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "caidao_zandao",
+   "slot": 2,
+   "hero": "张辽",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "roubu_pangtong",
+   "slot": 2,
+   "hero": "周泰",
+   "why": "多队共文(2队)且队友锚不上"
+  },
+  {
+   "id": "roubu_dongzhuo",
+   "slot": 1,
+   "hero": "刘备",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "roubu_dongzhuo",
+   "slot": 2,
+   "hero": "董卓",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "roubu_lukang",
+   "slot": 2,
+   "hero": "周泰",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "fadao_yuanshao",
+   "slot": 0,
+   "hero": "袁绍",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "fadao_yuanshao",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "fadao_yuanshao",
+   "slot": 2,
+   "hero": "卫瓘",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "y2026_baizhan_yuanshu",
+   "slot": 2,
+   "hero": "典韦",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "y2026_leishi_pangliuma",
+   "slot": 0,
+   "hero": "庞统",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "y2026_leishi_pangliuma",
+   "slot": 1,
+   "hero": "刘备",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "y2026_leishi_pangliuma",
+   "slot": 2,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "y2026_gongqi_sancao",
+   "slot": 1,
+   "hero": "曹纯",
+   "why": "多队共文(7队)且队友锚不上"
+  },
+  {
+   "id": "y2026_gongqi_sancao",
+   "slot": 2,
+   "hero": "曹操",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "y2026_shenshang_liuhui",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "y2026_baizhan_lejin",
+   "slot": 1,
+   "hero": "刘备",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "y2602_simayi_fadao_zhudong_xunyu",
+   "slot": 0,
+   "hero": "荀彧",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "y2602_simayi_fadao_zhudong_xunyu",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_fadao_zhudong_xunyu",
+   "slot": 2,
+   "hero": "朱儁",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "y2602_simayi_fadao_zhudong_caocao",
+   "slot": 0,
+   "hero": "荀彧",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "y2602_simayi_fadao_zhudong_caocao",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_fadao_wangyi_caocao",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_fadao_wangyi_zhangliao",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_fadao_wangyi_caopi",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_fadao_huangfu",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_fadao_huangfu",
+   "slot": 2,
+   "hero": "朱儁",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "y2602_simayi_fadao_hxunyu_jushou",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_fadao_hxunyu_jushou",
+   "slot": 2,
+   "hero": "沮授",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "y2602_simayi_fadao_weijia_zhu",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_fadao_weijia_zhu",
+   "slot": 2,
+   "hero": "朱儁",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "y2602_simayi_leishi_pangliuma",
+   "slot": 2,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_leishi_daqiao_zhangji",
+   "slot": 2,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_weizhi_weijia",
+   "slot": 0,
+   "hero": "荀彧",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "y2602_simayi_weizhi_weijia",
+   "slot": 2,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_weizhi_chengyu",
+   "slot": 0,
+   "hero": "荀彧",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "y2602_simayi_weizhi_chengyu",
+   "slot": 2,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_dahuoji",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "多队共文(15队)且队友锚不上"
+  },
+  {
+   "id": "y2602_simayi_jinbu",
+   "slot": 0,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "y2602_simayi_jinbu",
+   "slot": 1,
+   "hero": "贾充",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "y2602_simayi_jinbu",
+   "slot": 2,
+   "hero": "羊祜",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "y2602_simayi_pangtong_chengyu",
+   "slot": 2,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits,pos)"
+  },
+  {
+   "id": "img_6a1d4b15_01",
+   "slot": 1,
+   "hero": "卫瓘",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6a1d4b15_01",
+   "slot": 2,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a1d4b15_04",
+   "slot": 0,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a1d4b15_04",
+   "slot": 1,
+   "hero": "卫瓘",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6a1d4b15_04",
+   "slot": 2,
+   "hero": "黄盖",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_6a1d4b15_05",
+   "slot": 0,
+   "hero": "刘徽",
+   "why": "字段冲突(traits,treasure,pos)"
+  },
+  {
+   "id": "img_6a1d4b15_05",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a1d4b15_05",
+   "slot": 2,
+   "hero": "黄盖",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_6a1d4b15_07",
+   "slot": 0,
+   "hero": "王异",
+   "why": "字段冲突(treasure,traits)"
+  },
+  {
+   "id": "img_6a1d4b15_07",
+   "slot": 1,
+   "hero": "卫瓘",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6a1d4b15_07",
+   "slot": 2,
+   "hero": "张辽",
+   "why": "字段冲突(traits,treasure,pos)"
+  },
+  {
+   "id": "img_6a1d4b15_08",
+   "slot": 0,
+   "hero": "荀彧",
+   "why": "字段冲突(pos,treasure,traits)"
+  },
+  {
+   "id": "img_6a1d4b15_08",
+   "slot": 1,
+   "hero": "刘徽",
+   "why": "字段冲突(traits,treasure,pos)"
+  },
+  {
+   "id": "img_6a1d4b15_08",
+   "slot": 2,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a1d4b15_11",
+   "slot": 0,
+   "hero": "曹彰",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "img_6a1d4b15_11",
+   "slot": 1,
+   "hero": "荀彧",
+   "why": "字段冲突(pos,treasure,traits)"
+  },
+  {
+   "id": "img_6a1d4b15_11",
+   "slot": 2,
+   "hero": "田丰",
+   "why": "字段冲突(traits,treasure,pos)"
+  },
+  {
+   "id": "img_6a1d4b15_12",
+   "slot": 0,
+   "hero": "王异",
+   "why": "字段冲突(treasure,traits)"
+  },
+  {
+   "id": "img_6a1d4b15_12",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a1d4b15_12",
+   "slot": 2,
+   "hero": "曹操",
+   "why": "字段冲突(traits,treasure,pos)"
+  },
+  {
+   "id": "img_6a1d4b15_14",
+   "slot": 0,
+   "hero": "曹彰",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "img_6a1d4b15_14",
+   "slot": 1,
+   "hero": "田丰",
+   "why": "字段冲突(traits,treasure,pos)"
+  },
+  {
+   "id": "img_6a1d4b15_14",
+   "slot": 2,
+   "hero": "曹操",
+   "why": "字段冲突(traits,treasure,pos)"
+  },
+  {
+   "id": "img_6a3fd3a0_02",
+   "slot": 0,
+   "hero": "荀彧",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6a3fd3a0_02",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_6a3fd3a0_04",
+   "slot": 0,
+   "hero": "荀彧",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6a3fd3a0_04",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_69469596_10",
+   "slot": 0,
+   "hero": "马超",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_69469596_10",
+   "slot": 1,
+   "hero": "张辽",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_69469596_10",
+   "slot": 2,
+   "hero": "曹操",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "img_69469596_11",
+   "slot": 1,
+   "hero": "张辽",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_69469596_11",
+   "slot": 2,
+   "hero": "曹操",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "img_6a132dda_05",
+   "slot": 0,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a132dda_05",
+   "slot": 1,
+   "hero": "卫瓘",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_6a132dda_06",
+   "slot": 1,
+   "hero": "卫瓘",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_6a132dda_06",
+   "slot": 2,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a132dda_09",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a132dda_10",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a132dda_11",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure,pos,traits)"
+  },
+  {
+   "id": "img_6a132dda_13",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits)"
+  },
+  {
+   "id": "img_6a132dda_13",
+   "slot": 2,
+   "hero": "朱儁",
+   "why": "字段冲突(treasure,traits)"
+  },
+  {
+   "id": "img_6a132dda_14",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits)"
+  },
+  {
+   "id": "img_6a132dda_15",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits)"
+  },
+  {
+   "id": "img_6a132dda_15",
+   "slot": 2,
+   "hero": "朱儁",
+   "why": "字段冲突(treasure,traits)"
+  },
+  {
+   "id": "img_6a132dda_16",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(treasure,traits)"
+  },
+  {
+   "id": "img_6a132dda_16",
+   "slot": 2,
+   "hero": "朱儁",
+   "why": "字段冲突(treasure,traits)"
+  },
+  {
+   "id": "img_69241dd7_01",
+   "slot": 2,
+   "hero": "张机",
+   "why": "字段冲突(traits,pos)"
+  },
+  {
+   "id": "img_69241dd7_03",
+   "slot": 0,
+   "hero": "刘备",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69241dd7_11",
+   "slot": 2,
+   "hero": "孙权",
+   "why": "字段冲突(traits,pos)"
+  },
+  {
+   "id": "img_69241dd7_13",
+   "slot": 1,
+   "hero": "荀彧",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_69241dd7_15",
+   "slot": 0,
+   "hero": "刘备",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69241dd7_17",
+   "slot": 1,
+   "hero": "刘备",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69241dd7_19",
+   "slot": 0,
+   "hero": "荀彧",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_69241dd7_21",
+   "slot": 2,
+   "hero": "卫瓘",
+   "why": "多队共文(12队)且队友锚不上"
+  },
+  {
+   "id": "img_69241dd7_23",
+   "slot": 1,
+   "hero": "张机",
+   "why": "字段冲突(traits,pos)"
+  },
+  {
+   "id": "img_6a66f50a_06",
+   "slot": 2,
+   "hero": "张机",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_6a66f50a_14",
+   "slot": 1,
+   "hero": "程昱",
+   "why": "多队共文(5队)且队友锚不上"
+  },
+  {
+   "id": "img_6aa3651f_00",
+   "slot": 1,
+   "hero": "张机",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_6aa3651f_00",
+   "slot": 2,
+   "hero": "袁术",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_6aa3651f_09",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(traits,treasure,pos)"
+  },
+  {
+   "id": "img_6aa3651f_09",
+   "slot": 2,
+   "hero": "黄盖",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6aa3651f_20",
+   "slot": 0,
+   "hero": "吕蒙",
+   "why": "字段冲突(traits,treasure,pos)"
+  },
+  {
+   "id": "img_6aa3651f_20",
+   "slot": 2,
+   "hero": "黄盖",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6aa3651f_21",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_6aa3651f_33",
+   "slot": 0,
+   "hero": "庞统",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_6aa3651f_33",
+   "slot": 1,
+   "hero": "刘备",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_6aa3651f_33",
+   "slot": 2,
+   "hero": "司马懿",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_6aa3651f_34",
+   "slot": 0,
+   "hero": "马超",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_6aa3651f_34",
+   "slot": 1,
+   "hero": "张辽",
+   "why": "多队共文(10队)且队友锚不上"
+  },
+  {
+   "id": "img_6aa3651f_34",
+   "slot": 2,
+   "hero": "曹操",
+   "why": "字段冲突(traits,pos,treasure)"
+  },
+  {
+   "id": "img_6aa3651f_44",
+   "slot": 0,
+   "hero": "曹纯",
+   "why": "字段冲突(pos,treasure,traits)"
+  },
+  {
+   "id": "img_6aa3651f_45",
+   "slot": 0,
+   "hero": "曹彰",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "img_6aa3651f_57",
+   "slot": 0,
+   "hero": "曹彰",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "img_6aa3651f_57",
+   "slot": 1,
+   "hero": "张春华",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_69b04b33_11",
+   "slot": 0,
+   "hero": "曹纯",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69b04b33_11",
+   "slot": 1,
+   "hero": "张辽",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_69b04b33_12",
+   "slot": 1,
+   "hero": "曹纯",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69b04b33_12",
+   "slot": 2,
+   "hero": "张辽",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_69b04b33_13",
+   "slot": 1,
+   "hero": "曹纯",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69b04b33_13",
+   "slot": 2,
+   "hero": "张辽",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_69b04b33_18",
+   "slot": 2,
+   "hero": "曹操",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69b04b33_20",
+   "slot": 1,
+   "hero": "曹操",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69b04b33_20",
+   "slot": 2,
+   "hero": "夏侯惇",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_69b04b33_21",
+   "slot": 1,
+   "hero": "曹操",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69b04b33_21",
+   "slot": 2,
+   "hero": "夏侯惇",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_690d7463_04",
+   "slot": 1,
+   "hero": "卫瓘",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_69c13dc7_04",
+   "slot": 1,
+   "hero": "张机",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_696e1a22_02",
+   "slot": 0,
+   "hero": "董卓",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_696e1a22_02",
+   "slot": 2,
+   "hero": "张机",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_696e1a22_11",
+   "slot": 0,
+   "hero": "董卓",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_69e61a7f_03",
+   "slot": 1,
+   "hero": "张春华",
+   "why": "字段冲突(traits,pos)"
+  },
+  {
+   "id": "img_69e61a7f_03",
+   "slot": 2,
+   "hero": "典韦",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_69e61a7f_06",
+   "slot": 0,
+   "hero": "张春华",
+   "why": "字段冲突(traits,pos)"
+  },
+  {
+   "id": "img_69e61a7f_06",
+   "slot": 1,
+   "hero": "关银屏",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "img_69ef2bc1_02",
+   "slot": 0,
+   "hero": "庞统",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_69ef2bc1_02",
+   "slot": 1,
+   "hero": "冯嫽",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_69ef2bc1_02",
+   "slot": 2,
+   "hero": "董卓",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_69ef2bc1_03",
+   "slot": 0,
+   "hero": "庞统",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_69ef2bc1_03",
+   "slot": 1,
+   "hero": "冯嫽",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_69ef2bc1_03",
+   "slot": 2,
+   "hero": "严颜",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_69bcaa1b_01",
+   "slot": 1,
+   "hero": "刘备",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_69bcaa1b_04",
+   "slot": 1,
+   "hero": "刘备",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_6a26d716_05",
+   "slot": 0,
+   "hero": "吕蒙",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_6a26d716_28",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_6a26d716_29",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "img_6919df07_00",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6919df07_00",
+   "slot": 2,
+   "hero": "朱儁",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6919df07_06",
+   "slot": 1,
+   "hero": "司马懿",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_690c0e28_05",
+   "slot": 2,
+   "hero": "董卓",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_6929a418_03",
+   "slot": 0,
+   "hero": "吕布",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_6929a418_03",
+   "slot": 1,
+   "hero": "张机",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "img_6929a418_03",
+   "slot": 2,
+   "hero": "孙权",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_692bd2ac_02",
+   "slot": 0,
+   "hero": "沙摩柯",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_692bd2ac_02",
+   "slot": 1,
+   "hero": "马谡",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_692bd2ac_02",
+   "slot": 2,
+   "hero": "魏延",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "img_695f0c49_02",
+   "slot": 0,
+   "hero": "曹彰",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "img_6968122f_03",
+   "slot": 0,
+   "hero": "董卓",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "img_6a1e7576_04",
+   "slot": 0,
+   "hero": "曹彰",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6a1e7576_04",
+   "slot": 1,
+   "hero": "张春华",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "img_6a1e7576_04",
+   "slot": 2,
+   "hero": "孙权",
+   "why": "字段冲突(traits,treasure)"
+  },
+  {
+   "id": "txt_6a146116_03",
+   "slot": 0,
+   "hero": "吕布",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "txt_6a146116_03",
+   "slot": 1,
+   "hero": "曹纯",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "txt_6a146116_03",
+   "slot": 2,
+   "hero": "典韦",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "txt_6a9e7c9d_01",
+   "slot": 2,
+   "hero": "典韦",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "txt_6a9e7c9d_04",
+   "slot": 2,
+   "hero": "典韦",
+   "why": "字段冲突(traits)"
+  },
+  {
+   "id": "txt_69ad3946_01",
+   "slot": 2,
+   "hero": "冯嫽",
+   "why": "多队共文(8队)且队友锚不上"
+  },
+  {
+   "id": "txt_69ad3946_02",
+   "slot": 2,
+   "hero": "冯嫽",
+   "why": "多队共文(8队)且队友锚不上"
+  },
+  {
+   "id": "txt_69ad3946_03",
+   "slot": 0,
+   "hero": "冯嫽",
+   "why": "多队共文(8队)且队友锚不上"
+  },
+  {
+   "id": "txt_69ad3946_04",
+   "slot": 0,
+   "hero": "司马徽",
+   "why": "多队共文(8队)且队友锚不上"
+  },
+  {
+   "id": "txt_69ad3946_05",
+   "slot": 2,
+   "hero": "司马徽",
+   "why": "多队共文(8队)且队友锚不上"
+  },
+  {
+   "id": "txt_69ad3946_06",
+   "slot": 1,
+   "hero": "司马徽",
+   "why": "多队共文(8队)且队友锚不上"
+  },
+  {
+   "id": "txt_69ad3946_07",
+   "slot": 0,
+   "hero": "司马徽",
+   "why": "多队共文(8队)且队友锚不上"
+  },
+  {
+   "id": "cs_1tla9rr",
+   "slot": 0,
+   "hero": "张辽",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_1tla9rr",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_1l4qjli",
+   "slot": 2,
+   "hero": "黄忠",
+   "why": "多队共文(3队)且队友锚不上"
+  },
+  {
+   "id": "cs_0klyu8o",
+   "slot": 1,
+   "hero": "张辽",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_1tl2z5f",
+   "slot": 0,
+   "hero": "张辽",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_1tl2z5f",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_1r9itto",
+   "slot": 2,
+   "hero": "刘备",
+   "why": "多队共文(2队)且队友锚不上"
+  },
+  {
+   "id": "cs_1ldt10n",
+   "slot": 0,
+   "hero": "张辽",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_02e4rad",
+   "slot": 0,
+   "hero": "文鸯",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_12b9y3t",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "cs_07lofc6",
+   "slot": 0,
+   "hero": "吕蒙",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "cs_0pvuocy",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "cs_0pijxx4",
+   "slot": 2,
+   "hero": "吕蒙",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "cs_0emtqt7",
+   "slot": 0,
+   "hero": "张宁",
+   "why": "字段冲突(pos)"
+  },
+  {
+   "id": "cs_1yl7z7b",
+   "slot": 0,
+   "hero": "司马徽",
+   "why": "多队共文(8队)且队友锚不上"
+  },
+  {
+   "id": "cs_1tqmjea",
+   "slot": 0,
+   "hero": "张郃",
+   "why": "字段冲突(treasure,pos)"
+  },
+  {
+   "id": "cs_1tqmjea",
+   "slot": 1,
+   "hero": "吕蒙",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_1b4lomt",
+   "slot": 0,
+   "hero": "郭嘉",
+   "why": "多队共文(2队)且队友锚不上"
+  },
+  {
+   "id": "cs_10ftllp",
+   "slot": 0,
+   "hero": "郭嘉",
+   "why": "字段冲突(pos,treasure)"
+  },
+  {
+   "id": "cs_1lmwu7e",
+   "slot": 0,
+   "hero": "张宁",
+   "why": "多队共文(4队)且队友锚不上"
+  },
+  {
+   "id": "cs_0fmefz7",
+   "slot": 1,
+   "hero": "妲己",
+   "why": "多队共文(4队)且队友锚不上"
+  },
+  {
+   "id": "cs_1x7c3wb",
+   "slot": 0,
+   "hero": "黄月英",
+   "why": "多队共文(4队)且队友锚不上"
+  },
+  {
+   "id": "cs_1evtw8m",
+   "slot": 0,
+   "hero": "甄洛",
+   "why": "多队共文(4队)且队友锚不上"
+  },
+  {
+   "id": "cs_0vcersf",
+   "slot": 0,
+   "hero": "赵云",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_0vcersf",
+   "slot": 1,
+   "hero": "华雄",
+   "why": "字段冲突(treasure)"
+  },
+  {
+   "id": "cs_0kqif7i",
+   "slot": 0,
+   "hero": "孙权",
+   "why": "多队共文(2队)且队友锚不上"
+  }
+ ]
+}

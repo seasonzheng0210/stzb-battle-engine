@@ -1,0 +1,568 @@
+{
+ "generatedAt": "2026-12-03T12:08:22.978Z",
+ "note": "队伍别名 → 三将组合，全部来自攻略原文（名号注解专篇 + 全语料「别名：A+B+C」模式）；不做推断。",
+ "articleTotal": 1260,
+ "aliasTotal": 35,
+ "aliases": [
+  {
+   "alias": "王异菜刀",
+   "heroes": [
+    "张辽",
+    "曹操",
+    "王异"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "小鸟刀",
+   "heroes": [
+    "张辽",
+    "文鸯",
+    "曹操"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "瓒刀",
+   "heroes": [
+    "公孙瓒",
+    "张辽",
+    "马超"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "指甲刀",
+   "heroes": [
+    "曹操",
+    "曹纯",
+    "马云禄"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "狗刀",
+   "heroes": [
+    "吕蒙",
+    "曹操",
+    "荀彧"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "袁绍刀",
+   "heroes": [
+    "吕蒙",
+    "李儒",
+    "袁绍"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "绣春刀",
+   "heroes": [
+    "张绣",
+    "张辽",
+    "曹操"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "蜀刀",
+   "heroes": [
+    "刘备",
+    "赵云",
+    "魏延"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "混元刀",
+   "heroes": [
+    "曹操",
+    "荀彧",
+    "郝昭"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "太刀",
+   "heroes": [
+    "SP太史慈",
+    "吕蒙",
+    "周瑜"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "大汉弓",
+   "heroes": [
+    "张机",
+    "朱儁",
+    "灵帝"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "蜀步",
+   "heroes": [
+    "刘备",
+    "赵云",
+    "黄月英"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "魏骑",
+   "heroes": [
+    "夏侯渊",
+    "曹操",
+    "荀彧"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "吴步",
+   "heroes": [
+    "周泰",
+    "大乔",
+    "陆抗"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "吴智",
+   "heroes": [
+    "张昭",
+    "陆逊",
+    "鲁肃"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "嘟嘟",
+   "heroes": [
+    "吕蒙",
+    "周瑜",
+    "陆逊"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "苦肉计",
+   "heroes": [
+    "周瑜",
+    "甘宁",
+    "黄盖"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "温侯无双队",
+   "heroes": [
+    "吕布",
+    "貂蝉",
+    "陈宫"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "吉祥三宝",
+   "heroes": [
+    "张宝",
+    "张梁",
+    "张角"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "三皇",
+   "heroes": [
+    "刘备",
+    "孙权",
+    "曹操"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "刺猬队",
+   "heroes": [
+    "夏侯惇",
+    "孙策",
+    "曹操"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "赵无敌",
+   "heroes": [
+    "张机",
+    "赵云",
+    "魏延"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "砍王",
+   "heroes": [
+    "曹操",
+    "马超",
+    "魏延"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "钢板队",
+   "heroes": [
+    "刘备",
+    "周泰",
+    "陆抗"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "打火机",
+   "heroes": [
+    "XP周瑜",
+    "张机",
+    "陆逊"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "禁疗队",
+   "heroes": [
+    "曹操",
+    "王异",
+    "荀彧"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "狗法官",
+   "heroes": [
+    "关羽",
+    "法正",
+    "荀彧"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "熊法官",
+   "heroes": [
+    "关羽",
+    "华雄",
+    "法正"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "雨化田",
+   "heroes": [
+    "关羽",
+    "华雄",
+    "田丰"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "马马曹",
+   "heroes": [
+    "曹操",
+    "马云禄",
+    "马岱"
+   ],
+   "tier": 1,
+   "sources": [
+    {
+     "title": "萌新入门·率土队伍名号注解",
+     "url": "https://m.ds.163.com/article/666047102b010419ca675af5",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "一夫菜刀",
+   "heroes": [
+    "张辽",
+    "曹操",
+    "马超"
+   ],
+   "tier": 3,
+   "sources": [
+    {
+     "title": "率土“攀登者”出场！黄忠到底凭什么“老当益壮”！",
+     "url": "https://stzb.163.com/strategy/wjxd/2019/10/07/21005_835911.html",
+     "date": "2019-10-07"
+    }
+   ]
+  },
+  {
+   "alias": "物理刀",
+   "heroes": [
+    "吕蒙",
+    "张辽",
+    "曹操"
+   ],
+   "tier": 3,
+   "sources": [
+    {
+     "title": "曹操配将思路",
+     "url": "https://m.ds.163.com/article/621f4b173408360001b3875f",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "蛮汉刺驾队",
+   "heroes": [
+    "周仓",
+    "沙摩柯",
+    "献帝"
+   ],
+   "tier": 3,
+   "sources": [
+    {
+     "title": "国服第一沙摩柯：爆头很爽，跟着学就完了",
+     "url": "https://m.ds.163.com/article/695e0d0967b5a37700621338",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "神兵大赏队",
+   "heroes": [
+    "李儒",
+    "灵帝",
+    "陆逊"
+   ],
+   "tier": 3,
+   "sources": [
+    {
+     "title": "武将志：李儒（暨张昭、李儒、吕蒙高红法刀队介绍）",
+     "url": "https://m.ds.163.com/article/5f818f1973b05107912cf9cd",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "alias": "核弹弓",
+   "heroes": [
+    "吕蒙",
+    "张宁",
+    "陈宫"
+   ],
+   "tier": 3,
+   "sources": [
+    {
+     "title": "五千字长文，法刀组建公式，附带每一个武将和阵容搭配的点评_来自大神率土之滨圈子",
+     "url": "https://ds.163.com/article/624743a734083600016249bb",
+     "date": ""
+    }
+   ]
+  }
+ ]
+}

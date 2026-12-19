@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f2f5f9" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="率土配将" />
+    <title>率土配将</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1220'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%237dd3fc' font-family='serif'%3E%E7%8E%87%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/web/styles.css" />
+    <link rel="stylesheet" href="/web/planAgent.css" />
+    <link rel="stylesheet" href="/web/corpus.css" />
+    <!-- 首屏前先定主题，避免闪色（青瓷=白天 / 玄墨=黑夜；6:00~18:00 白天）。
+         完整三档逻辑在 corpusView.ts，这里提前跑一次同样的判定。 -->
+    <script>
+      try {
+        var m = localStorage.getItem('cp-theme-mode') || 'auto';
+        var h = new Date().getHours();
+        var night = m === 'night' || (m === 'auto' && (h >= 18 || h < 6));
+        document.documentElement.dataset.theme = night ? 'xuanmo' : 'qingci';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module">
+      import { mountCorpusPlan } from '/web/corpusView.ts';
+      mountCorpusPlan(document.getElementById('app'));
+    </script>
+  </body>
+</html>

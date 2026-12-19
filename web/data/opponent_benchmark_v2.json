@@ -1,0 +1,3598 @@
+{
+ "version": "2026-12-03.1",
+ "baseVersion": "2026-10-10.1",
+ "note": "原固定 8 队 + 配方库分体系代表队（每体系按引擎排名取前 2，去重三将组合）；group=对手体系，便于分体系胜率统计",
+ "entries": [
+  {
+   "id": "bench-lvbu-zhangchunhua-zhenluo",
+   "note": "敌方·吕布张春华甄洛",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h479",
+      "level": 43,
+      "addAttack": 40,
+      "addStrategy": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "jifeng_ershi",
+       "sishuiguan"
+      ],
+      "traits": [
+       "齐射"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h29",
+      "level": 43,
+      "addAttack": 0,
+      "addStrategy": 0,
+      "addSpeed": 60,
+      "troopType": "archer",
+      "skillIds": [
+       "shiji",
+       "hunshui_moyu"
+      ],
+      "traits": [
+       "地利"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h15",
+      "level": 43,
+      "addAttack": 0,
+      "addStrategy": 60,
+      "troopType": "archer",
+      "skillIds": [
+       "fanji_zhence",
+       "zhanbi_duanjin"
+      ],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 150,
+     "strategy": 100,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   },
+   "group": "原固定集"
+  },
+  {
+   "id": "bench-zhangchunhua-yuejin-yujin",
+   "note": "敌方·张春华乐进于禁",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h29",
+      "level": 45,
+      "addAttack": 0,
+      "addStrategy": 0,
+      "addSpeed": 60,
+      "troopType": "archer",
+      "skillIds": [
+       "mizhen",
+       "luolei"
+      ],
+      "traits": [
+       "地利"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h685",
+      "level": 42,
+      "addAttack": 0,
+      "addStrategy": 0,
+      "addSpeed": 40,
+      "troopType": "infantry",
+      "skillIds": [
+       "baizhan_wuqie",
+       "yuzhan_yuyong"
+      ],
+      "traits": [
+       "利刃"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h796",
+      "level": 42,
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "yiyou_dailai",
+       "bubu_weiyin"
+      ],
+      "traits": [
+       "守备"
+      ],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 150,
+     "strategy": 100,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   },
+   "group": "原固定集"
+  },
+  {
+   "id": "bench-h90-caozhi-zhangliao",
+   "note": "敌方·太史慈曹植张辽",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h90",
+      "level": 40,
+      "addAttack": 40,
+      "addStrategy": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "dunbing_cuorui",
+       "wenjiu_zhanjiang"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h672",
+      "level": 41,
+      "addAttack": 0,
+      "addStrategy": 40,
+      "troopType": "cavalry",
+      "skillIds": [
+       "fanji_zhence",
+       "mizhen"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h27",
+      "level": 40,
+      "addAttack": 0,
+      "addStrategy": 0,
+      "addSpeed": 40,
+      "troopType": "cavalry",
+      "skillIds": [
+       "yangwei",
+       "dashang_sanjun"
+      ],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 150,
+     "strategy": 100,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   },
+   "group": "原固定集"
+  },
+  {
+   "id": "bench-zhurong-zhangliao-caocao",
+   "note": "敌方·祝融夫人张辽曹操",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h494",
+      "level": 44,
+      "addAttack": 60,
+      "addStrategy": 0,
+      "troopType": "infantry",
+      "secondaryTroop": "蛮兵",
+      "skillIds": [
+       "bingjin",
+       "jiji_qihou"
+      ],
+      "traits": [
+       "利刃"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h27",
+      "level": 42,
+      "addAttack": 0,
+      "addStrategy": 0,
+      "addSpeed": 40,
+      "troopType": "cavalry",
+      "skillIds": [
+       "fanji_zhence",
+       "changbing_fangzhen"
+      ],
+      "traits": [
+       "疾行"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 44,
+      "addAttack": 0,
+      "addStrategy": 40,
+      "troopType": "cavalry",
+      "skillIds": [
+       "dashang_sanjun",
+       "hunshui_moyu"
+      ],
+      "traits": [
+       "难测"
+      ],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 150,
+     "strategy": 100,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   },
+   "group": "原固定集"
+  },
+  {
+   "id": "bench-h90-zhangchunhua-zhoutai",
+   "note": "敌方·太史慈张春华周泰",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h90",
+      "level": 41,
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "xianqu_tuji",
+       "yangwei"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h29",
+      "level": 40,
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 60,
+      "troopType": "archer",
+      "skillIds": [
+       "shiji",
+       "qishu_zhechong"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h589",
+      "level": 41,
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "sanshu_qimou",
+       "qingnang_miyao"
+      ],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 150,
+     "strategy": 100,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   },
+   "group": "原固定集"
+  },
+  {
+   "id": "bench-h90-caozhi-guanyu",
+   "note": "敌方·太史慈曹植关羽",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h90",
+      "level": 42,
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "xianqu_tuji",
+       "wenjiu_zhanjiang"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h672",
+      "level": 42,
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "yanfen_jizhen",
+       "luolei"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h26",
+      "level": 42,
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "qingnang_miyao",
+       "lianzhan"
+      ],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 150,
+     "strategy": 100,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   },
+   "group": "原固定集"
+  },
+  {
+   "id": "bench-zhurong-lukang-caocao",
+   "note": "敌方·祝融夫人陆抗曹操",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h494",
+      "level": 41,
+      "addAttack": 60,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "xianqu_tuji",
+       "wenjiu_zhanjiang"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h574",
+      "level": 40,
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "wuxin_lianzhan",
+       "biqi_fengmang"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 41,
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "changbing_fangzhen"
+      ],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 150,
+     "strategy": 100,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   },
+   "group": "原固定集"
+  },
+  {
+   "id": "bench-xunyu-zhangchunhua-caocao",
+   "note": "敌方·荀彧张春华曹操",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h24",
+      "level": 44,
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhongmou_buxie",
+       "jishui_zhiji"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h29",
+      "level": 44,
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 60,
+      "troopType": "archer",
+      "skillIds": [
+       "luolei",
+       "zhanbi_duanjin"
+      ],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 44,
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "gongyin_bishi",
+       "qingnang_miyao"
+      ],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 150,
+     "strategy": 100,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   },
+   "group": "原固定集"
+  },
+  {
+   "id": "r2-img_69b04b33_20",
+   "note": "敌方·曹彰·曹操·夏侯惇",
+   "group": "攻其",
+   "sourceRecipe": "r_img_69b04b33_20",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h683",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "lingwu_kongxuan",
+       "yiji_dangqian"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "gongqi_bubei",
+       "fanji_zhence"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h449",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "yifudangguan",
+       "baizhan_wuqie"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_6a1d4b15_14",
+   "note": "敌方·曹彰·田丰·曹操魏骑",
+   "group": "攻其",
+   "sourceRecipe": "r_img_6a1d4b15_14",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h683",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "sishuiguan",
+       "lingwu_kongxuan"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h692",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "dashang_sanjun",
+       "shenbing_tianjiang"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "yifudangguan",
+       "fanji_zhence"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-y2602_simayi_leishi_pangliuma",
+   "note": "敌方·垒实·庞统刘备司马懿",
+   "group": "垒实",
+   "sourceRecipe": "r_y2602_simayi_leishi_pangliuma",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h477",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "shenmou_yuanlv",
+       "sanshu_qimou"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h16",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "leishi_yingji",
+       "lianzhong_dingqi"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h807",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "biqi_fengmang",
+       "wuxin_lianzhan"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-y2602_simayi_leishi_daqiao_zhangji__v1",
+   "note": "敌方·垒实·大乔张机司马懿（初版）",
+   "group": "垒实",
+   "sourceRecipe": "r_y2602_simayi_leishi_daqiao_zhangji__v1",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h619",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "shenmou_yuanlv",
+       "sanshu_qimou"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 60,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h526",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "zhengshi_zhibian",
+       "sanjun_zhizhong"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h807",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "leishi_yingji",
+       "hunshui_moyu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-shuxingdao",
+   "note": "敌方·属性刀",
+   "group": "战磐",
+   "sourceRecipe": "r_shuxingdao",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h794",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "shenmou_yuanlv",
+       "sanshu_qimou"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h474",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "zhongmou_buxie",
+       "heneishize"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 60,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h707",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "panzhen_shanshou"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-y2026_baizhan_xiahoudun",
+   "note": "敌方·百战·夏侯惇螃蟹队",
+   "group": "百战",
+   "sourceRecipe": "r_y2026_baizhan_xiahoudun",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h24",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "bugong",
+       "sanshu_qimou"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "gongqi_bubei",
+       "hunshui_moyu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h449",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "yifudangguan",
+       "baizhan_wuqie"
+      ],
+      "addAttack": 0,
+      "addDefense": 45,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-y2026_baizhan_yuanshu__alt1",
+   "note": "敌方·百战·袁术张机典韦铁王八（刘备 下替版）",
+   "group": "百战",
+   "sourceRecipe": "r_y2026_baizhan_yuanshu__alt1",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h790",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "shengdi_yiqiang",
+       "hezong_lianheng"
+      ],
+      "addAttack": 0,
+      "addDefense": 45,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h16",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "biqi_fengmang",
+       "lianzhong_dingqi"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h769",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "baizhan_wuqie",
+       "yuzhan_yuyong"
+      ],
+      "addAttack": 0,
+      "addDefense": 45,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-y2026_shenshang_liuhui",
+   "note": "敌方·神赏·刘徽吕蒙黄盖法刀",
+   "group": "神赏",
+   "sourceRecipe": "r_y2026_shenshang_liuhui",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h814",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "shenbing_tianjiang",
+       "qiqin_qizong"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h35",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "fanji_zhence",
+       "heneishize"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h783",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "xianqu_tuji",
+       "shiwu_xudong"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-txt_69ddec3a_03",
+   "note": "敌方·魏延鬼神刀（鬼吕·魏延·曹操）",
+   "group": "神赏",
+   "sourceRecipe": "r_txt_69ddec3a_03",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h479",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "lingwu_kongxuan",
+       "sishuiguan"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h649",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "panzhen_shanshou"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "shenbing_tianjiang",
+       "dashang_sanjun"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-g024_3",
+   "note": "敌方·关银屏·妲己（阵容三）",
+   "group": "未标体系",
+   "sourceRecipe": "r_g024_3",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h72",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "yiji_dangqian",
+       "jishi"
+      ],
+      "addAttack": 60,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h16",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "taoyuanjieyi",
+       "chongzheng_qigu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h372",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "leishi_yingji",
+       "bubu_weiyin"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 60,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-guide_062",
+   "note": "敌方·流氓吕（吕布张机孙权）",
+   "group": "未标体系",
+   "sourceRecipe": "r_guide_062",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h479",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "yiji_dangqian",
+       "yuzhan_yuyong"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h526",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "zhengshi_zhibian",
+       "sanjun_zhizhong"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h30",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "leishi_yingji",
+       "hunshui_moyu"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-guilv_liumang_zhenluo",
+   "note": "敌方·鬼吕流氓·甄洛版（无张机）",
+   "group": "流氓",
+   "sourceRecipe": "r_guilv_liumang_zhenluo",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h479",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "jishi",
+       "yiji_dangqian"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h15",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "sanjun_zhizhong"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h30",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "hunshui_moyu",
+       "shiji"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 45,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-txt_69ad3946_06",
+   "note": "敌方·司马徽流氓队（赵云·司马徽·孙权）",
+   "group": "流氓",
+   "sourceRecipe": "r_txt_69ad3946_06",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h21",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "yiji_dangqian",
+       "jishi"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h811",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "yuanjun_mice",
+       "zhanbi_duanjin"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h30",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "shiji",
+       "hunshui_moyu"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_69f9f1ca_07",
+   "note": "敌方·庞统·刘备·赵云蜀步",
+   "group": "肉步",
+   "sourceRecipe": "r_img_69f9f1ca_07",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h477",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "birui_zhiqi",
+       "youdi_shenru"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h16",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "biqi_fengmang",
+       "lianzhong_dingqi"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h21",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "leishi_yingji",
+       "jianzu_budai"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_690d7463_04",
+   "note": "敌方·黄月英·卫瓘·周泰",
+   "group": "肉步",
+   "sourceRecipe": "r_img_690d7463_04",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h20",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "huangyi_liuli",
+       "biqi_fengmang"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h707",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "bubu_weiyin",
+       "yaoshu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h589",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "xuefen_duanbing",
+       "yuzhan_yuyong"
+      ],
+      "addAttack": 0,
+      "addDefense": 45,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-wugong_heyi",
+   "note": "敌方·吴弓·鹤翼分兵",
+   "group": "吴弓",
+   "sourceRecipe": "r_wugong_heyi",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h90",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "xianqu_tuji",
+       "jiji_qihou"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h31",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "shenbing_tianjiang",
+       "dashang_sanjun"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h35",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "heyi",
+       "biqi_fengmang"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-wugong_sp_taishici",
+   "note": "敌方·太刀",
+   "group": "吴弓",
+   "sourceRecipe": "r_wugong_sp_taishici",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h102003",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "xianqu_tuji",
+       "xiaoxiong"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h35",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "fanji_zhence",
+       "jueshui_edi"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h31",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "shenbing_tianjiang",
+       "dashang_sanjun"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-txt_69302726_01",
+   "note": "敌方·断手流程昱魏智（荀彧·程昱·郭嘉·艮止版）",
+   "group": "魏智",
+   "sourceRecipe": "r_txt_69302726_01",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h24",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "lingwu_kongxuan",
+       "shimian_maifu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h787",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "huoshaolianying",
+       "shiji"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h476",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "leishi_yingji",
+       "dangyangqiao"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 45,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-weizhi_zhanpan",
+   "note": "敌方·贾诩魏智·战磐久战",
+   "group": "魏智",
+   "sourceRecipe": "r_weizhi_zhanpan",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h24",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhongmou_buxie",
+       "sanshu_qimou"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h618",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "jiuzhan_shumou",
+       "heneishize"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h476",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "panzhen_shanshou"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 45,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-taijian_wangyun__alt1",
+   "note": "敌方·太监队·王允版（李儒 下替版）",
+   "group": "太监队",
+   "sourceRecipe": "r_taijian_wangyun__alt1",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h604",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "sanshu_qimou",
+       "zhongmou_buxie"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h2",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "shiji",
+       "hunshui_moyu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h15",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "fanji_zhence"
+      ],
+      "addAttack": 0,
+      "addDefense": 45,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-taijian_liru__alt3",
+   "note": "敌方·太监队·李儒（始计浑水 + 战磐）（孙尚香 下替版）",
+   "group": "太监队",
+   "sourceRecipe": "r_taijian_liru__alt3",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h36",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "jishi",
+       "yiji_dangqian"
+      ],
+      "addAttack": 60,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h2",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "shiji",
+       "hunshui_moyu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h15",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "panzhen_shanshou"
+      ],
+      "addAttack": 0,
+      "addDefense": 45,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-cs_00df8pn",
+   "note": "敌方·语料·华雄甄洛祝融夫人",
+   "group": "斩龙刀",
+   "sourceRecipe": "r_cs_00df8pn",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h15",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "panzhen_shanshou",
+       "shenbing_tianjiang"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 60,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h647",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "fanji_zhence"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h494",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "xianqu_tuji",
+       "sanjun_qichu"
+      ],
+      "addAttack": 60,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-zhanlongdao_wanzheng",
+   "note": "敌方·斩龙刀·完全体",
+   "group": "斩龙刀",
+   "sourceRecipe": "r_zhanlongdao_wanzheng",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h494",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "xianqu_tuji",
+       "sanjun_qichu"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h647",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "henge",
+       "fanji_zhence"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "shenbing_tianjiang",
+       "dashang_sanjun"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_69ef2bc1_02",
+   "note": "敌方·庞统·冯嫽·董卓",
+   "group": "形兵",
+   "sourceRecipe": "r_img_69ef2bc1_02",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h477",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "sanshu_qimou",
+       "shenmou_yuanlv"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h812",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhengshi_zhibian",
+       "libing_mousheng"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 60,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h480",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "leishi_yingji",
+       "yaoshu"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_695e0d09_01",
+   "note": "敌方·沙摩柯·周仓·献帝形兵",
+   "group": "形兵",
+   "sourceRecipe": "r_img_695e0d09_01",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h524",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "shengbing_qiuzhan",
+       "jishi"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h691",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "fanji_zhence",
+       "xingbing_zhiji"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h795",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "danqijiuzhu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-y2602_simayi_fadao_hxunyu_jushou",
+   "note": "敌方·法刀·汉荀彧司马懿沮授",
+   "group": "法刀",
+   "sourceRecipe": "r_y2602_simayi_fadao_hxunyu_jushou",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h794",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "dashang_sanjun",
+       "bugong"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h807",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "shenbing_tianjiang",
+       "jueshui_edi"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h771",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "kongcheng",
+       "fanji_zhence"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_6a66f50a_10",
+   "note": "敌方·司马师·司马懿·司马炎",
+   "group": "法刀",
+   "sourceRecipe": "r_img_6a66f50a_10",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h701",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "dingzujiangdong",
+       "sanshu_qimou"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h807",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "jiuzhan_shumou",
+       "wuxin_lianzhan"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h703",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "leishi_yingji",
+       "dangyangqiao"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_6aa3651f_44",
+   "note": "敌方·曹纯·张辽·文鸯",
+   "group": "菜刀",
+   "sourceRecipe": "r_img_6aa3651f_44",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h498",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "gongqi_bubei",
+       "changbing_fangzhen"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h27",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "weizhen_xiaoyao",
+       "chengsheng_zhuiji"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 40,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h704",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "xiaoxiong",
+       "jishi"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_6aa3651f_34",
+   "note": "敌方·一夫菜刀",
+   "group": "菜刀",
+   "sourceRecipe": "r_img_6aa3651f_34",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h13",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "xiansheng_duoren",
+       "chengsheng_zhuiji"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h27",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "gongqi_bubei",
+       "chue_wujin"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 40,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "danqijiuzhu",
+       "fanji_zhence"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-txt_69ddec3a_05",
+   "note": "敌方·鬼吕·冯嫽·典韦（物理克星）",
+   "group": "黑科技",
+   "sourceRecipe": "r_txt_69ddec3a_05",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h479",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "lingwu_kongxuan",
+       "jishi"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h812",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "hezong_lianheng",
+       "zhengshi_zhibian"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 60,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h769",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "baizhan_wuqie",
+       "yifudangguan"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-txt_6a146116_03",
+   "note": "敌方·形兵典韦（鬼吕·曹纯·典韦）",
+   "group": "黑科技",
+   "sourceRecipe": "r_txt_6a146116_03",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h479",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "sishuiguan",
+       "jishi"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h498",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "fanji_zhence",
+       "gongqi_bubei"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h769",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "xingbing_zhiji",
+       "kongcheng"
+      ],
+      "addAttack": 0,
+      "addDefense": 45,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-guide_072",
+   "note": "敌方·SP赵云·网红队",
+   "group": "网红队",
+   "sourceRecipe": "r_guide_072",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h102001",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "shengbing_qiuzhan",
+       "yuzhan_yuyong"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h5",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "zhiji_zhibi",
+       "sanjun_zhizhong"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h526",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "leishi_yingji",
+       "dangyangqiao"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-cs_0msx4so",
+   "note": "敌方·语料·吕布孙权甘宁",
+   "group": "网红队",
+   "sourceRecipe": "r_cs_0msx4so",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h3",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "wanjian_qifa",
+       "xingbing_liezhen"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h30",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "cuoshou_buji",
+       "luolei"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h34",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "qizheng_zhishi",
+       "zhantie"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_696e1a22_02",
+   "note": "敌方·董卓·庞德·张机白嫖",
+   "group": "白嫖",
+   "sourceRecipe": "r_img_696e1a22_02",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h480",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "huima",
+       "leishi_yingji"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h586",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "chue_wujin",
+       "bingui_shensu"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h526",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "zhiji_zhibi",
+       "wuxin_lianzhan"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_696e1a22_11",
+   "note": "敌方·董卓·庞德·何太后白嫖",
+   "group": "白嫖",
+   "sourceRecipe": "r_img_696e1a22_11",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h480",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "huima",
+       "leishi_yingji"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h586",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "qiongzui_mengda",
+       "bingui_shensu"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h37",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "biqi_fengmang",
+       "zhiji_zhibi"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 60,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-txt_69ddec3a_02",
+   "note": "敌方·鬼吕撸铁（鬼吕·木鹿大王·曹操）",
+   "group": "撸铁",
+   "sourceRecipe": "r_txt_69ddec3a_02",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h479",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "yiji_dangqian",
+       "jishi"
+      ],
+      "addAttack": 45,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h452",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "jueshui_edi",
+       "hunshui_moyu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "gongqi_bubei"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-img_69fe871b_00",
+   "note": "敌方·荀彧·木鹿大王·曹操撸铁",
+   "group": "撸铁",
+   "sourceRecipe": "r_img_69fe871b_00",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h794",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "zhongmou_buxie",
+       "sanshu_qimou"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h452",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "gongqi_bubei",
+       "hunshui_moyu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h23",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "fanji_zhence",
+       "leishi_yingji"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 45,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-cs_1p23oo1",
+   "note": "敌方·语料·关羽张飞法正",
+   "group": "五虎",
+   "sourceRecipe": "r_cs_1p23oo1",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h22",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "mouding_houdong",
+       "yiji_dangqian"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h451",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "shiji",
+       "quanjun_tuji"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h582",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "fengshi"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-cs_0le1r10",
+   "note": "敌方·语料·关羽沙摩柯法正",
+   "group": "五虎",
+   "sourceRecipe": "r_cs_0le1r10",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h451",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "mouding_houdong",
+       "quanjun_tuji"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h524",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "jishi",
+       "yuzhan_yuyong"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h582",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "bairen",
+       "wuxin_lianzhan"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-cs_0junq5t",
+   "note": "敌方·语料·SP徐庶关羽马岱",
+   "group": "蜀骑",
+   "sourceRecipe": "r_cs_0junq5t",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h451",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "mouding_houdong",
+       "quanjun_tuji"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h615",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "zhanbi_duanjin",
+       "panzhen_shanshou"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h534",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "jizhan",
+       "wenfa"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-cs_16ffd8r",
+   "note": "敌方·语料·严颜关羽刘备",
+   "group": "蜀骑",
+   "sourceRecipe": "r_cs_16ffd8r",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h16",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "chongzheng_qigu",
+       "yaoshu"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h631",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "yifudangguan",
+       "bairen"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h451",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "mouding_houdong",
+       "yiji_dangqian"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-cs_1dgospn",
+   "note": "敌方·语料·庞德张机马超",
+   "group": "爷爷队",
+   "sourceRecipe": "r_cs_1dgospn",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h526",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "shushu",
+       "qiongzui_mengda"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h586",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "bairen",
+       "fanjian"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h13",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "huima",
+       "bubu_weiyin"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-cs_1863sid",
+   "note": "敌方·语料·庞德祝融夫人董卓",
+   "group": "肉刀",
+   "sourceRecipe": "r_cs_1863sid",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h480",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "fanjian",
+       "yaoshu"
+      ],
+      "addAttack": 0,
+      "addDefense": 40,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h494",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "jianzu_budai",
+       "huima"
+      ],
+      "addAttack": 60,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h586",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "gongqi_bubei",
+       "bairen"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  },
+  {
+   "id": "r2-cs_1wb6ain",
+   "note": "敌方·语料·孙权孙策甘宁",
+   "group": "都督",
+   "sourceRecipe": "r_cs_1wb6ain",
+   "cfg": {
+    "slots": [
+     {
+      "heroId": "h450",
+      "level": 45,
+      "redness": 0,
+      "troopType": "cavalry",
+      "skillIds": [
+       "shanbing_bugua",
+       "yuzhan_yuyong"
+      ],
+      "addAttack": 0,
+      "addDefense": 0,
+      "addStrategy": 40,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h34",
+      "level": 45,
+      "redness": 0,
+      "troopType": "infantry",
+      "skillIds": [
+       "zhantie",
+       "pohun"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     },
+     {
+      "heroId": "h30",
+      "level": 45,
+      "redness": 0,
+      "troopType": "archer",
+      "skillIds": [
+       "xingbing_zhiji",
+       "jifeng_xunlei"
+      ],
+      "addAttack": 40,
+      "addDefense": 0,
+      "addStrategy": 0,
+      "addSpeed": 0,
+      "traits": [],
+      "treasure": null
+     }
+    ],
+    "morale": 120,
+    "enemy": {
+     "defense": 60,
+     "strategy": 60,
+     "troopType": "infantry"
+    },
+    "rounds": 8,
+    "manual": {
+     "boostCaused": 0,
+     "boostTaken": 0,
+     "reduce": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>builtin 别名回正名 + 同链重复去重 · 2026-12-17</title>
+<style>
+:root{--fg:#1f2428;--mut:#5b6570;--line:#d8dee4;--bg:#fff;--soft:#f6f8fa}
+*{box-sizing:border-box}body{margin:0;background:#eef1f4;color:var(--fg);font:14px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:22px 18px 60px}
+h1{font-size:22px;margin:6px 0 4px} h2{font-size:17px;margin:24px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.sub{color:var(--mut);font-size:13px;margin:0 0 10px}
+.hero{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.kpis{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.kpi{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px} .kpi b{font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--bg);font-size:13px}
+th,td{border:1px solid var(--line);padding:5px 7px;vertical-align:top;text-align:left} th{background:var(--soft)}
+td.num{text-align:right;font-variant-numeric:tabular-nums} td.sm{font-size:12px;color:var(--mut)}
+code{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:0 4px;font:12px ui-monospace,Consolas,monospace}
+.pick{display:inline-flex;gap:6px;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:5px 9px;margin:4px 6px 4px 0;font-size:13px}
+textarea{width:100%;min-height:110px;font:12px ui-monospace,Consolas,monospace;border:1px solid var(--line);border-radius:6px;padding:8px;margin-top:6px}
+button{font:13px inherit;border:1px solid #c4cbd3;background:#fff;border-radius:6px;padding:5px 10px;cursor:pointer} button:hover{background:#f0f6ff;border-color:#60a5fa}
+#selftest{display:none;white-space:pre-wrap;font:12px ui-monospace,Consolas,monospace;margin-top:10px;background:#f0fdf4;border:1px solid #bbf7d0;padding:8px;border-radius:6px}
+ul{margin:6px 0 0 18px;padding:0} li{margin:3px 0}
+</style></head><body><main>
+<h1>builtin 别名回正名 + 同链重复去重 · 2026-12-17</h1>
+<p class="sub">数据 <code>web/data/guides/verified_teams.json</code> v47（1069 队）｜ 备份 <code>verified_teams.json.bak-20261217-before-alias</code> / <code>…-before-dedup</code>｜ 用户裁定：① builtin 别名一次修 ② 同链重复立刻合并删</p>
+<div class="hero">
+  <div class="kpis">
+    <div class="kpi">builtin 别名命中 <b>54</b> 槽 · 别名 <b>9</b> 类</div>
+    <div class="kpi">A/B 改 priority <b>20</b> 槽 → 名次作废待重跑</div>
+    <div class="kpi">C 只登记备选 <b>4</b> 槽（不动 priority）</div>
+    <div class="kpi">D 清 builtin 残留 <b>46</b> 槽（零评分变化）</div>
+    <div class="kpi">vt-589 系已补齐 <b>8</b> 支（vt-674..681，中军 水淹七军+焰焚箕轸）</div>
+    <div class="kpi">同链重复下架 <b>5</b> 支</div>
+    <div class="kpi">队列 1069 队：已排名 <b>946</b> · 待重跑 <b>100</b> · engineNote <b>23</b> · delisted <b>73</b></div>
+    <div class="kpi">硬闸 HITS <b>39</b> 不变 · vitest <b>809 / 809 全绿</b>（原 1 红消除）</div>
+  </div>
+  <p class="sub" style="margin:0"><b>builtin</b> 是解析残留字段（<code>cleanBlocks.ts</code>：注册表外的词记为 builtin）——原文里的黑话/简称（大火、草木皆兵、垒石迎击…）不在战法库 → 被丢进 builtin，对应那本战法从 priority 里消失（或被错映射成别的战法）。本次按官方「率土术语集锦」核对后，全部改回战法库正名。</p>
+</div>
+
+<h2>一、别名表（原文黑话 → 战法库正名）</h2>
+<div class="hero"><table><thead><tr><th>原文写法</th><th>战法库正名</th><th>改前命中槽</th></tr></thead><tbody><tr><td><b>大火</b></td><td><b>焰焚箕轸</b></td><td class='num'>16</td></tr><tr><td><b>草木皆兵</b></td><td><b>利兵谋胜</b></td><td class='num'>14</td></tr><tr><td><b>垒石迎击</b></td><td><b>垒实迎击</b></td><td class='num'>8</td></tr><tr><td><b>深谋</b></td><td><b>深谋远虑</b></td><td class='num'>8</td></tr><tr><td><b>楚歌</b></td><td><b>楚歌四起</b></td><td class='num'>8</td></tr><tr><td><b>战必</b></td><td><b>战必断金</b></td><td class='num'>8</td></tr><tr><td><b>百战</b></td><td><b>百战精兵</b></td><td class='num'>8</td></tr><tr><td><b>安抚</b></td><td><b>安抚军心</b></td><td class='num'>8</td></tr><tr><td><b>大水</b></td><td><b>水淹七军</b></td><td class='num'>8</td></tr></tbody></table>
+<p class="sub" style="margin:6px 0 0">核实来源：网易官方「率土术语集锦」——「战必=战必断金」「大水=水淹七军」「大火=焰焚箕轸」；其余为原文/战法库交叉核对。草木皆兵=利兵谋胜 由用户指出（此前误判为「不在库」而挂 builtin）。</p></div>
+
+<h2>二、A/B 类 · 改了 priority（20 槽，评分变 → 名次作废 + _pendingRank）</h2>
+<div class="hero"><table><thead><tr><th>队 id</th><th>名称</th><th>位置</th><th>武将</th><th>改前 priority</th><th>改后 priority</th><th>原文依据</th></tr></thead><tbody><tr data-ab='1'><td><code>vt-463</code></td><td>张机·貂蝉·贾诩（配法3）</td><td>前锋</td><td>张机</td><td>健卒不殆 + 三军之众</td><td>健卒不殆 + 利兵谋胜</td><td class='sm'>原文「张机（前锋）：【健卒不殆】+ 【草木皆兵】/【三军之众】」→ 主选=草木皆兵(=利兵谋胜)，三军之众是备选（原 priority 误取备选；备选记 note）</td></tr><tr data-ab='1'><td><code>vt-467</code></td><td>张机·孙权·吕布（配法5）</td><td>前锋</td><td>张机</td><td>健卒不殆 + 三军之众</td><td>健卒不殆 + 利兵谋胜</td><td class='sm'>原文「张机（前锋）：【健卒不殆】+【草木皆兵】/【三军之众】」→ 同 vt-463</td></tr><tr data-ab='1'><td><code>vt-474</code></td><td>甄洛·张宁·贾诩（配法2）</td><td>中军</td><td>张宁</td><td>众谋不懈</td><td>众谋不懈 + 利兵谋胜</td><td class='sm'>原文「中军张宁：【众谋不懈】+【草木皆兵】」→ 缺第2本 利兵谋胜</td></tr><tr data-ab='1'><td><code>vt-475</code></td><td>黄月英·十常侍·蔡文姬（配法2）</td><td>前锋</td><td>黄月英</td><td>重整旗鼓</td><td>利兵谋胜 + 重整旗鼓</td><td class='sm'>原文「前锋黄月英：【草木皆兵】+【重整旗鼓】」→ 缺第1本 利兵谋胜</td></tr><tr data-ab='1'><td><code>vt-480</code></td><td>关银屏·张机·妲己（配法3）</td><td>前锋</td><td>妲己</td><td>步步为营</td><td>垒实迎击 + 步步为营</td><td class='sm'>原文「前锋妲己：【垒石迎击】+【步步为营】」→ 缺第1本 垒实迎击（顺带留 builtin「转“重步兵”」）</td></tr><tr data-ab='1'><td><code>vt-481</code></td><td>关银屏·刘备·妲己（配法2）</td><td>前锋</td><td>妲己</td><td>步步为营</td><td>垒实迎击 + 步步为营</td><td class='sm'>原文「前锋妲己：【垒石迎击】+【步步为营】」→ 缺第1本 垒实迎击</td></tr><tr data-ab='1'><td><code>vt-495</code></td><td>孙策·大乔·孙权</td><td>中军</td><td>大乔</td><td>河内世泽 + 绝水遏敌 + 无心恋战 + 避其锋芒 + 战必断金 + 反计之策</td><td>利兵谋胜 + 河内世泽</td><td class='sm'>原文「大乔（中军）…：【草木皆兵】+【河内世泽】/【绝水遏敌】/【无心恋战】/【避其锋芒】/【战必断金】/【反计之策】」→ 首格 利兵谋胜 缺失，第2格主选 河内世泽（其余 5 项记 note 备选；原 priority 6 项一并收敛为 2 项）</td></tr><tr data-ab='1'><td><code>vt-506</code></td><td>张宁·张机·吕布（配法2）</td><td>前锋</td><td>张宁</td><td>始计</td><td>始计 + 利兵谋胜</td><td class='sm'>原文「张宁（前锋）：【始计】+【草木皆兵】」→ 缺第2本 利兵谋胜</td></tr><tr data-ab='1'><td><code>vt-507</code></td><td>张机·貂蝉·贾诩（配法2）</td><td>前锋</td><td>张机</td><td>健卒不殆</td><td>健卒不殆 + 利兵谋胜</td><td class='sm'>原文「张机（前锋）：【健卒不殆】+【草木皆兵】」→ 缺第2本 利兵谋胜</td></tr><tr data-ab='1'><td><code>vt-568</code></td><td>刘表·郝昭·郭嘉</td><td>前锋</td><td>刘表</td><td>步步为营</td><td>垒实迎击 + 步步为营</td><td class='sm'>原文「前锋刘表【垒石迎击】【步步为营】」→ 缺第1本 垒实迎击</td></tr><tr data-ab='1'><td><code>vt-575</code></td><td>赵云·郝昭·刘备（配法7）</td><td>前锋</td><td>赵云</td><td>健卒不殆</td><td>垒实迎击 + 健卒不殆</td><td class='sm'>原文「前锋赵云【垒石迎击】【健卒不殆】」→ 缺第1本 垒实迎击</td></tr><tr data-ab='1'><td><code>vt-579</code></td><td>妲己·郝昭·蔡文姬</td><td>前锋</td><td>妲己</td><td>步步为营</td><td>垒实迎击 + 步步为营</td><td class='sm'>原文「前锋妲己【垒石迎击】【步步为营】」→ 缺第1本 垒实迎击</td></tr><tr data-ab='1'><td><code>vt-544</code></td><td>褒姒·孙鲁班·貂蝉（配法3）</td><td>中军</td><td>孙鲁班</td><td>火烧连营 + 美人计</td><td>焰焚箕轸 + 美人计</td><td class='sm'>原文「中军：孙鲁班 ：大火、美人计」→ 大火=焰焚箕轸（官方术语：大火指焰焚箕轸），原数据把「大火」错写成 火烧连营</td></tr><tr data-ab='1'><td><code>vt-602</code></td><td>褒姒·孙鲁班·貂蝉（配法4）</td><td>中军</td><td>孙鲁班</td><td>火烧连营 + 美人计</td><td>焰焚箕轸 + 美人计</td><td class='sm'>原文「中军：孙鲁班 ：大火、美人计」→ 大火=焰焚箕轸（官方术语：大火指焰焚箕轸），原数据把「大火」错写成 火烧连营</td></tr><tr data-ab='1'><td><code>vt-603</code></td><td>褒姒·孙鲁班·貂蝉（配法5）</td><td>中军</td><td>孙鲁班</td><td>火烧连营 + 美人计</td><td>焰焚箕轸 + 美人计</td><td class='sm'>原文「中军：孙鲁班 ：大火、美人计」→ 大火=焰焚箕轸（官方术语：大火指焰焚箕轸），原数据把「大火」错写成 火烧连营</td></tr><tr data-ab='1'><td><code>vt-604</code></td><td>褒姒·孙鲁班·貂蝉（配法6）</td><td>中军</td><td>孙鲁班</td><td>火烧连营 + 美人计</td><td>焰焚箕轸 + 美人计</td><td class='sm'>原文「中军：孙鲁班 ：大火、美人计」→ 大火=焰焚箕轸（官方术语：大火指焰焚箕轸），原数据把「大火」错写成 火烧连营</td></tr><tr data-ab='1'><td><code>vt-605</code></td><td>褒姒·孙鲁班·貂蝉（配法7）</td><td>中军</td><td>孙鲁班</td><td>火烧连营 + 美人计</td><td>焰焚箕轸 + 美人计</td><td class='sm'>原文「中军：孙鲁班 ：大火、美人计」→ 大火=焰焚箕轸（官方术语：大火指焰焚箕轸），原数据把「大火」错写成 火烧连营</td></tr><tr data-ab='1'><td><code>vt-606</code></td><td>褒姒·孙鲁班·貂蝉（配法8）</td><td>中军</td><td>孙鲁班</td><td>火烧连营 + 美人计</td><td>焰焚箕轸 + 美人计</td><td class='sm'>原文「中军：孙鲁班 ：大火、美人计」→ 大火=焰焚箕轸（官方术语：大火指焰焚箕轸），原数据把「大火」错写成 火烧连营</td></tr><tr data-ab='1'><td><code>vt-607</code></td><td>褒姒·孙鲁班·貂蝉（配法9）</td><td>中军</td><td>孙鲁班</td><td>火烧连营 + 美人计</td><td>焰焚箕轸 + 美人计</td><td class='sm'>原文「中军：孙鲁班 ：大火、美人计」→ 大火=焰焚箕轸（官方术语：大火指焰焚箕轸），原数据把「大火」错写成 火烧连营</td></tr><tr data-ab='1'><td><code>vt-608</code></td><td>褒姒·孙鲁班·貂蝉（配法10）</td><td>中军</td><td>孙鲁班</td><td>火烧连营 + 美人计</td><td>焰焚箕轸 + 美人计</td><td class='sm'>原文「中军：孙鲁班 ：大火、美人计」→ 大火=焰焚箕轸（官方术语：大火指焰焚箕轸），原数据把「大火」错写成 火烧连营</td></tr></tbody></table>
+<p class="sub" style="margin:6px 0 0">其中 vt-544 / vt-602..608（8 支）为<b>错映射修复</b>：原文「中军：孙鲁班：大火、美人计」被写成 <code>火烧连营</code>，按术语表 大火=焰焚箕轸 改回（火烧连营 是另一本战法）。vt-463/467 原文「【健卒不殆】+【草木皆兵】/【三军之众】」→ 主选=利兵谋胜，原 priority 误取备选 三军之众（备选记入 <code>_builtinAliasFix.ev</code>）。vt-495 原 6 项候选收敛为 2 项（利兵谋胜 + 河内世泽，备选 5 项记 note）。</p></div>
+
+<h2>三、C 类 · 多选一只登记备选，priority 不动（4 槽，名次保留）</h2>
+<div class="hero"><table><thead><tr><th>队 id</th><th>名称</th><th>位置</th><th>武将</th><th>别名</th><th>正名</th><th>原文依据</th></tr></thead><tbody><tr data-c='1'><td><code>vt-464</code></td><td>张机·黄月英·马云禄（配法3）</td><td>前锋</td><td>张机</td><td>草木皆兵</td><td>利兵谋胜</td><td class='sm'>原文「前锋张机：【健卒不殆】/【垒实迎击】/【草木皆兵】」三选一；priority 已含前两项，利兵谋胜=第三候选</td></tr><tr data-c='1'><td><code>vt-487</code></td><td>孙权·张机·关银屏（配法5）</td><td>中军</td><td>张机</td><td>草木皆兵</td><td>利兵谋胜</td><td class='sm'>原文「中军：张机【重整旗鼓】/【草木皆兵】/【三军之众】」三选一；priority 已含重整旗鼓+三军之众</td></tr><tr data-c='1'><td><code>vt-488</code></td><td>庞统·张机·关银屏（配法2）</td><td>中军</td><td>张机</td><td>草木皆兵</td><td>利兵谋胜</td><td class='sm'>原文「中军：张机【重整旗鼓】/【草木皆兵】/【三军之众】」三选一；同 vt-487</td></tr><tr data-c='1'><td><code>vt-577</code></td><td>董卓·郝昭·刘备（配法2）</td><td>中军</td><td>郝昭</td><td>草木皆兵</td><td>利兵谋胜</td><td class='sm'>原文「中军郝昭【妖术】【绝水遏敌】/【草木皆兵】」→ 第2格 主选=绝水遏敌（已在位），利兵谋胜=备选</td></tr></tbody></table></div>
+
+<h2>四、D 类 · 清 builtin 残留（46 槽，正名已在 priority / 同系列其它配法已覆盖 → 零评分变化）</h2>
+<div class="hero"><table><thead><tr><th>队 id</th><th>位置</th><th>武将</th><th>移除的 builtin 别名项</th></tr></thead><tbody><tr data-d='1'><td><code>vt-463</code></td><td>前锋</td><td>张机</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-464</code></td><td>前锋</td><td>张机</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-467</code></td><td>前锋</td><td>张机</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-474</code></td><td>中军</td><td>张宁</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-475</code></td><td>前锋</td><td>黄月英</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-480</code></td><td>前锋</td><td>妲己</td><td>垒石迎击</td></tr><tr data-d='1'><td><code>vt-481</code></td><td>前锋</td><td>妲己</td><td>垒石迎击</td></tr><tr data-d='1'><td><code>vt-487</code></td><td>中军</td><td>张机</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-488</code></td><td>中军</td><td>张机</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-495</code></td><td>中军</td><td>大乔</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-504</code></td><td>前锋</td><td>贾诩</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-506</code></td><td>前锋</td><td>张宁</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-507</code></td><td>前锋</td><td>张机</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-512</code></td><td>前锋</td><td>皇甫嵩</td><td>垒石迎击</td></tr><tr data-d='1'><td><code>vt-540</code></td><td>前锋</td><td>妲己</td><td>垒石迎击</td></tr><tr data-d='1'><td><code>vt-544</code></td><td>大营</td><td>褒姒</td><td>深谋 / 楚歌</td></tr><tr data-d='1'><td><code>vt-544</code></td><td>中军</td><td>孙鲁班</td><td>大火</td></tr><tr data-d='1'><td><code>vt-544</code></td><td>前锋</td><td>貂蝉</td><td>战必 / 百战 / 安抚</td></tr><tr data-d='1'><td><code>vt-564</code></td><td>前锋</td><td>严颜</td><td>垒石迎击</td></tr><tr data-d='1'><td><code>vt-568</code></td><td>前锋</td><td>刘表</td><td>垒石迎击</td></tr><tr data-d='1'><td><code>vt-575</code></td><td>前锋</td><td>赵云</td><td>垒石迎击</td></tr><tr data-d='1'><td><code>vt-577</code></td><td>中军</td><td>郝昭</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-579</code></td><td>前锋</td><td>妲己</td><td>垒石迎击</td></tr><tr data-d='1'><td><code>vt-584</code></td><td>前锋</td><td>吕蒙</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-587</code></td><td>前锋</td><td>吕蒙</td><td>草木皆兵</td></tr><tr data-d='1'><td><code>vt-602</code></td><td>大营</td><td>褒姒</td><td>深谋 / 楚歌</td></tr><tr data-d='1'><td><code>vt-602</code></td><td>中军</td><td>孙鲁班</td><td>大火</td></tr><tr data-d='1'><td><code>vt-602</code></td><td>前锋</td><td>貂蝉</td><td>战必 / 百战 / 安抚</td></tr><tr data-d='1'><td><code>vt-603</code></td><td>大营</td><td>褒姒</td><td>深谋 / 楚歌</td></tr><tr data-d='1'><td><code>vt-603</code></td><td>中军</td><td>孙鲁班</td><td>大火</td></tr><tr data-d='1'><td><code>vt-603</code></td><td>前锋</td><td>貂蝉</td><td>战必 / 百战 / 安抚</td></tr><tr data-d='1'><td><code>vt-604</code></td><td>大营</td><td>褒姒</td><td>深谋 / 楚歌</td></tr><tr data-d='1'><td><code>vt-604</code></td><td>中军</td><td>孙鲁班</td><td>大火</td></tr><tr data-d='1'><td><code>vt-604</code></td><td>前锋</td><td>貂蝉</td><td>战必 / 百战 / 安抚</td></tr><tr data-d='1'><td><code>vt-605</code></td><td>大营</td><td>褒姒</td><td>深谋 / 楚歌</td></tr><tr data-d='1'><td><code>vt-605</code></td><td>中军</td><td>孙鲁班</td><td>大火</td></tr><tr data-d='1'><td><code>vt-605</code></td><td>前锋</td><td>貂蝉</td><td>战必 / 百战 / 安抚</td></tr><tr data-d='1'><td><code>vt-606</code></td><td>大营</td><td>褒姒</td><td>深谋 / 楚歌</td></tr><tr data-d='1'><td><code>vt-606</code></td><td>中军</td><td>孙鲁班</td><td>大火</td></tr><tr data-d='1'><td><code>vt-606</code></td><td>前锋</td><td>貂蝉</td><td>战必 / 百战 / 安抚</td></tr><tr data-d='1'><td><code>vt-607</code></td><td>大营</td><td>褒姒</td><td>深谋 / 楚歌</td></tr><tr data-d='1'><td><code>vt-607</code></td><td>中军</td><td>孙鲁班</td><td>大火</td></tr><tr data-d='1'><td><code>vt-607</code></td><td>前锋</td><td>貂蝉</td><td>战必 / 百战 / 安抚</td></tr><tr data-d='1'><td><code>vt-608</code></td><td>大营</td><td>褒姒</td><td>深谋 / 楚歌</td></tr><tr data-d='1'><td><code>vt-608</code></td><td>中军</td><td>孙鲁班</td><td>大火</td></tr><tr data-d='1'><td><code>vt-608</code></td><td>前锋</td><td>貂蝉</td><td>战必 / 百战 / 安抚</td></tr></tbody></table>
+<p class="sub" style="margin:6px 0 0">例：vt-544 系列（褒姒·孙鲁班·貂蝉 8 支配法）的 builtin 里保存着原文候选池「深谋 楚歌 / 战必 百战 安抚」，8 支组合已分别覆盖 4 种搭配（楚歌四起/三术奇谋 × 战必断金/反计之策 × 百战精兵/安抚军心）→ 清残留即可。vt-480 builtin 里「转“重步兵”」保留（不属别名）。</p></div>
+
+<h2>五、同链重复合并下架（5 支 → delisted）</h2>
+<div class="hero"><table><thead><tr><th>下架</th><th>保留</th><th>名称</th><th>武将</th><th>理由</th></tr></thead><tbody><tr data-dedup='1'><td><code>gt-252</code></td><td><code>vt-564</code></td><td>沙摩柯·张机·严颜</td><td>沙摩柯 / 张机 / 严颜</td><td class='sm'>同队重复（2026-12-17）：与 vt-564 同为 沙摩柯·张机·严颜、同一战法链（一骑当千+令无空悬 / 三军之众+形兵之极 / 垒实迎击+当阳桥）；原 same_team_links 登记「2 套原文实测配法」实为同链（gt 低置信旧解析、vt 高置信）→ 留高置信 vt-564，gt-252 下架。git 可恢复</td></tr><tr data-dedup='1'><td><code>vt-427</code></td><td><code>?</code></td><td>吕布·貂蝉·司马炎</td><td>吕布 / 貂蝉 / 司马炎</td><td class='sm'>同队重复（2026-12-17）：中军「正史之变」正名「正始之变」后与 vt-521 完全同链（令无空悬+一骑当千 / 三军之众+正始之变 / 垒实迎击+浑水摸鱼）；原 same_team_links 登记「2 套原文实测配法」被错字掩盖 → 留高置信 vt-521，vt-427 下架。git 可恢复</td></tr><tr data-dedup='1'><td><code>vt-078</code></td><td><code>vt-481</code></td><td>关银屏·妲己（阵容二）</td><td>关银屏 / 刘备 / 妲己</td><td class='sm'>同队重复（2026-12-17）：与 vt-481 同为 关银屏·刘备·妲己，战法链完全一致（一骑当千+击势 / 桃园结义+重整旗鼓 / 垒实迎击+步步为营）。原 same_team_links 登记「2 套原文实测配法」，实为 vt-078（中置信旧解析）与 vt-481（高置信）一边缺战法一边完整——vt-481 补回 builtin 别名对应战法（草木皆兵=利兵谋胜 / 垒石迎击=垒实迎击）后撞链 → 留高置信 vt-481，vt-078 下架。git 可恢复</td></tr><tr data-dedup='1'><td><code>vt-085</code></td><td><code>vt-506</code></td><td>吕布·菜刀</td><td>吕布 / 张机 / 张宁</td><td class='sm'>同队重复（2026-12-17）：与 vt-506 同为 吕布·张机·张宁，战法链完全一致（攻其不备+人中吕布 / 鹤翼+重整旗鼓 / 始计+利兵谋胜）。原 same_team_links 登记「2 套原文实测配法」，实为 vt-085（中置信旧解析）与 vt-506（高置信）一边缺战法一边完整——vt-506 补回 builtin 别名对应战法（草木皆兵=利兵谋胜 / 垒石迎击=垒实迎击）后撞链 → 留高置信 vt-506，vt-085 下架。git 可恢复</td></tr><tr data-dedup='1'><td><code>vt-095</code></td><td><code>vt-507</code></td><td>贾诩队</td><td>贾诩 / 貂蝉 / 张机</td><td class='sm'>同队重复（2026-12-17）：与 vt-507 同为 贾诩·貂蝉·张机，战法链完全一致（深谋远虑+风声鹤唳 / 绝水遏敌+重整旗鼓 / 健卒不殆+利兵谋胜）。原 same_team_links 登记「2 套原文实测配法」，实为 vt-095（中置信旧解析）与 vt-507（高置信）一边缺战法一边完整——vt-507 补回 builtin 别名对应战法（草木皆兵=利兵谋胜 / 垒石迎击=垒实迎击）后撞链 → 留高置信 vt-507，vt-095 下架。git 可恢复</td></tr></tbody></table>
+<p class="sub" style="margin:6px 0 0">前 2 组是用户裁定的「立刻合并删重复」（gt-252+vt-564、vt-427+vt-521，原 corpus_naming 唯一红）；后 3 组（vt-078→vt-481、vt-085→vt-506、vt-095→vt-507）是别名修好后才暴露的同链重复 —— 一边缺战法一边完整，补齐后战法链完全一致，按同一口径（留高置信、下架中置信）一并处理。均删了 same_team_links 对应条目（167 → 161）。</p></div>
+
+<h2>六、vt-589 系补齐 8 支（原待定 → 用户裁定「补齐 8 支」，v46→v47，vt-674..681）</h2>
+<div class="hero">
+<p class="sub" style="margin:0 0 6px">原文《张角常见队伍盘点》「2. S1群弓」：「大营张角 楚歌四起 深谋远虑/声东击西 / 中军李儒 落雷 迷阵/大水 大火 / 前锋甄洛 青囊秘要/空城/战必断金/反计之策」。中军「落雷 迷阵/大水 大火」= <b>两套 2-战法方案</b>（同篇「大营小郭嘉 落雷 迷阵 / 中军张角 大水 大火」可佐证）。上一轮斜杠拆分只拆了 大营 2 × 前锋 4 = 8 支（中军固定 落雷+迷阵），另一套 大水+大火 留在 builtin（大水→水淹七军、大火→焰焚箕轸）。</p>
+<table><thead><tr><th>新队 id</th><th>名称</th><th>大营 张角</th><th>中军 李儒</th><th>前锋 甄洛</th></tr></thead><tbody><tr data-vt589='1'><td><code>vt-674</code></td><td>张角·李儒·甄洛（配法9）</td><td>楚歌四起 + 深谋远虑</td><td>水淹七军 + 焰焚箕轸</td><td>青囊秘要</td></tr><tr data-vt589='1'><td><code>vt-675</code></td><td>张角·李儒·甄洛（配法10）</td><td>楚歌四起 + 深谋远虑</td><td>水淹七军 + 焰焚箕轸</td><td>空城</td></tr><tr data-vt589='1'><td><code>vt-676</code></td><td>张角·李儒·甄洛（配法11）</td><td>楚歌四起 + 深谋远虑</td><td>水淹七军 + 焰焚箕轸</td><td>战必断金</td></tr><tr data-vt589='1'><td><code>vt-677</code></td><td>张角·李儒·甄洛（配法12）</td><td>楚歌四起 + 深谋远虑</td><td>水淹七军 + 焰焚箕轸</td><td>反计之策</td></tr><tr data-vt589='1'><td><code>vt-678</code></td><td>张角·李儒·甄洛（配法13）</td><td>楚歌四起 + 声东击西</td><td>水淹七军 + 焰焚箕轸</td><td>青囊秘要</td></tr><tr data-vt589='1'><td><code>vt-679</code></td><td>张角·李儒·甄洛（配法14）</td><td>楚歌四起 + 声东击西</td><td>水淹七军 + 焰焚箕轸</td><td>空城</td></tr><tr data-vt589='1'><td><code>vt-680</code></td><td>张角·李儒·甄洛（配法15）</td><td>楚歌四起 + 声东击西</td><td>水淹七军 + 焰焚箕轸</td><td>战必断金</td></tr><tr data-vt589='1'><td><code>vt-681</code></td><td>张角·李儒·甄洛（配法16）</td><td>楚歌四起 + 声东击西</td><td>水淹七军 + 焰焚箕轸</td><td>反计之策</td></tr></tbody></table>
+<p class="sub" style="margin:6px 0 0">新 8 支：<code>_splitFrom=vt-589</code> / <code>_splitTag=配法9..16</code> / <code>_pendingRank</code>；原 8 支（vt-589 + vt-661..667）中军 builtin 的 [大水,大火] 已清，留 <code>_builtinAliasFix</code> 备选说明（备选=vt-674..681）。vt-589._splitInto 更新为 into 15 + 本体 = totalCombos 16。builtin 别名项现为 0。</p>
+</div>
+
+<h2>七、现状与待办</h2>
+<div class="hero"><ul>
+  <li><b>队列</b>：1069 队（v47）＝ 已排名 946 · 待重跑 100 · engineNote 23；delisted 73（git 可恢复）。</li>
+  <li><b>待重跑 100 支</b>：斜杠备选拆分 73 支（大张鲁 9 + 干净队 56 + vt-589 系大水+大火版 8）+ 原队错配 8 支 + 本次 builtin 别名回正名 19 支（vt-463/467/474/475/480/481/495/506/507/544/575/579/602..608；vt-568 含非 5 星将不参赛，已从待重跑摘掉）。</li>
+  <li><b>单测</b>：809 / 809 全绿（原唯一红 corpus_naming「每条登记的战法链都真的不同」已消）；新增「builtin 别名回正名」断言（别名不进 priority、builtin 只剩 vt-589 系 8 槽、20 项定点）。硬闸 HITS 39。</li>
+  <li><b>未做</b>：全池重跑（池 946 + 待重跑 100，约 1h50m / 并发 12）——等用户指令。</li>
+  <li><b>未动</b>：builtin 里非别名的 10 类脏值（转“弩兵”、地利齐射、全谋加点…）未清，另列。</li>
+</ul></div>
+
+<h2>八、反馈（可勾选 / 复制）</h2>
+<div class="hero">
+  <label class="pick"><input type="checkbox" class="ok" data-t="aliasing"> builtin 别名回正名认可</label>
+  <label class="pick"><input type="checkbox" class="ok" data-t="dedup"> 同链重复下架 5 支认可</label>
+  <label class="pick"><input type="checkbox" class="ok" data-t="vt589"> vt-589 系按 大水+大火 再拆 8 支</label>
+  <label class="pick"><input type="checkbox" class="ok" data-t="rerun"> 启动全池重跑（100 支补齐，约 1h50m）</label>
+  <div><button id="btnCopy">复制勾选</button> <span id="hint" class="sub" style="margin-left:6px"></span></div>
+  <textarea id="fb" readonly></textarea>
+  <pre id="selftest">running…</pre>
+</div>
+</main>
+<script>
+(function(){
+  var el=function(id){return document.getElementById(id)};
+  function collect(){ var a=[]; document.querySelectorAll('input.ok').forEach(function(cb){ a.push((cb.checked?'[同意] ':'[未勾选] ')+cb.getAttribute('data-t')); }); return a.join('\n'); }
+  function refresh(){ el('fb').value=collect(); el('hint').textContent='已勾选 '+document.querySelectorAll('input.ok:checked').length+' / '+document.querySelectorAll('input.ok').length; }
+  document.addEventListener('change',function(e){ if(e.target && e.target.classList.contains('ok')) refresh(); });
+  el('btnCopy').addEventListener('click',function(){ refresh(); var t=el('fb'); t.select(); try{document.execCommand('copy')}catch(e){} if(navigator.clipboard) navigator.clipboard.writeText(t.value).catch(function(){}); el('hint').textContent='已复制'; });
+  var ST={ run:function(){
+    var out=[], ok=true, txt=document.body.textContent;
+    function T(n,c){ out.push((c?'PASS':'FAIL')+' '+n); if(!c) ok=false; }
+    T('别名表 9 行', document.querySelectorAll('table')[0].querySelectorAll('tbody tr').length===9);
+    T('A/B 20 行', document.querySelectorAll('tr[data-ab]').length===20);
+    T('C 4 行', document.querySelectorAll('tr[data-c]').length===4);
+    T('D 46 行', document.querySelectorAll('tr[data-d]').length===46);
+    T('去重 5 行', document.querySelectorAll('tr[data-dedup]').length===5);
+    T('vt-589 补齐 8 行', document.querySelectorAll('tr[data-vt589]').length===8);
+    T('版本 v47 / 队数 1069', txt.indexOf('v47')>=0 && txt.indexOf('1069 队')>=0);
+    T('队列数字', txt.indexOf('已排名 946')>=0 && txt.indexOf('待重跑 100')>=0 && txt.indexOf('engineNote 23')>=0);
+    T('勾选框 4', document.querySelectorAll('input.ok').length===4);
+    out.push(ok?'SELFTEST OK':'SELFTEST FAILED');
+    return out.join('\n');
+  } };
+  try{ var r=ST.run(); var pre=el('selftest'); pre.textContent=r; if(location.hash.indexOf('selftest')>=0) pre.style.display='block'; }
+  catch(e){ el('selftest').style.display='block'; el('selftest').textContent='SELFTEST 崩溃：'+e.message; }
+})();
+</script></body></html>

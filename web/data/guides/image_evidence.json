@@ -1,0 +1,1680 @@
+{
+ "_doc": "图证（配图/截图）证据表。用户口径 2026-12-06：「出处要看文字和配图」——攻略正文没写、但配图/游戏内阵容详情图里明确可见的装配值，记在这里，和正文文字证据同权。字段：team/pos/hero/heroId + treasure{name,affix}/traits[]/troop/points + img(图证来源说明) + imgFile(本地文件,可选) + articleUrl(图出自哪篇文章) + by/at/note。空值字段不写。",
+ "entries": [
+  {
+   "team": "vt-005",
+   "pos": "大营",
+   "hero": "荀彧",
+   "heroId": "h794",
+   "treasure": {
+    "name": "游飘",
+    "affix": "筹算"
+   },
+   "traits": [
+    "守备",
+    "文韬"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img07 部队阵容面板（水印 大神@浪部配将）",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": "主战法 举贤决机=汉荀彧 h794（= 用户截图同一面板）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img07.jpg"
+  },
+  {
+   "team": "vt-005",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "游飘",
+    "affix": "筹算"
+   },
+   "traits": [
+    "文韬",
+    "勇毅"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img07 部队阵容面板（水印 大神@浪部配将）",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": "",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img07.jpg"
+  },
+  {
+   "team": "vt-005",
+   "pos": "前锋",
+   "hero": "沮授",
+   "heroId": "h771",
+   "treasure": {
+    "name": "大将",
+    "affix": "坚忍"
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img07 部队阵容面板（水印 大神@浪部配将）",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": "",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img07.jpg"
+  },
+  {
+   "team": "vt-020",
+   "pos": "大营",
+   "hero": "荀彧",
+   "heroId": "h24",
+   "treasure": {
+    "name": "承影",
+    "affix": ""
+   },
+   "traits": [
+    "疾行",
+    "扰后"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img01 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": "主战法 驱虎吞狼=魏荀彧 h24；词条字小未确认"
+  },
+  {
+   "team": "vt-020",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img01 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": "主战法 其徐如林=晋司马懿 h807"
+  },
+  {
+   "team": "vt-020",
+   "pos": "前锋",
+   "hero": "朱儁",
+   "heroId": "h553",
+   "treasure": {
+    "name": "大将",
+    "affix": ""
+   },
+   "traits": [
+    "地利",
+    "齐射"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img01 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": "词条未确认"
+  },
+  {
+   "team": "vt-003",
+   "pos": "大营",
+   "hero": "荀彧",
+   "heroId": "h24",
+   "treasure": {
+    "name": "承影",
+    "affix": ""
+   },
+   "traits": [
+    "扰后",
+    "疾行"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img02 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img02.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": "主战法 驱虎吞狼=h24"
+  },
+  {
+   "team": "vt-003",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img02 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img02.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-003",
+   "pos": "前锋",
+   "hero": "曹操",
+   "heroId": "h23",
+   "treasure": {
+    "name": "仁风",
+    "affix": "灵动"
+   },
+   "traits": [
+    "难测",
+    "出奇"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img02 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img02.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-112",
+   "pos": "大营",
+   "hero": "王异",
+   "heroId": "h28",
+   "treasure": {
+    "name": "元戎",
+    "affix": "选锋"
+   },
+   "traits": [
+    "齐射",
+    "地利"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img03 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-112",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img03 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-112",
+   "pos": "前锋",
+   "hero": "曹操",
+   "heroId": "h23",
+   "treasure": {
+    "name": "仁风",
+    "affix": "灵动"
+   },
+   "traits": [
+    "难测",
+    "出奇"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img03 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-113",
+   "pos": "大营",
+   "hero": "王异",
+   "heroId": "h28",
+   "treasure": {
+    "name": "元戎",
+    "affix": "选锋"
+   },
+   "traits": [
+    "齐射",
+    "地利"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img04 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-113",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img04 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-113",
+   "pos": "前锋",
+   "hero": "张辽",
+   "heroId": "h27",
+   "treasure": {
+    "name": "仁风",
+    "affix": "灵动"
+   },
+   "traits": [
+    "出奇",
+    "难测"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img04 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-115",
+   "pos": "大营",
+   "hero": "皇甫嵩",
+   "heroId": "h630",
+   "treasure": {
+    "name": "钜黍",
+    "affix": ""
+   },
+   "traits": [
+    "文韬",
+    "利刃"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img05 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img05.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": "词条未确认"
+  },
+  {
+   "team": "vt-115",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img05 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img05.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-115",
+   "pos": "前锋",
+   "hero": "朱儁",
+   "heroId": "h553",
+   "treasure": {
+    "name": "大将",
+    "affix": ""
+   },
+   "traits": [
+    "地利",
+    "齐射"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img05 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img05.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-116",
+   "pos": "大营",
+   "hero": "贾诩",
+   "heroId": "h618",
+   "treasure": {
+    "name": "游飘",
+    "affix": "天资"
+   },
+   "traits": [
+    "地利",
+    "齐射"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img09 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img09.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-116",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "文韬",
+    "列阵"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img09 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img09.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-116",
+   "pos": "前锋",
+   "hero": "朱儁",
+   "heroId": "h553",
+   "treasure": {
+    "name": "大将",
+    "affix": ""
+   },
+   "traits": [
+    "地利",
+    "齐射"
+   ],
+   "img": "配图：《26年2月：司马懿配队大全》img09 部队阵容面板（水印 大神@浪部配将）",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img09.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "读图",
+   "at": "2026-12-06",
+   "note": ""
+  },
+  {
+   "team": "vt-018",
+   "pos": "大营",
+   "hero": "吕布",
+   "heroId": "h479",
+   "treasure": {
+    "name": "彤素",
+    "affix": "英勇"
+   },
+   "traits": [
+    "齐射",
+    "地利"
+   ],
+   "img": "OCR：文章 6929a418e917a85335b8e08d 的 img04.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6929a418e917a85335b8e08d/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/6929a418e917a85335b8e08d",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-018",
+   "pos": "中军",
+   "hero": "张机",
+   "heroId": "h526",
+   "treasure": {
+    "name": "博浪",
+    "affix": ""
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 6929a418e917a85335b8e08d 的 img04.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6929a418e917a85335b8e08d/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/6929a418e917a85335b8e08d",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-018",
+   "pos": "前锋",
+   "hero": "孙权",
+   "heroId": "h30",
+   "treasure": {
+    "name": "别鸣",
+    "affix": "机敏"
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 6929a418e917a85335b8e08d 的 img04.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6929a418e917a85335b8e08d/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/6929a418e917a85335b8e08d",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-008",
+   "pos": "大营",
+   "hero": "庞统",
+   "heroId": "h477",
+   "traits": [
+    "列阵",
+    "文韬"
+   ],
+   "img": "OCR：文章 69806a1cda83e478e4c3986b 的 img10.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img10.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-008",
+   "pos": "中军",
+   "hero": "刘备",
+   "heroId": "h16",
+   "treasure": {
+    "name": "博浪",
+    "affix": ""
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "OCR：文章 69806a1cda83e478e4c3986b 的 img10.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img10.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-008",
+   "pos": "前锋",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "博浪",
+    "affix": "坚忍"
+   },
+   "traits": [
+    "勇毅"
+   ],
+   "img": "OCR：文章 69806a1cda83e478e4c3986b 的 img10.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img10.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-117",
+   "pos": "大营",
+   "hero": "大乔",
+   "heroId": "h619",
+   "treasure": {
+    "name": "游飘",
+    "affix": "筹算"
+   },
+   "traits": [
+    "文韬",
+    "列阵"
+   ],
+   "img": "OCR：文章 69806a1cda83e478e4c3986b 的 img12.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img12.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-117",
+   "pos": "中军",
+   "hero": "张机",
+   "heroId": "h526",
+   "treasure": {
+    "name": "博浪",
+    "affix": ""
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 69806a1cda83e478e4c3986b 的 img12.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img12.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-117",
+   "pos": "前锋",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "勇毅",
+    "守备"
+   ],
+   "img": "OCR：文章 69806a1cda83e478e4c3986b 的 img12.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69806a1cda83e478e4c3986b/img12.jpg",
+   "articleUrl": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-165",
+   "pos": "大营",
+   "hero": "刘徽",
+   "heroId": "h814",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img03.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-165",
+   "pos": "中军",
+   "hero": "黄月英",
+   "heroId": "h20",
+   "treasure": {
+    "name": "游飘",
+    "affix": "天资"
+   },
+   "traits": [
+    "守备",
+    "列阵"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img03.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-165",
+   "pos": "前锋",
+   "hero": "黄盖",
+   "heroId": "h783",
+   "treasure": {
+    "name": "元戎",
+    "affix": "选锋"
+   },
+   "traits": [
+    "直射",
+    "齐射"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img03.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-166",
+   "pos": "大营",
+   "hero": "曹彰",
+   "heroId": "h683",
+   "treasure": {
+    "name": "彤素",
+    "affix": "英勇"
+   },
+   "traits": [
+    "疾行",
+    "扰后"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img06.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img06.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-166",
+   "pos": "中军",
+   "hero": "木鹿大王",
+   "heroId": "h452",
+   "treasure": {
+    "name": "仁风",
+    "affix": "灵动"
+   },
+   "traits": [
+    "疾行",
+    "难测"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img06.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img06.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-166",
+   "pos": "前锋",
+   "hero": "徐晃",
+   "heroId": "h645",
+   "treasure": {
+    "name": "大将",
+    "affix": "稳固"
+   },
+   "traits": [
+    "难测",
+    "出奇"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img06.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img06.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-030",
+   "pos": "大营",
+   "hero": "吕布",
+   "heroId": "h479",
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img07.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img07.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-030",
+   "pos": "中军",
+   "hero": "貂蝉",
+   "heroId": "h337",
+   "treasure": {
+    "name": "博浪",
+    "affix": ""
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img07.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img07.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-030",
+   "pos": "前锋",
+   "hero": "张机",
+   "heroId": "h526",
+   "treasure": {
+    "name": "博浪",
+    "affix": ""
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img07.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img07.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-167",
+   "pos": "大营",
+   "hero": "司马师",
+   "heroId": "h701",
+   "treasure": {
+    "name": "游飘",
+    "affix": "天资"
+   },
+   "traits": [
+    "扰后",
+    "挫锐"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img11.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img11.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-167",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img11.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img11.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-167",
+   "pos": "前锋",
+   "hero": "司马炎",
+   "heroId": "h703",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "OCR：文章 6a66f50a7443aa4da4b19dea 的 img11.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a66f50a7443aa4da4b19dea/img11.jpg",
+   "articleUrl": "https://ds.163.com/article/6a66f50a7443aa4da4b19dea",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-350",
+   "pos": "大营",
+   "hero": "张宁",
+   "heroId": "h474",
+   "traits": [
+    "齐射",
+    "地利"
+   ],
+   "img": "OCR：文章 6756d790a41e9f41ca33d384 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6756d790a41e9f41ca33d384/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/6756d790a41e9f41ca33d384",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-350",
+   "pos": "中军",
+   "hero": "曹操",
+   "heroId": "h23",
+   "treasure": {
+    "name": "大将",
+    "affix": "稳固"
+   },
+   "traits": [
+    "难测",
+    "出奇"
+   ],
+   "img": "OCR：文章 6756d790a41e9f41ca33d384 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6756d790a41e9f41ca33d384/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/6756d790a41e9f41ca33d384",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-350",
+   "pos": "前锋",
+   "hero": "木鹿大王",
+   "heroId": "h452",
+   "traits": [
+    "扰后",
+    "疾行"
+   ],
+   "img": "OCR：文章 6756d790a41e9f41ca33d384 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6756d790a41e9f41ca33d384/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/6756d790a41e9f41ca33d384",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-188",
+   "pos": "大营",
+   "hero": "杜预",
+   "heroId": "h705",
+   "treasure": {
+    "name": "真刚",
+    "affix": "破敌"
+   },
+   "traits": [
+    "齐射"
+   ],
+   "img": "OCR：文章 6919df07ee8fb065e8382614 的 img07.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6919df07ee8fb065e8382614/img07.jpg",
+   "articleUrl": "https://ds.163.com/article/6919df07ee8fb065e8382614",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-188",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h472",
+   "treasure": {
+    "name": "博浪",
+    "affix": "灵动"
+   },
+   "traits": [
+    "文韬",
+    "勇毅"
+   ],
+   "img": "OCR：文章 6919df07ee8fb065e8382614 的 img07.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6919df07ee8fb065e8382614/img07.jpg",
+   "articleUrl": "https://ds.163.com/article/6919df07ee8fb065e8382614",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-188",
+   "pos": "前锋",
+   "hero": "吕蒙",
+   "heroId": "h35",
+   "treasure": {
+    "name": "承影",
+    "affix": "颖悟"
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 6919df07ee8fb065e8382614 的 img07.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6919df07ee8fb065e8382614/img07.jpg",
+   "articleUrl": "https://ds.163.com/article/6919df07ee8fb065e8382614",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-007",
+   "pos": "大营",
+   "hero": "司马炎",
+   "heroId": "h703",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "OCR：文章 69d5fef4169c5c497bef532f 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69d5fef4169c5c497bef532f/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/69d5fef4169c5c497bef532f",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-007",
+   "pos": "中军",
+   "hero": "乐进",
+   "heroId": "h685",
+   "treasure": {
+    "name": "博浪",
+    "affix": "灵动"
+   },
+   "traits": [
+    "守备",
+    "利刃"
+   ],
+   "img": "OCR：文章 69d5fef4169c5c497bef532f 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69d5fef4169c5c497bef532f/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/69d5fef4169c5c497bef532f",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-007",
+   "pos": "前锋",
+   "hero": "典韦",
+   "heroId": "h769",
+   "treasure": {
+    "name": "沧海",
+    "affix": "不屈"
+   },
+   "traits": [
+    "守备",
+    "利刃"
+   ],
+   "img": "OCR：文章 69d5fef4169c5c497bef532f 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69d5fef4169c5c497bef532f/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/69d5fef4169c5c497bef532f",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-191",
+   "pos": "大营",
+   "hero": "曹彰",
+   "heroId": "h683",
+   "treasure": {
+    "name": "彤素",
+    "affix": "英勇"
+   },
+   "traits": [
+    "挫锐",
+    "扰后"
+   ],
+   "img": "OCR：文章 695f0c49c4111d20eaaec584 的 img03.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/695f0c49c4111d20eaaec584/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/695f0c49c4111d20eaaec584",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-191",
+   "pos": "中军",
+   "hero": "诸葛亮",
+   "heroId": "h496",
+   "treasure": {
+    "name": "博浪",
+    "affix": ""
+   },
+   "traits": [
+    "迂回",
+    "地利"
+   ],
+   "img": "OCR：文章 695f0c49c4111d20eaaec584 的 img03.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/695f0c49c4111d20eaaec584/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/695f0c49c4111d20eaaec584",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-191",
+   "pos": "前锋",
+   "hero": "孙权",
+   "heroId": "h30",
+   "treasure": {
+    "name": "别鸣",
+    "affix": "机敏"
+   },
+   "traits": [
+    "迂回",
+    "地利"
+   ],
+   "img": "OCR：文章 695f0c49c4111d20eaaec584 的 img03.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/695f0c49c4111d20eaaec584/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/695f0c49c4111d20eaaec584",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-035",
+   "pos": "大营",
+   "hero": "陆抗",
+   "heroId": "h574",
+   "treasure": {
+    "name": "博浪",
+    "affix": ""
+   },
+   "traits": [
+    "勇毅",
+    "守备"
+   ],
+   "img": "OCR：文章 67df71f04c206e5594d8a2d4 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/67df71f04c206e5594d8a2d4/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/67df71f04c206e5594d8a2d4",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-035",
+   "pos": "中军",
+   "hero": "张机",
+   "heroId": "h526",
+   "treasure": {
+    "name": "九华扇",
+    "affix": ""
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 67df71f04c206e5594d8a2d4 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/67df71f04c206e5594d8a2d4/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/67df71f04c206e5594d8a2d4",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-035",
+   "pos": "前锋",
+   "hero": "皇甫嵩",
+   "heroId": "h630",
+   "treasure": {
+    "name": "博浪",
+    "affix": "坚忍"
+   },
+   "traits": [
+    "利刃",
+    "守备"
+   ],
+   "img": "OCR：文章 67df71f04c206e5594d8a2d4 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/67df71f04c206e5594d8a2d4/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/67df71f04c206e5594d8a2d4",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-049",
+   "pos": "大营",
+   "hero": "王允",
+   "heroId": "h693",
+   "treasure": {
+    "name": "环首刀",
+    "affix": "筹算"
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 677b2b155e06c563daa8e3bb 的 img02.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/677b2b155e06c563daa8e3bb/img02.jpg",
+   "articleUrl": "https://ds.163.com/article/677b2b155e06c563daa8e3bb",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-049",
+   "pos": "中军",
+   "hero": "十常侍",
+   "heroId": "h2",
+   "treasure": {
+    "name": "白羽扇",
+    "affix": "颖悟"
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 677b2b155e06c563daa8e3bb 的 img02.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/677b2b155e06c563daa8e3bb/img02.jpg",
+   "articleUrl": "https://ds.163.com/article/677b2b155e06c563daa8e3bb",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-049",
+   "pos": "前锋",
+   "hero": "甄洛",
+   "heroId": "h15",
+   "treasure": {
+    "name": "聚头扇",
+    "affix": "不屈"
+   },
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 677b2b155e06c563daa8e3bb 的 img02.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/677b2b155e06c563daa8e3bb/img02.jpg",
+   "articleUrl": "https://ds.163.com/article/677b2b155e06c563daa8e3bb",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-063",
+   "pos": "大营",
+   "hero": "李儒",
+   "heroId": "h604",
+   "treasure": {
+    "name": "游飘",
+    "affix": ""
+   },
+   "traits": [
+    "齐射",
+    "地利"
+   ],
+   "img": "OCR：文章 67cd08e76a0a4051322b2258 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/67cd08e76a0a4051322b2258/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/67cd08e76a0a4051322b2258",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-063",
+   "pos": "中军",
+   "hero": "华雄",
+   "heroId": "h647",
+   "treasure": {
+    "name": "真刚",
+    "affix": "善谋"
+   },
+   "traits": [
+    "扰后",
+    "挫锐"
+   ],
+   "img": "OCR：文章 67cd08e76a0a4051322b2258 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/67cd08e76a0a4051322b2258/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/67cd08e76a0a4051322b2258",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-063",
+   "pos": "前锋",
+   "hero": "魏延",
+   "heroId": "h649",
+   "traits": [
+    "利刃",
+    "勇毅"
+   ],
+   "img": "OCR：文章 67cd08e76a0a4051322b2258 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/67cd08e76a0a4051322b2258/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/67cd08e76a0a4051322b2258",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-150",
+   "pos": "大营",
+   "hero": "黄盖",
+   "heroId": "h783",
+   "treasure": {
+    "name": "元戎",
+    "affix": "天资"
+   },
+   "traits": [
+    "勇毅",
+    "文韬"
+   ],
+   "img": "OCR：文章 6914e8dfe36fb9669dd19e0b 的 img03.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6914e8dfe36fb9669dd19e0b/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/6914e8dfe36fb9669dd19e0b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-150",
+   "pos": "中军",
+   "hero": "司马懿",
+   "heroId": "h807",
+   "treasure": {
+    "name": "别鸣",
+    "affix": ""
+   },
+   "traits": [
+    "守备",
+    "勇毅"
+   ],
+   "img": "OCR：文章 6914e8dfe36fb9669dd19e0b 的 img03.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6914e8dfe36fb9669dd19e0b/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/6914e8dfe36fb9669dd19e0b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-150",
+   "pos": "前锋",
+   "hero": "曹操",
+   "heroId": "h23",
+   "treasure": {
+    "name": "别鸣",
+    "affix": "灵动"
+   },
+   "traits": [
+    "难测",
+    "出奇"
+   ],
+   "img": "OCR：文章 6914e8dfe36fb9669dd19e0b 的 img03.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6914e8dfe36fb9669dd19e0b/img03.jpg",
+   "articleUrl": "https://ds.163.com/article/6914e8dfe36fb9669dd19e0b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-195",
+   "pos": "大营",
+   "hero": "荀彧",
+   "heroId": "h794",
+   "treasure": {
+    "name": "游飘",
+    "affix": "筹算"
+   },
+   "traits": [
+    "扰后",
+    "疾行"
+   ],
+   "img": "OCR：文章 69fe871b2a15aa129ccc29c2 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69fe871b2a15aa129ccc29c2/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/69fe871b2a15aa129ccc29c2",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-195",
+   "pos": "中军",
+   "hero": "木鹿大王",
+   "heroId": "h452",
+   "treasure": {
+    "name": "徐氏匕首",
+    "affix": ""
+   },
+   "traits": [
+    "出奇",
+    "疾行"
+   ],
+   "img": "OCR：文章 69fe871b2a15aa129ccc29c2 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69fe871b2a15aa129ccc29c2/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/69fe871b2a15aa129ccc29c2",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-195",
+   "pos": "前锋",
+   "hero": "曹操",
+   "heroId": "h23",
+   "traits": [
+    "出奇",
+    "难测"
+   ],
+   "img": "OCR：文章 69fe871b2a15aa129ccc29c2 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/69fe871b2a15aa129ccc29c2/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/69fe871b2a15aa129ccc29c2",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-343",
+   "pos": "大营",
+   "hero": "文鸯",
+   "heroId": "h704",
+   "treasure": {
+    "name": "屈卢",
+    "affix": "陷阵"
+   },
+   "traits": [
+    "扰后"
+   ],
+   "img": "OCR：文章 677c6e86897d074496dda66c 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/677c6e86897d074496dda66c/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/677c6e86897d074496dda66c",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-343",
+   "pos": "中军",
+   "hero": "司马昭",
+   "heroId": "h702",
+   "traits": [
+    "扰后",
+    "疾行"
+   ],
+   "img": "OCR：文章 677c6e86897d074496dda66c 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/677c6e86897d074496dda66c/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/677c6e86897d074496dda66c",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-343",
+   "pos": "前锋",
+   "hero": "张绣",
+   "heroId": "h620",
+   "treasure": {
+    "name": "百石弓",
+    "affix": ""
+   },
+   "traits": [
+    "难测"
+   ],
+   "img": "OCR：文章 677c6e86897d074496dda66c 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/677c6e86897d074496dda66c/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/677c6e86897d074496dda66c",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-147",
+   "pos": "大营",
+   "hero": "马超",
+   "heroId": "h13",
+   "treasure": {
+    "name": "屈卢",
+    "affix": "无畏"
+   },
+   "traits": [
+    "扰后",
+    "挫锐"
+   ],
+   "img": "OCR：文章 655a28f89b588a000147475d 的 img04.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/655a28f89b588a000147475d/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/655a28f89b588a000147475d",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-147",
+   "pos": "中军",
+   "hero": "张辽",
+   "heroId": "h27",
+   "treasure": {
+    "name": "九华扇",
+    "affix": ""
+   },
+   "traits": [
+    "难测",
+    "疾行"
+   ],
+   "img": "OCR：文章 655a28f89b588a000147475d 的 img04.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/655a28f89b588a000147475d/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/655a28f89b588a000147475d",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-147",
+   "pos": "前锋",
+   "hero": "曹操",
+   "heroId": "h23",
+   "treasure": {
+    "name": "徐氏匕首",
+    "affix": ""
+   },
+   "traits": [
+    "难测",
+    "出奇"
+   ],
+   "img": "OCR：文章 655a28f89b588a000147475d 的 img04.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/655a28f89b588a000147475d/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/655a28f89b588a000147475d",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-004",
+   "pos": "大营",
+   "hero": "刘徽",
+   "heroId": "h814",
+   "treasure": {
+    "name": "徐氏匕首",
+    "affix": "天资"
+   },
+   "traits": [
+    "地利",
+    "迂回"
+   ],
+   "img": "OCR：文章 6a3fb388f544525bbbc6dfdd 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a3fb388f544525bbbc6dfdd/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/6a3fb388f544525bbbc6dfdd",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-004",
+   "pos": "中军",
+   "hero": "吕蒙",
+   "heroId": "h35",
+   "treasure": {
+    "name": "承影",
+    "affix": "天资"
+   },
+   "traits": [
+    "地利",
+    "齐射"
+   ],
+   "img": "OCR：文章 6a3fb388f544525bbbc6dfdd 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a3fb388f544525bbbc6dfdd/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/6a3fb388f544525bbbc6dfdd",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-004",
+   "pos": "前锋",
+   "hero": "黄盖",
+   "heroId": "h783",
+   "traits": [
+    "齐射",
+    "直射"
+   ],
+   "img": "OCR：文章 6a3fb388f544525bbbc6dfdd 的 img01.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a3fb388f544525bbbc6dfdd/img01.jpg",
+   "articleUrl": "https://ds.163.com/article/6a3fb388f544525bbbc6dfdd",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-037",
+   "pos": "大营",
+   "hero": "大乔",
+   "heroId": "h619",
+   "traits": [
+    "文韬",
+    "列阵"
+   ],
+   "img": "OCR：文章 694695968cd97376bd860d8b 的 img04.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/694695968cd97376bd860d8b/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/694695968cd97376bd860d8b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-037",
+   "pos": "中军",
+   "hero": "张机",
+   "heroId": "h526",
+   "traits": [
+    "迂回",
+    "地利"
+   ],
+   "img": "OCR：文章 694695968cd97376bd860d8b 的 img04.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/694695968cd97376bd860d8b/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/694695968cd97376bd860d8b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-037",
+   "pos": "前锋",
+   "hero": "张昭",
+   "heroId": "h648",
+   "traits": [
+    "地利"
+   ],
+   "img": "OCR：文章 694695968cd97376bd860d8b 的 img04.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/694695968cd97376bd860d8b/img04.jpg",
+   "articleUrl": "https://ds.163.com/article/694695968cd97376bd860d8b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-148",
+   "pos": "大营",
+   "hero": "凌统",
+   "heroId": "h616",
+   "treasure": {
+    "name": "屈卢",
+    "affix": ""
+   },
+   "traits": [
+    "齐射"
+   ],
+   "img": "OCR：文章 694695968cd97376bd860d8b 的 img12.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/694695968cd97376bd860d8b/img12.jpg",
+   "articleUrl": "https://ds.163.com/article/694695968cd97376bd860d8b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "缺项（OCR 未读到，未猜）"
+  },
+  {
+   "team": "vt-148",
+   "pos": "中军",
+   "hero": "张辽",
+   "heroId": "h27",
+   "treasure": {
+    "name": "别鸣",
+    "affix": "灵动"
+   },
+   "traits": [
+    "难测",
+    "疾行"
+   ],
+   "img": "OCR：文章 694695968cd97376bd860d8b 的 img12.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/694695968cd97376bd860d8b/img12.jpg",
+   "articleUrl": "https://ds.163.com/article/694695968cd97376bd860d8b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-148",
+   "pos": "前锋",
+   "hero": "曹操",
+   "heroId": "h23",
+   "treasure": {
+    "name": "大将",
+    "affix": "灵动"
+   },
+   "traits": [
+    "难测",
+    "疾行"
+   ],
+   "img": "OCR：文章 694695968cd97376bd860d8b 的 img12.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/694695968cd97376bd860d8b/img12.jpg",
+   "articleUrl": "https://ds.163.com/article/694695968cd97376bd860d8b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-009",
+   "pos": "大营",
+   "hero": "曹彰",
+   "heroId": "h683",
+   "treasure": {
+    "name": "彤素",
+    "affix": "英勇"
+   },
+   "traits": [
+    "疾行",
+    "扰后"
+   ],
+   "img": "OCR：文章 6a1e7576752cd654a82c1f5b 的 img05.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a1e7576752cd654a82c1f5b/img05.jpg",
+   "articleUrl": "https://ds.163.com/article/6a1e7576752cd654a82c1f5b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-009",
+   "pos": "中军",
+   "hero": "张春华",
+   "heroId": "h29",
+   "treasure": {
+    "name": "仁风",
+    "affix": "机敏"
+   },
+   "traits": [
+    "迂回",
+    "地利"
+   ],
+   "img": "OCR：文章 6a1e7576752cd654a82c1f5b 的 img05.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a1e7576752cd654a82c1f5b/img05.jpg",
+   "articleUrl": "https://ds.163.com/article/6a1e7576752cd654a82c1f5b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  },
+  {
+   "team": "vt-009",
+   "pos": "前锋",
+   "hero": "孙权",
+   "heroId": "h30",
+   "treasure": {
+    "name": "大将",
+    "affix": "坚忍"
+   },
+   "traits": [
+    "地利",
+    "迂回"
+   ],
+   "img": "OCR：文章 6a1e7576752cd654a82c1f5b 的 img05.jpg 部队阵容面板",
+   "imgFile": "_out_cbg/imgs/6a1e7576752cd654a82c1f5b/img05.jpg",
+   "articleUrl": "https://ds.163.com/article/6a1e7576752cd654a82c1f5b",
+   "by": "OCR(RapidOCR)+白名单校验",
+   "at": "2026-12-06",
+   "note": "宝物+词条+特性齐全"
+  }
+ ]
+}

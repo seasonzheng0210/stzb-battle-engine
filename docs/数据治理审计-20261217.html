@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数据治理审计 2026-12-17（战法名游离 / priority 超长 / 置信度双轨）</title>
+<style>
+:root{--fg:#1f2428;--mut:#5b6570;--line:#d8dee4;--bg:#fff;--soft:#f6f8fa}
+*{box-sizing:border-box}body{margin:0;background:#eef1f4;color:var(--fg);font:14px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:22px 18px 60px}
+h1{font-size:22px;margin:6px 0 4px} h2{font-size:17px;margin:26px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+h3{font-size:14.5px;margin:14px 0 6px}
+.sub{color:var(--mut);font-size:13px;margin:0 0 10px}
+.hero{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.kpis{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.kpi{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px} .kpi b{font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--bg);font-size:13px;margin:6px 0}
+th,td{border:1px solid var(--line);padding:5px 7px;vertical-align:top;text-align:left} th{background:var(--soft);position:sticky;top:0}
+td.num{text-align:right;font-variant-numeric:tabular-nums} td.sm{font-size:12px;color:var(--mut)}
+.tag{font-size:11.5px;border-radius:4px;padding:1px 5px;border:1px solid var(--line);white-space:nowrap}
+tr.c-typo .tag{background:#fff4d6;border-color:#f0c36d} tr.c-sgz .tag{background:#ffe4e6;border-color:#f5a3ad}
+tr.c-miss .tag{background:#e0f2fe;border-color:#7dd3fc} tr.c-doubt .tag{background:#ede9fe;border-color:#c4b5fd}
+tr.c-desc .tag{background:#f1f5f9;border-color:#cbd5e1}
+.bad{color:#b91c1c} code{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:0 4px;font:12px ui-monospace,Consolas,monospace}
+.pick{display:inline-flex;gap:6px;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:5px 9px;margin:4px 6px 4px 0;font-size:13px}
+textarea{width:100%;min-height:120px;font:12px ui-monospace,Consolas,monospace;border:1px solid var(--line);border-radius:6px;padding:8px;margin-top:6px}
+button{font:13px inherit;border:1px solid #c4cbd3;background:#fff;border-radius:6px;padding:5px 10px;cursor:pointer} button:hover{background:#f0f6ff;border-color:#60a5fa}
+#selftest{display:none;white-space:pre-wrap;font:12px ui-monospace,Consolas,monospace;margin-top:10px;background:#f0fdf4;border:1px solid #bbf7d0;padding:8px;border-radius:6px}
+ul{margin:6px 0 0 18px;padding:0} li{margin:3px 0}
+</style></head><body><main>
+<h1>数据治理审计 · 2026-12-17</h1>
+<p class="sub">数据 <code>web/data/guides/verified_teams.json</code> v53（1069 队 / 3207 槽）｜ 战法库 <code>_out_cbg/skill_names.json</code> 418 名 · <code>web/data/skill_desc.json</code> 439 条 ｜ 本轮只做元数据与审计，<b>未改任何玩法字段、未触发重跑</b></p>
+<div class="hero">
+  <div class="kpis">
+    <div class="kpi">游离战法名 <b>34</b>（错名 0 · 三战误入 7 · 官方库缺 2 · 存疑 6 · 原文描述 19）</div>
+    <div class="kpi">priority &gt;2：<b>136</b> 槽 / 79 队（三本 122 · 四本 12 · 五本+ 2）</div>
+    <div class="kpi">priority 含非法名：<b>4</b> 槽</div>
+    <div class="kpi">置信度：已归一 <b>低 429 / 中 411 / 高 229</b>，错配 0</div>
+    <div class="kpi">战法库重名：<b>5</b> 组（全为 bj_* 百家战法）</div>
+  </div>
+</div>
+
+<h2>一、本轮已执行（元数据，零玩法改动）</h2>
+<div class="hero">
+<ul>
+  <li><b>① 置信度双轨归一</b>（v39→v40）：gt-* 429 队原只有 <code>conf:"低"</code>、没有 <code>confidence</code>，而 web/corpusView.ts、scripts/corpus_plan.mts、build_verified_teams_html.mts 只读 <code>confidence</code> → gt 队置信一律空白、<code>onlySrc</code> 低置信过滤对 gt 失效。现补 <code>confidence:"低"</code>，<code>conf</code> 保留兼容；全库 1069 队 <code>confidence</code> 100% 覆盖（低 429 / 中 411 / 高 229）。</li>
+  <li><b>② vt-438 标不可配（用户裁定：不重跑）</b>（v40→v41）：置 <code>engineNote</code> + 清空 rankCross/engineScoreCross/rankCrossR5/engineScoreR5（原 base #873 / R5 #833 为引擎当空战法打出的噪声分）→ 参赛池 979→<b>978</b>（v41 当时口径）；12-17 后续（斜杠备选拆分 65 新队 + builtin 别名回正名 19 队 + 同链去重 5 支下架）→ 现口径 <b>1046 支已排名 + 0 支待重跑 + 23 支 engineNote</b>（见《builtin别名回正名与同链去重-20261217》报告）；<code>scoring.cross.*.pool</code> 仍记 979（旧口径），下次重跑对齐。</li>
+  <li><b>③ vt-427 正名</b>：中军 貂蝉 priority[1]「正史之变」→「正始之变」，留 <code>_skillNameFixed</code>；改后与 vt-521 同链 → 12-17 后续按同链去重下架（delisted，保留 vt-521），不再参赛。</li>
+  <li><b>④ skills[] 溯源错名 6 条已修</b>：垒石固守→垒实迎击(gt-182)、久战不殆→久战熟谋(gt-133)、道行险中行→道行险阻(gt-414)、僭越→僭号天子(gt-403)、计险→计险远近(gt-443)、桃园问津→桃源问津(gt-458)；逐条留 <code>_fixed</code>，不进 priority、不影响评分。</li>
+  <li>备份 <code>verified_teams.json.bak-20261217-before-gov</code> / <code>…before-gov2</code>；硬闸 HITS 39 不变；单测新增「置信度单轨」「治理批次一」守卫；全量 vitest 805 过 / 1 红（存量 gt-252+vt-564，用户裁定记在案）。</li>
+</ul>
+</div>
+
+<h2>二、priority 含非法战法名 · 4 槽（已按裁定处理 4 槽；余 gt-341 为库缺）</h2>
+<table><thead><tr><th>队</th><th>槽</th><th>武将</th><th>priority</th><th>非法名 / 判定</th></tr></thead><tbody><tr><td>gt-341</td><td>中军</td><td>貂蝉</td><td>六守精兵 + 避其锋芒</td><td>六守精兵（官方库缺）</td></tr><tr><td>vt-438</td><td>大营</td><td>张飞</td><td>刚勇无前 + 绝地反击 + 击势</td><td>刚勇无前、绝地反击（三战战法误入）</td></tr><tr><td>vt-438</td><td>中军</td><td>刘备</td><td>陷阵营 + 暂避其锋 + 兵无常势</td><td>陷阵营、暂避其锋（三战战法误入）</td></tr><tr><td>vt-438</td><td>前锋</td><td>鲁肃</td><td>盛气凌敌 + 锋矢阵</td><td>盛气凌敌、锋矢阵（三战战法误入）</td></tr></tbody></table>
+<div class="hero">
+<ul>
+  <li><b>vt-438「张飞·刘备·鲁肃」· 已处理</b>：三槽 6 个战法全为《三国志·战略版》核弹张战法（刚勇无前/绝地反击/陷阵营/暂避其锋/盛气凌敌/锋矢阵），整队非率土配置。原 base #873 / R5 #833 是引擎把 3 槽当空战法打出的噪声分 → 已置 <code>engineNote</code>（与 22 支坏队同法：保留在语料、不进配将池与排名）、排名四字段清空、留 <code>_governance</code>；用户裁定<b>本轮不重跑</b>。</li>
+  <li><b>vt-427 中军 貂蝉「正史之变」· 已正名</b>：→「正始之变」（库内正名），留 <code>_skillNameFixed</code>。该槽第 2 格此后会进引擎，战力分与名次（旧值 base #139 / R5 #164）将变，<b>等下次重跑对齐</b>。</li>
+  <li><b>gt-341 中军 貂蝉「六守精兵」· 不改</b>：合法率土战法（群雄逐鹿·袁术阵营市井 A 级被动），属<b>战法库缺条目</b>不是语料错；引擎暂无法模拟，该队评分偏低（待战法库补条目）。</li>
+</ul>
+</div>
+
+<h2>三、priority &gt; 2 · 136 槽（79 队）</h2>
+<p class="sub">分布：三本 122 · 四本 12 · 五本+ 2；前两本全合法 134 槽；含非法名 2 槽（即上表 vt-438/gt-341/vt-427 等）。</p>
+<table><thead><tr><th>队</th><th>槽</th><th>武将</th><th>priority（全文）</th><th>非法名</th></tr></thead><tbody><tr><td>vt-005</td><td>前锋</td><td>沮授</td><td>空城 + 反计之策 + 战必断金</td><td>—</td></tr><tr><td>vt-020</td><td>前锋</td><td>朱儁</td><td>空城 + 反计之策 + 磐阵善守</td><td>—</td></tr><tr><td>vt-438</td><td>大营</td><td>张飞</td><td>刚勇无前 + 绝地反击 + 击势</td><td><b class=bad>含非法名 刚勇无前、绝地反击</b></td></tr><tr><td>vt-438</td><td>中军</td><td>刘备</td><td>陷阵营 + 暂避其锋 + 兵无常势</td><td><b class=bad>含非法名 陷阵营、暂避其锋</b></td></tr><tr><td>vt-442</td><td>大营</td><td>灵帝</td><td>帝临回光 + 连战 + 温酒斩将</td><td>—</td></tr><tr><td>vt-442</td><td>前锋</td><td>何太后</td><td>母仪浮梦 + 青囊秘要 + 战必断金</td><td>—</td></tr><tr><td>vt-443</td><td>大营</td><td>灵帝</td><td>帝临回光 + 连战 + 温酒斩将</td><td>—</td></tr><tr><td>vt-443</td><td>中军</td><td>张春华</td><td>强势 + 迷阵 + 落雷</td><td>—</td></tr><tr><td>vt-443</td><td>前锋</td><td>何太后</td><td>母仪浮梦 + 青囊秘要 + 规避</td><td>—</td></tr><tr><td>vt-444</td><td>大营</td><td>灵帝</td><td>帝临回光 + 连战 + 温酒斩将</td><td>—</td></tr><tr><td>vt-444</td><td>中军</td><td>孙权</td><td>九锡黄龙 + 神兵天降 + 大赏三军</td><td>—</td></tr><tr><td>vt-444</td><td>前锋</td><td>吕蒙</td><td>白衣渡江 + 反计之策 + 掎角之势</td><td>—</td></tr><tr><td>vt-445</td><td>大营</td><td>灵帝</td><td>帝临回光 + 连战 + 温酒斩将</td><td>—</td></tr><tr><td>vt-445</td><td>前锋</td><td>甄洛</td><td>洛水佳人 + 青囊秘要 + 战必断金</td><td>—</td></tr><tr><td>vt-446</td><td>大营</td><td>灵帝</td><td>帝临回光 + 连战 + 火积</td><td>—</td></tr><tr><td>vt-446</td><td>中军</td><td>刘备</td><td>皇裔流离 + 安抚军心 + 避其锋芒</td><td>—</td></tr><tr><td>vt-446</td><td>前锋</td><td>周泰</td><td>疮痍累身 + 回马 + 掎角之势</td><td>—</td></tr><tr><td>vt-447</td><td>大营</td><td>灵帝</td><td>帝临回光 + 养精蓄锐 + 道行险阻</td><td>—</td></tr><tr><td>vt-447</td><td>前锋</td><td>吕布</td><td>辕门射戟 + 擅兵不寡 + 回马</td><td>—</td></tr><tr><td>vt-448</td><td>大营</td><td>灵帝</td><td>帝临回光 + 强攻兵法 + 人中吕布</td><td>—</td></tr><tr><td>vt-448</td><td>中军</td><td>张春华</td><td>强势 + 疾风迅雷 + 穷追猛打</td><td>—</td></tr><tr><td>vt-448</td><td>前锋</td><td>董卓</td><td>酒池肉林 + 擅兵不寡 + 百战精兵</td><td>—</td></tr><tr><td>vt-449</td><td>大营</td><td>灵帝</td><td>帝临回光 + 强攻兵法 + 火积</td><td>—</td></tr><tr><td>vt-449</td><td>中军</td><td>吕蒙</td><td>白衣渡江 + 反计之策 + 掎角之势</td><td>—</td></tr><tr><td>vt-449</td><td>前锋</td><td>陆逊</td><td>火势风威 + 浑水摸鱼 + 始计</td><td>—</td></tr><tr><td>vt-450</td><td>大营</td><td>灵帝</td><td>帝临回光 + 强攻兵法 + 火积</td><td>—</td></tr><tr><td>vt-450</td><td>中军</td><td>庞统</td><td>密谋定蜀 + 援军秘策 + 安抚军心</td><td>—</td></tr><tr><td>vt-450</td><td>前锋</td><td>赵云</td><td>银龙冲阵 + 步步为营 + 方圆</td><td>—</td></tr><tr><td>vt-451</td><td>大营</td><td>灵帝</td><td>帝临回光 + 道行险阻 + 楚歌四起</td><td>—</td></tr><tr><td>vt-451</td><td>中军</td><td>甄洛</td><td>洛水佳人 + 避其锋芒 + 反计之策</td><td>—</td></tr></tbody></table>
+<p class="sub">仅列前 30 槽。特征：多为原文同格写了 3 本战法 + 备选（如 vt-435 大乔「三术奇谋 + 不攻 + 避锐治气」，备选另走 alternatives）；引擎口径 <code>priority[:2]</code>，第 3 本起未参与评分。<b>建议</b>：数据保留原文全量；在类型注释、语料说明与 UI 固化「前 2 本=携带战法，第 3+=原文备选」口径（零改动）；若要更严可把第 3+ 迁到 <code>alternatives</code>（有损语义，不推荐）。</p>
+
+<h2>四、游离战法名 34 条（语料出现、不在 418 名库）</h2>
+<table><thead><tr><th>判定</th><th>名称（原文写法）</th><th>次数</th><th>字段分布</th><th>出现位置</th><th>建议</th><th>触及引擎</th></tr></thead><tbody><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>占比（原文缩写）</b></td><td class='num'>4</td><td>skills×4</td><td class='sm'>gt-226 中军、gt-228 中军、gt-229 中军、gt-230 前锋</td><td>—</td><td>skills</td></tr><tr class='c-miss'><td><span class='tag'>官方库缺</span></td><td><b>六守精兵</b></td><td class='num'>2</td><td>priority×1/skills×1</td><td class='sm'>gt-341 中军</td><td>库补条目</td><td>priority</td></tr><tr class='c-doubt'><td><span class='tag'>存疑（待核）</span></td><td><b>大火</b></td><td class='num'>2</td><td>skills×2</td><td class='sm'>gt-049 中军、gt-050 中军</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>三军之众或焰焚箕轸</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-440 中军</td><td>—</td><td>skills</td></tr><tr class='c-sgz'><td><span class='tag'>三战战法误入</span></td><td><b>八门金锁(封普攻)</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-280 前锋</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>减伤战法</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-020 前锋</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>击势或愈战愈勇</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-441 大营</td><td>—</td><td>skills</td></tr><tr class='c-sgz'><td><span class='tag'>三战战法误入</span></td><td><b>刚勇无前</b></td><td class='num'>1</td><td>priority×1</td><td class='sm'>vt-438 大营</td><td>—</td><td>priority</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>占比(原文写法，战法名存疑)</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-155 前锋</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>回复战法</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-020 前锋</td><td>—</td><td>skills</td></tr><tr class='c-doubt'><td><span class='tag'>存疑（待核）</span></td><td><b>大火/大水</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-149 中军</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>撞州版: 一骑当千 + 击势/愈战愈勇</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-058 大营</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>撞州版: 健卒不殆 + 反计之策 或 垒实迎击+利兵谋胜</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-058 前锋</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>撞州版: 始计 + 浑水摸鱼</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-058 中军</td><td>—</td><td>skills</td></tr><tr class='c-sgz'><td><span class='tag'>三战战法误入</span></td><td><b>暂避其锋</b></td><td class='num'>1</td><td>priority×1</td><td class='sm'>vt-438 中军</td><td>—</td><td>priority</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>桃园/攻其不备/全军突击</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-086 中军</td><td>—</td><td>skills</td></tr><tr class='c-miss'><td><span class='tag'>官方库缺</span></td><td><b>桃源问津</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-458 大营</td><td>库补条目</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>步步为营与健卒不殆冲突不可同带</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-293 前锋</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>浑水摸鱼或安抚军心</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-431 前锋</td><td>—</td><td>skills</td></tr><tr class='c-sgz'><td><span class='tag'>三战战法误入</span></td><td><b>盛气凌敌</b></td><td class='num'>1</td><td>priority×1</td><td class='sm'>vt-438 前锋</td><td>—</td><td>priority</td></tr><tr class='c-doubt'><td><span class='tag'>存疑（待核）</span></td><td><b>真刚</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-236 大营</td><td>—</td><td>skills</td></tr><tr class='c-doubt'><td><span class='tag'>存疑（待核）</span></td><td><b>破军威胜</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-350 中军</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>策略输出/恢复</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-234 中军</td><td>—</td><td>skills</td></tr><tr class='c-sgz'><td><span class='tag'>三战战法误入</span></td><td><b>绝地反击</b></td><td class='num'>1</td><td>priority×1</td><td class='sm'>vt-438 大营</td><td>—</td><td>priority</td></tr><tr class='c-doubt'><td><span class='tag'>存疑（待核）</span></td><td><b>节镇关东</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-355 大营</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>觉醒后打地: 一骑当千/人中吕布/折戟强攻 + 击势/愈战愈勇</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-058 大营</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>觉醒后打地: 桃园结义/利兵谋胜/河内世泽/反计之策/浑水摸鱼</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-058 中军</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>转型一：菜刀式搭配（类似砍王魏延/替代张辽位，持久性略优）</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-242 中军</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>输出战法</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-319 大营</td><td>—</td><td>skills</td></tr><tr class='c-doubt'><td><span class='tag'>存疑（待核）</span></td><td><b>重振旗鼓</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-449 前锋</td><td>—</td><td>skills</td></tr><tr class='c-sgz'><td><span class='tag'>三战战法误入</span></td><td><b>锋矢阵</b></td><td class='num'>1</td><td>priority×1</td><td class='sm'>vt-438 前锋</td><td>—</td><td>priority</td></tr><tr class='c-sgz'><td><span class='tag'>三战战法误入</span></td><td><b>陷阵营</b></td><td class='num'>1</td><td>priority×1</td><td class='sm'>vt-438 中军</td><td>—</td><td>priority</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>（或带双输出）</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-471 中军</td><td>—</td><td>skills</td></tr><tr class='c-desc'><td><span class='tag'>非战法名·原文描述</span></td><td><b>（队级）反计之策+方阵掩杀伪双封</b></td><td class='num'>1</td><td>skills×1</td><td class='sm'>gt-364 前锋</td><td>—</td><td>skills</td></tr></tbody></table>
+<div class="hero">
+<ul>
+  <li>「触及引擎」= 出现在 <code>priority</code>（会被配将/评分读到）；其余只在 <code>skills[]</code> 等溯源字段里，<b>不影响引擎</b>。</li>
+  <li>错名 0 条<b>已修 6 条</b>（v41，见第一节 ④）：原「正史之变」在 vt-427 priority 已正名（见第二节）；其余 6 条只在 skills[] 溯源字段，改后留逐条 <code>_fixed</code>。其中「桃源问津」属百家战法 bj_*（同名 5 条，效果各异）。</li>
+  <li>三战战法 7 条：6 条集中在 vt-438 整队；「八门金锁(封普攻)」在 gt-280 前锋 曹仁 skills[]（原文旁注，三重伪事，留原文即可）。</li>
+  <li>非战法名 19 条：全是原文句子/类型词（「撞州版: …」「回复战法」「占比（原文缩写）」等）混进 skills[] → 属于原文留痕，<b>建议原样保留</b>，仅在展示层标注「原文描述」。后续新解析入库时应在解析端过滤非战法名串。</li>
+</ul>
+</div>
+
+<h2>五、战法库重名 5 组（21 条，全为 bj_* 百家战法）</h2>
+<table><thead><tr><th>战法名</th><th>条数</th><th>库 id</th><th>语料 priority 引用数</th></tr></thead><tbody><tr><td>奉持八戒</td><td class='num'>5</td><td class='sm'>bj_550002, bj_550003, bj_550004, bj_550005, bj_550006</td><td class='num'>0</td></tr><tr><td>西陲立功</td><td class='num'>5</td><td class='sm'>bj_550008, bj_550010, bj_550012, bj_550014, bj_550016</td><td class='num'>0</td></tr><tr><td>桃源问津</td><td class='num'>5</td><td class='sm'>bj_550032, bj_550034, bj_550036, bj_550037, bj_550038</td><td class='num'>0</td></tr><tr><td>功人功狗</td><td class='num'>3</td><td class='sm'>bj_550019, bj_550021, bj_550022</td><td class='num'>0</td></tr><tr><td>临河救溺</td><td class='num'>3</td><td class='sm'>bj_550028, bj_550029, bj_550030</td><td class='num'>0</td></tr></tbody></table>
+<p class="sub">同名不同效果（如「奉持八戒」5 条，分别回血/减伤等），名称→id 映射天然一对多 → 语料按名引用无法落到唯一效果。<b>建议</b>：战法引用以 id 为主键、名仅用于展示；语料 priority 遇 bj_* 名时须补 id；本轮不改数据。</p>
+
+<h2>六、反馈（可勾选 / 复制）</h2>
+<div class="hero">
+  <label class="pick"><input type="checkbox" class="ok" data-t="P3"> priority&gt;2：保留原文全量，固定「前2本=携带」口径</label>
+  <label class="pick"><input type="checkbox" class="ok" data-t="P1"> vt-438 三战队：加 engineNote 移出池（仅数据，不重跑）</label>
+  <label class="pick"><input type="checkbox" class="ok" data-t="P4"> skills[] 5 条错名按表修正</label>
+  <label class="pick"><input type="checkbox" class="ok" data-t="P2"> vt-427 正史之变→正始之变（修后需重跑对齐）</label>
+  <label class="pick"><input type="checkbox" class="ok" data-t="P5"> 战法库补 六守精兵 + 百家战法按 id 引用</label>
+  <div><button id="btnCopy">复制勾选</button> <span id="hint" class="sub" style="margin-left:6px"></span></div>
+  <textarea id="fb" readonly></textarea>
+  <pre id="selftest">running…</pre>
+</div>
+</main>
+<script>
+(function(){
+  var el=function(id){return document.getElementById(id)};
+  function collect(){ var a=[]; document.querySelectorAll('input.ok').forEach(function(cb){ a.push((cb.checked?'[同意] ':'[未勾选] ')+cb.getAttribute('data-t')); }); return a.join('\n'); }
+  function refresh(){ el('fb').value=collect(); el('hint').textContent='已勾选 '+document.querySelectorAll('input.ok:checked').length+' / '+document.querySelectorAll('input.ok').length; }
+  document.addEventListener('change',function(e){ if(e.target && e.target.classList.contains('ok')) refresh(); });
+  el('btnCopy').addEventListener('click',function(){ refresh(); var t=el('fb'); t.select(); try{document.execCommand('copy')}catch(e){} if(navigator.clipboard) navigator.clipboard.writeText(t.value).catch(function(){}); el('hint').textContent='已复制'; });
+  var ST={ run:function(){
+    var out=[], ok=true, txt=document.body.textContent;
+    function T(n,c){ out.push((c?'PASS':'FAIL')+' '+n); if(!c) ok=false; }
+    T('游离战法名 34 行', document.querySelectorAll('tbody tr').length >= 34);
+    T('置信度归一：低 429 / 中 411 / 高 229', txt.indexOf('低 429 / 中 411 / 高 229')>=0);
+    T('vt-438 三战判定在页', txt.indexOf('三国志·战略版')>=0 && txt.indexOf('vt-438')>=0);
+    T('vt-438 已标不可配', txt.indexOf('标不可配')>=0 && txt.indexOf('参赛池 979→978')>=0);
+    T('vt-427 已正名 正始之变', txt.indexOf('正史之变')>=0 && txt.indexOf('正始之变')>=0);
+    T('skills 错名 6 条已修', txt.indexOf('gt-458')>=0 && txt.indexOf('桃园问津→桃源问津')>=0);
+    T('六守精兵 官方库缺', txt.indexOf('六守精兵')>=0 && txt.indexOf('官方库缺')>=0);
+    T('重名 5 组', txt.indexOf('奉持八戒')>=0 && txt.indexOf('桃源问津')>=0);
+    T('勾选框 5', document.querySelectorAll('input.ok').length===5);
+    out.push(ok?'SELFTEST OK':'SELFTEST FAILED');
+    return out.join('\n');
+  } };
+  try{ var r=ST.run(); var pre=el('selftest'); pre.textContent=r; if(location.hash.indexOf('selftest')>=0) pre.style.display='block'; }
+  catch(e){ el('selftest').style.display='block'; el('selftest').textContent='SELFTEST 崩溃：'+e.message; }
+})();
+</script></body></html>

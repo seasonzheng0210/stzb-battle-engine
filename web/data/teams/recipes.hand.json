@@ -1,0 +1,1667 @@
+{
+ "_note": "手写覆盖层：build_recipes 用它覆盖自动生成的同 id 配方。★ id 必须写成 `r_<lineups 里的 id>`，否则会与自动层共存、库内出现两支一样的队。★ 不设「必备/核心」等级（用户 2026-11-29：把必备战法去了）；战法只分「攻略写的基本战法」和「攻略给的平替/下替」。",
+ "guides": {
+  "g_ds_69806a1c": {
+   "title": "26年2月：司马懿配队大全，荀彧、王异、庞统",
+   "url": "https://ds.163.com/article/69806a1cda83e478e4c3986b",
+   "site": "大神",
+   "date": "2026-02",
+   "author": "浪部",
+   "chars": 2475,
+   "fetchedAt": "2026-11-29"
+  }
+ },
+ "recipes": [
+  {
+   "id": "r_y2602_simayi_fadao_zhudong_xunyu",
+   "lineupKey": "h24+h553+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "法刀·荀彧司马懿朱儁",
+   "system": "法刀",
+   "section": "一、法刀类 / 1、主动武将",
+   "selfEval": "【当前最强的司马懿配队之一】",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "荀彧",
+      "ids": [
+       "h24"
+      ]
+     },
+     "skills": [
+      {
+       "name": "众谋不懈",
+       "ids": [
+        "zhongmou_buxie"
+       ]
+      },
+      {
+       "name": "河内世泽",
+       "ids": [
+        "heneishize"
+       ]
+      }
+     ],
+     "heroAlt": [
+      {
+       "name": "李儒",
+       "ids": [
+        "h604"
+       ],
+       "kind": "peer",
+       "rank": 1,
+       "cond": "原文排首位，综合最优"
+      },
+      {
+       "name": "陈宫",
+       "ids": [
+        "h443"
+       ],
+       "kind": "peer",
+       "rank": 2,
+       "note": "比李儒略差，发动率偏虚"
+      },
+      {
+       "name": "周姬",
+       "ids": [
+        "h32"
+       ],
+       "kind": "peer",
+       "rank": 3,
+       "cond": "高红周姬；白板不如大乔"
+      },
+      {
+       "name": "张宁",
+       "ids": [
+        "h474"
+       ],
+       "kind": "peer",
+       "rank": 4,
+       "cond": "张宁红、李儒白且无筹算",
+       "note": "自身没伤害，靠带众谋+加属性提高朱儁/司马懿法术分兵"
+      },
+      {
+       "name": "大乔",
+       "ids": [
+        "h619"
+       ],
+       "kind": "peer",
+       "rank": 5,
+       "note": "高红比周姬好点，白板不如高红周姬"
+      },
+      {
+       "name": "庞统",
+       "ids": [
+        "h477"
+       ],
+       "kind": "downgrade",
+       "note": "够格但减伤更适合组肉队，放法刀里浪费"
+      }
+     ]
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "神兵天降",
+       "ids": [
+        "shenbing_tianjiang"
+       ]
+      },
+      {
+       "name": "大赏三军",
+       "ids": [
+        "dashang_sanjun"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "朱儁",
+      "ids": [
+       "h553"
+      ]
+     },
+     "skills": [
+      {
+       "name": "空城",
+       "ids": [
+        "kongcheng"
+       ]
+      },
+      {
+       "name": "反计之策",
+       "ids": [
+        "fanji_zhence"
+       ],
+       "peer": [
+        {
+         "name": "战必断金",
+         "ids": [
+          "zhanbi_duanjin"
+         ],
+         "kind": "peer",
+         "note": "原文写「反计/战必」，二选一"
+        }
+       ]
+      },
+      {
+       "name": "磐阵善守",
+       "ids": [
+        "panzhen_shanshou"
+       ]
+      }
+     ],
+     "heroAlt": [
+      {
+       "name": "曹操",
+       "ids": [
+        "h23"
+       ],
+       "kind": "peer",
+       "rank": 2,
+       "cond": "曹操高红且荀彧筹算≥10%",
+       "note": "换曹操时司马懿第二本要大赏→久战，见 r_y2602_simayi_fadao_zhudong_caocao，不能只换人"
+      }
+     ],
+     "skillPick": 2
+    }
+   ],
+   "evidence": "「荀彧：众谋+河内 / 晋懿：神兵+大赏 / 朱儁：空城+反计/战必+磐阵」「个人感觉还是朱儁好点：除非你曹操高红且荀彧筹算高，低于3红和10%筹算感觉都是朱儁更稳更强」「大营可以换成：李儒、周姬、陈宫、张宁、大乔等等各类主动策略输出或者能带众谋的」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_fadao_zhudong_caocao",
+   "lineupKey": "h23+h24+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "法刀·荀彧司马懿曹操",
+   "system": "法刀",
+   "section": "一、法刀类 / 1、主动武将（A1 的「或者」版本）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "荀彧",
+      "ids": [
+       "h24"
+      ]
+     },
+     "skills": [
+      {
+       "name": "众谋不懈",
+       "ids": [
+        "zhongmou_buxie"
+       ]
+      },
+      {
+       "name": "河内世泽",
+       "ids": [
+        "heneishize"
+       ]
+      }
+     ],
+     "heroAlt": [
+      {
+       "name": "李儒",
+       "ids": [
+        "h604"
+       ],
+       "kind": "peer",
+       "rank": 1,
+       "note": "同 A1：主动策略输出，原文排首位"
+      },
+      {
+       "name": "陈宫",
+       "ids": [
+        "h443"
+       ],
+       "kind": "peer",
+       "rank": 2,
+       "note": "同 A1：比李儒略差，发动率偏虚"
+      },
+      {
+       "name": "周姬",
+       "ids": [
+        "h32"
+       ],
+       "kind": "peer",
+       "rank": 3,
+       "cond": "高红"
+      },
+      {
+       "name": "张宁",
+       "ids": [
+        "h474"
+       ],
+       "kind": "peer",
+       "rank": 4,
+       "note": "同 A1：自身没伤害，靠能带众谋进来"
+      },
+      {
+       "name": "大乔",
+       "ids": [
+        "h619"
+       ],
+       "kind": "peer",
+       "rank": 5,
+       "note": "同 A1：白板不如高红周姬"
+      }
+     ]
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "神兵天降",
+       "ids": [
+        "shenbing_tianjiang"
+       ]
+      },
+      {
+       "name": "久战熟谋",
+       "ids": [
+        "jiuzhan_shumou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "曹操",
+      "ids": [
+       "h23"
+      ]
+     },
+     "skills": [
+      {
+       "name": "一夫当关",
+       "ids": [
+        "yifudangguan"
+       ]
+      },
+      {
+       "name": "反计之策",
+       "ids": [
+        "fanji_zhence"
+       ]
+      }
+     ],
+     "heroAlt": [
+      {
+       "name": "朱儁",
+       "ids": [
+        "h553"
+       ],
+       "kind": "downgrade",
+       "note": "低红曹操不如朱儁稳，A1 即朱儁版且司马懿第二本要大赏"
+      }
+     ]
+    }
+   ],
+   "evidence": "「或者 / 荀彧：众谋+河内 / 晋懿：神兵+久战 / 曹操：一夫+反计」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_fadao_wangyi_caocao",
+   "lineupKey": "h23+h28+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "法刀·王异司马懿曹操",
+   "system": "法刀",
+   "section": "一、法刀类 / 2、普攻触发（①王异）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "王异",
+      "ids": [
+       "h28"
+      ]
+     },
+     "skills": [
+      {
+       "name": "先驱突击",
+       "ids": [
+        "xianqu_tuji"
+       ]
+      },
+      {
+       "name": "文伐",
+       "ids": [
+        "wenfa"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "神兵天降",
+       "ids": [
+        "shenbing_tianjiang"
+       ]
+      },
+      {
+       "name": "久战熟谋",
+       "ids": [
+        "jiuzhan_shumou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "曹操",
+      "ids": [
+       "h23"
+      ]
+     },
+     "skills": [
+      {
+       "name": "一夫当关",
+       "ids": [
+        "yifudangguan"
+       ]
+      },
+      {
+       "name": "反计之策",
+       "ids": [
+        "fanji_zhence"
+       ]
+      }
+     ],
+     "heroAlt": [
+      {
+       "name": "张辽",
+       "ids": [
+        "h27"
+       ],
+       "kind": "peer",
+       "rank": 2,
+       "note": "上限更高（连击4回合），换张辽时王异首本先驱→众谋，见 B2"
+      },
+      {
+       "name": "曹丕",
+       "ids": [
+        "h25"
+       ],
+       "kind": "peer",
+       "rank": 3,
+       "note": "见 B3"
+      }
+     ]
+    }
+   ],
+   "evidence": "「王异：先驱+文伐 / 晋懿：神兵+久战 / 曹操：一夫+反计」「我个人觉得曹操的比较稳：毕竟削属性+还是个高防御前锋」「注意：王异的配队神久比神赏更好使，因为这种队伍是单核输出，俩队友一点伤害没有，所以带大赏很容易给空」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_fadao_wangyi_zhangliao",
+   "lineupKey": "h27+h28+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "法刀·王异司马懿张辽",
+   "system": "法刀",
+   "section": "一、法刀类 / 2、普攻触发（张辽版）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "王异",
+      "ids": [
+       "h28"
+      ]
+     },
+     "skills": [
+      {
+       "name": "众谋不懈",
+       "ids": [
+        "zhongmou_buxie"
+       ]
+      },
+      {
+       "name": "文伐",
+       "ids": [
+        "wenfa"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "神兵天降",
+       "ids": [
+        "shenbing_tianjiang"
+       ]
+      },
+      {
+       "name": "久战熟谋",
+       "ids": [
+        "jiuzhan_shumou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "张辽",
+      "ids": [
+       "h27"
+      ]
+     },
+     "skills": [
+      {
+       "name": "一夫当关",
+       "ids": [
+        "yifudangguan"
+       ]
+      },
+      {
+       "name": "反计之策",
+       "ids": [
+        "fanji_zhence"
+       ]
+      }
+     ],
+     "heroAlt": [
+      {
+       "name": "曹丕",
+       "ids": [
+        "h25"
+       ],
+       "kind": "peer",
+       "note": "原文「或者曹丕」，见 B3"
+      }
+     ]
+    }
+   ],
+   "evidence": "「王异：众谋+文伐 / 晋懿：神兵+久战 / 张辽：一夫+反计」「张辽的上限比较高：毕竟提供连击4回合还不用带先驱去带众谋」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_fadao_wangyi_caopi",
+   "lineupKey": "h25+h28+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "法刀·王异司马懿曹丕",
+   "system": "法刀",
+   "section": "一、法刀类 / 2、普攻触发（「或者曹丕」）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "王异",
+      "ids": [
+       "h28"
+      ]
+     },
+     "skills": [
+      {
+       "name": "众谋不懈",
+       "ids": [
+        "zhongmou_buxie"
+       ]
+      },
+      {
+       "name": "文伐",
+       "ids": [
+        "wenfa"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "神兵天降",
+       "ids": [
+        "shenbing_tianjiang"
+       ]
+      },
+      {
+       "name": "久战熟谋",
+       "ids": [
+        "jiuzhan_shumou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "曹丕",
+      "ids": [
+       "h25"
+      ]
+     },
+     "skills": [
+      {
+       "name": "空城",
+       "ids": [
+        "kongcheng"
+       ]
+      },
+      {
+       "name": "一夫当关",
+       "ids": [
+        "yifudangguan"
+       ],
+       "peer": [
+        {
+         "name": "磐阵善守",
+         "ids": [
+          "panzhen_shanshou"
+         ],
+         "kind": "peer"
+        },
+        {
+         "name": "战必断金",
+         "ids": [
+          "zhanbi_duanjin"
+         ],
+         "kind": "peer"
+        }
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「或者曹丕：空城+一夫/磐阵战必」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_fadao_huangfu",
+   "lineupKey": "h553+h630+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "法刀·皇甫嵩司马懿朱儁",
+   "system": "法刀",
+   "section": "一、法刀类 / 2、普攻触发（②皇甫）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "皇甫嵩",
+      "ids": [
+       "h630"
+      ]
+     },
+     "skills": [
+      {
+       "name": "先声夺人",
+       "ids": [
+        "xiansheng_duoren"
+       ]
+      },
+      {
+       "name": "望风而降",
+       "ids": [
+        "wangfeng_erjiang"
+       ]
+      }
+     ],
+     "heroAlt": [
+      {
+       "name": "杜预",
+       "ids": [
+        "h705"
+       ],
+       "kind": "downgrade",
+       "note": "原文「还有杜预/xp姜维都可以开发使用」，未给战法，需另行配"
+      },
+      {
+       "name": "XP姜维",
+       "ids": [
+        "h806"
+       ],
+       "kind": "downgrade",
+       "note": "同上，原文只点名可开发"
+      }
+     ]
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "神兵天降",
+       "ids": [
+        "shenbing_tianjiang"
+       ]
+      },
+      {
+       "name": "大赏三军",
+       "ids": [
+        "dashang_sanjun"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "朱儁",
+      "ids": [
+       "h553"
+      ]
+     },
+     "skills": [
+      {
+       "name": "空城",
+       "ids": [
+        "kongcheng"
+       ]
+      },
+      {
+       "name": "反计之策",
+       "ids": [
+        "fanji_zhence"
+       ],
+       "peer": [
+        {
+         "name": "战必断金",
+         "ids": [
+          "zhanbi_duanjin"
+         ],
+         "kind": "peer"
+        }
+       ]
+      },
+      {
+       "name": "磐阵善守",
+       "ids": [
+        "panzhen_shanshou"
+       ]
+      }
+     ],
+     "heroAlt": [],
+     "skillPick": 2
+    }
+   ],
+   "evidence": "「皇甫：先声+望风 / 晋懿：神兵+大赏 / 朱儁：空城+反计/战必+磐阵」「利用先声+望风频繁触发皇甫主战法，皇甫主战法有一半策略伤害，也能去利用司马懿的法术分兵」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_fadao_hxunyu_jushou",
+   "lineupKey": "h771+h794+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "法刀·汉荀彧司马懿沮授",
+   "system": "法刀",
+   "section": "一、法刀类 / 3、指挥思路（第一种 汉荀彧）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "汉荀彧",
+      "ids": [
+       "h794"
+      ]
+     },
+     "skills": [
+      {
+       "name": "大赏三军",
+       "ids": [
+        "dashang_sanjun"
+       ]
+      },
+      {
+       "name": "不攻",
+       "ids": [
+        "bugong"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "神兵天降",
+       "ids": [
+        "shenbing_tianjiang"
+       ]
+      },
+      {
+       "name": "绝水遏敌",
+       "ids": [
+        "jueshui_edi"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "沮授",
+      "ids": [
+       "h771"
+      ]
+     },
+     "skills": [
+      {
+       "name": "空城",
+       "ids": [
+        "kongcheng"
+       ]
+      },
+      {
+       "name": "反计之策",
+       "ids": [
+        "fanji_zhence"
+       ],
+       "peer": [
+        {
+         "name": "磐阵善守",
+         "ids": [
+          "panzhen_shanshou"
+         ],
+         "kind": "peer"
+        }
+       ]
+      },
+      {
+       "name": "战必断金",
+       "ids": [
+        "zhanbi_duanjin"
+       ]
+      }
+     ],
+     "heroAlt": [],
+     "skillPick": 2
+    }
+   ],
+   "evidence": "「汉荀：大赏+不攻 / 晋懿：神兵+绝水 / 沮授：空城+反计/磐阵+战必」「开始似乎可以左脚踩右脚 现在被制裁了有上限了，所以和传统的配张宁的丑刀差不多了」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_fadao_weijia_zhu",
+   "lineupKey": "h553+h618+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "法刀·贾诩司马懿朱儁",
+   "system": "法刀",
+   "section": "一、法刀类 / 3、指挥思路（第二种 魏贾诩）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "贾诩",
+      "ids": [
+       "h618"
+      ]
+     },
+     "skills": [
+      {
+       "name": "磐阵善守",
+       "ids": [
+        "panzhen_shanshou"
+       ]
+      },
+      {
+       "name": "三术奇谋",
+       "ids": [
+        "sanshu_qimou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "神兵天降",
+       "ids": [
+        "shenbing_tianjiang"
+       ]
+      },
+      {
+       "name": "河内世泽",
+       "ids": [
+        "heneishize"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "朱儁",
+      "ids": [
+       "h553"
+      ]
+     },
+     "skills": [
+      {
+       "name": "战必断金",
+       "ids": [
+        "zhanbi_duanjin"
+       ]
+      },
+      {
+       "name": "久战熟谋",
+       "ids": [
+        "jiuzhan_shumou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「魏贾：磐阵+三术 / 晋懿：神兵+河内 / 朱儁：战必+久战」「魏贾诩和司马懿都最好带一个主动保证触发魏贾诩伤害」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_leishi_pangliuma",
+   "lineupKey": "h16+h477+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "垒实·庞统刘备司马懿",
+   "system": "垒实",
+   "section": "二、刘备/张机类 / 1、刘备类",
+   "selfEval": "【当前最强的司马懿配队之一】",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "庞统",
+      "ids": [
+       "h477"
+      ]
+     },
+     "skills": [
+      {
+       "name": "深谋远虑",
+       "ids": [
+        "shenmou_yuanlv"
+       ]
+      },
+      {
+       "name": "三术奇谋",
+       "ids": [
+        "sanshu_qimou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "刘备",
+      "ids": [
+       "h16"
+      ]
+     },
+     "skills": [
+      {
+       "name": "垒实迎击",
+       "ids": [
+        "leishi_yingji"
+       ]
+      },
+      {
+       "name": "敛众定气",
+       "ids": [
+        "lianzhong_dingqi"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "避其锋芒",
+       "ids": [
+        "biqi_fengmang"
+       ]
+      },
+      {
+       "name": "无心恋战",
+       "ids": [
+        "wuxin_lianzhan"
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「庞统：深谋+三术 / 刘备：垒实+潋众 / 晋懿：避其+无心」「当前最强的司马懿配队之一，但也不是无敌的，比较怕鸟、怕张飞」",
+   "weakness": [
+    "怕鸟（关银屏）",
+    "怕张飞"
+   ],
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_leishi_daqiao_zhangji",
+   "lineupKey": "h526+h619+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "垒实·大乔张机司马懿（定稿）",
+   "system": "垒实",
+   "section": "二、刘备/张机类 / 2、张机类",
+   "selfEval": "作者原话「这个搭配我觉得才是乔司马的最佳搭配！！!」",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "大乔",
+      "ids": [
+       "h619"
+      ]
+     },
+     "skills": [
+      {
+       "name": "深谋远虑",
+       "ids": [
+        "shenmou_yuanlv"
+       ]
+      },
+      {
+       "name": "三术奇谋",
+       "ids": [
+        "sanshu_qimou"
+       ]
+      }
+     ],
+     "heroAlt": [
+      {
+       "name": "李儒",
+       "ids": [
+        "h604"
+       ],
+       "kind": "peer",
+       "note": "原文「大乔可以换成任意不错的策略输出大营，比如李儒、王允、庞统、周姬之类的」"
+      },
+      {
+       "name": "王允",
+       "ids": [
+        "h693"
+       ],
+       "kind": "peer",
+       "note": "同上，原文并列举例，未排序"
+      },
+      {
+       "name": "庞统",
+       "ids": [
+        "h477"
+       ],
+       "kind": "peer",
+       "note": "同上；庞统有减伤也可去肉队"
+      },
+      {
+       "name": "周姬",
+       "ids": [
+        "h32"
+       ],
+       "kind": "peer",
+       "note": "同上，原文并列举例，未排序"
+      }
+     ]
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "张机",
+      "ids": [
+       "h526"
+      ]
+     },
+     "skills": [
+      {
+       "name": "垒实迎击",
+       "ids": [
+        "leishi_yingji"
+       ]
+      },
+      {
+       "name": "敛众定气",
+       "ids": [
+        "lianzhong_dingqi"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "无心恋战",
+       "ids": [
+        "wuxin_lianzhan"
+       ]
+      },
+      {
+       "name": "正始之变",
+       "ids": [
+        "zhengshi_zhibian"
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「大乔：深谋+三术 / 张机：垒实+潋众 / 晋懿：无心+正始」「模仿庞统刘备司马懿带上无心补一手张机减伤低的难处，还能再带个正始，正始还能给司马懿回口血」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_leishi_daqiao_zhangji__v1",
+   "lineupKey": "h526+h619+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "垒实·大乔张机司马懿（初版）",
+   "system": "垒实",
+   "section": "二、刘备/张机类 / 2、张机类（作者自评不如定稿版）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "大乔",
+      "ids": [
+       "h619"
+      ]
+     },
+     "skills": [
+      {
+       "name": "深谋远虑",
+       "ids": [
+        "shenmou_yuanlv"
+       ]
+      },
+      {
+       "name": "三术奇谋",
+       "ids": [
+        "sanshu_qimou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "张机",
+      "ids": [
+       "h526"
+      ]
+     },
+     "skills": [
+      {
+       "name": "正始之变",
+       "ids": [
+        "zhengshi_zhibian"
+       ]
+      },
+      {
+       "name": "三军之众",
+       "ids": [
+        "sanjun_zhizhong"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "垒实迎击",
+       "ids": [
+        "leishi_yingji"
+       ]
+      },
+      {
+       "name": "浑水摸鱼",
+       "ids": [
+        "hunshui_moyu"
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「大乔：深谋+三术 / 张机：正始+三军 / 晋懿：垒实+浑水」「表现中规中矩，并没有庞统刘备司马懿强，我感觉是因为：张机减伤太低，满红都破不了50%减伤」",
+   "supersededBy": "r_y2602_simayi_leishi_daqiao_zhangji",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_weizhi_weijia",
+   "lineupKey": "h24+h618+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "魏智·荀彧贾诩司马懿",
+   "system": "魏智",
+   "section": "三、其他类 / 1、司马懿魏智（①搭配魏贾诩）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "荀彧",
+      "ids": [
+       "h24"
+      ]
+     },
+     "skills": [
+      {
+       "name": "众谋不懈",
+       "ids": [
+        "zhongmou_buxie"
+       ]
+      },
+      {
+       "name": "三术奇谋",
+       "ids": [
+        "sanshu_qimou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "贾诩",
+      "ids": [
+       "h618"
+      ]
+     },
+     "skills": [
+      {
+       "name": "磐阵善守",
+       "ids": [
+        "panzhen_shanshou"
+       ]
+      },
+      {
+       "name": "利兵谋胜",
+       "ids": [
+        "libing_mousheng"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "久战熟谋",
+       "ids": [
+        "jiuzhan_shumou"
+       ]
+      },
+      {
+       "name": "战必断金",
+       "ids": [
+        "zhanbi_duanjin"
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「荀彧：众谋+三术 / 魏贾：磐阵+利兵 / 晋懿：久战+战必」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_weizhi_chengyu",
+   "lineupKey": "h24+h787+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "魏智·荀彧程昱司马懿",
+   "system": "魏智",
+   "section": "三、其他类 / 1、司马懿魏智（②搭配程昱）",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "荀彧",
+      "ids": [
+       "h24"
+      ]
+     },
+     "skills": [
+      {
+       "name": "众谋不懈",
+       "ids": [
+        "zhongmou_buxie"
+       ]
+      },
+      {
+       "name": "风声鹤唳",
+       "ids": [
+        "fengsheng_heli"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "程昱",
+      "ids": [
+       "h787"
+      ]
+     },
+     "skills": [
+      {
+       "name": "磐阵善守",
+       "ids": [
+        "panzhen_shanshou"
+       ]
+      },
+      {
+       "name": "焰焚箕轸",
+       "ids": [
+        "yanfen_jizhen"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "战必断金",
+       "ids": [
+        "zhanbi_duanjin"
+       ]
+      },
+      {
+       "name": "久战熟谋",
+       "ids": [
+        "jiuzhan_shumou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「荀彧：众谋+风声 / 程昱：磐阵+焰焚 / 晋懿：战必+久战」「都可以，强度也都不错，只能说司马懿恐怖如斯，往哪都能塞」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_dahuoji",
+   "lineupKey": "h31+h791+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "黑科技·司马懿打火机（陆逊司马懿周瑜）",
+   "system": "黑科技",
+   "section": "三、其他类 / 2、司马懿打火机",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "XP陆逊",
+      "ids": [
+       "h791"
+      ]
+     },
+     "skills": [
+      {
+       "name": "深谋远虑",
+       "ids": [
+        "shenmou_yuanlv"
+       ]
+      },
+      {
+       "name": "胜兵求战",
+       "ids": [
+        "shengbing_qiuzhan"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "久战熟谋",
+       "ids": [
+        "jiuzhan_shumou"
+       ]
+      },
+      {
+       "name": "绝水遏敌",
+       "ids": [
+        "jueshui_edi"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "周瑜",
+      "ids": [
+       "h31"
+      ]
+     },
+     "skills": [
+      {
+       "name": "磐阵善守",
+       "ids": [
+        "panzhen_shanshou"
+       ]
+      },
+      {
+       "name": "战必断金",
+       "ids": [
+        "zhanbi_duanjin"
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「陆逊：深谋+胜兵 / 晋懿：久战+绝水 / 周瑜：磐阵+战必」「打火机似乎有bug，部分伤害触发不了司马懿分兵，但依然是打火机最佳第三人之一」",
+   "caveat": [
+    "游戏 bug：部分伤害触发不了司马懿分兵"
+   ],
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_jinbu",
+   "lineupKey": "h708+h709+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "肉步·司马懿晋步（贾充羊祜）",
+   "system": "肉步",
+   "section": "三、其他类 / 3、司马懿晋步",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "久战熟谋",
+       "ids": [
+        "jiuzhan_shumou"
+       ]
+      },
+      {
+       "name": "避其锋芒",
+       "ids": [
+        "biqi_fengmang"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "贾充",
+      "ids": [
+       "h708"
+      ]
+     },
+     "skills": [
+      {
+       "name": "胜敌益强",
+       "ids": [
+        "shengdi_yiqiang"
+       ]
+      },
+      {
+       "name": "利兵谋胜",
+       "ids": [
+        "libing_mousheng"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "羊祜",
+      "ids": [
+       "h709"
+      ]
+     },
+     "skills": [
+      {
+       "name": "兵无常势",
+       "ids": [
+        "bingwu_changshi"
+       ]
+      },
+      {
+       "name": "诱敌深入",
+       "ids": [
+        "youdi_shenru"
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「晋懿：久战+避其 / 贾充：胜敌+利兵 / 羊祜：兵无+诱敌」「目前情况下，司马懿的晋步，比原配司马炎都好使」",
+   "source": "g_ds_69806a1c"
+  },
+  {
+   "id": "r_y2602_simayi_pangtong_chengyu",
+   "lineupKey": "h477+h787+h807",
+   "guideIds": [
+    "g_ds_69806a1c"
+   ],
+   "name": "黑科技·庞统程昱司马懿",
+   "system": "黑科技",
+   "section": "三、其他类 / 4、庞统程昱晋懿",
+   "slots": [
+    {
+     "pos": "大营",
+     "hero": {
+      "name": "庞统",
+      "ids": [
+       "h477"
+      ]
+     },
+     "skills": [
+      {
+       "name": "令无空悬",
+       "ids": [
+        "lingwu_kongxuan"
+       ]
+      },
+      {
+       "name": "三术奇谋",
+       "ids": [
+        "sanshu_qimou"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "中军",
+     "hero": {
+      "name": "程昱",
+      "ids": [
+       "h787"
+      ]
+     },
+     "skills": [
+      {
+       "name": "当阳桥",
+       "ids": [
+        "dangyangqiao"
+       ]
+      },
+      {
+       "name": "绝水遏敌",
+       "ids": [
+        "jueshui_edi"
+       ]
+      }
+     ],
+     "heroAlt": []
+    },
+    {
+     "pos": "前锋",
+     "hero": {
+      "name": "司马懿",
+      "ids": [
+       "h807"
+      ]
+     },
+     "skills": [
+      {
+       "name": "避其锋芒",
+       "ids": [
+        "biqi_fengmang"
+       ]
+      },
+      {
+       "name": "无心恋战",
+       "ids": [
+        "wuxin_lianzhan"
+       ]
+      }
+     ],
+     "heroAlt": []
+    }
+   ],
+   "evidence": "「庞统：令无+三术 / 程昱：当阳+绝水 / 晋懿：避其+无心」「属于没刘备用一下，程昱+司马懿俩大辅在手，强度也不低，但就感觉有点性价比不高」",
+   "source": "g_ds_69806a1c"
+  }
+ ]
+}

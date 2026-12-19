@@ -1,0 +1,167 @@
+{
+ "version": "2026-11.1",
+ "asOf": "2026-11-28",
+ "source": {
+  "title": "2026年11月最强主城五队推荐(综合)",
+  "channel": "公众号/大神（配置图）",
+  "url": "http://mp.weixin.qq.com/s?__biz=MzYzMzE1NzY0MQ==&mid=2247483917&idx=1&sn=4d987fab643be205d6729adef740e1bf"
+ },
+ "note": "当前版本「主城五队」标配，按攻略配置图逐格照抄（武将/战法/兵种/特性/宝物/加点）。按月更新：换月份只改这份文件与对应 hot_presets 条目，plan_by_systems 会按此顺序直出。box 凑不齐时按顺序能配几队配几队，剩下的由体系自拼补足。",
+ "teams": [
+  {
+   "order": 1,
+   "name": "袁术网红",
+   "system": "网红队",
+   "preset": "袁术网红",
+   "heroes": [
+    "吕布",
+    "张机",
+    "袁术"
+   ],
+   "heroIds": [
+    "h479",
+    "h526",
+    "h790"
+   ],
+   "skills": [
+    [
+     "jishi",
+     "wanjian_qifa"
+    ],
+    [
+     "birui_zhiqi",
+     "lianzhong_dingqi"
+    ],
+    [
+     "shengdi_yiqiang",
+     "leishi_yingji"
+    ]
+   ],
+   "winRate": 0.9531
+  },
+  {
+   "order": 2,
+   "name": "胖程炎",
+   "system": "垒实",
+   "preset": "胖程炎",
+   "heroes": [
+    "庞统",
+    "程昱",
+    "司马炎"
+   ],
+   "heroIds": [
+    "h477",
+    "h787",
+    "h703"
+   ],
+   "skills": [
+    [
+     "huoshaolianying",
+     "sanshu_qimou"
+    ],
+    [
+     "wuxin_lianzhan",
+     "zhengshi_zhibian"
+    ],
+    [
+     "yiyou_dailai",
+     "hunshui_moyu"
+    ]
+   ],
+   "winRate": 0.9844
+  },
+  {
+   "order": 3,
+   "name": "曹彰流氓",
+   "system": "流氓",
+   "preset": "曹彰·张春华·孙权",
+   "heroes": [
+    "曹彰",
+    "张春华",
+    "孙权"
+   ],
+   "heroIds": [
+    "h683",
+    "h29",
+    "h30"
+   ],
+   "skills": [
+    [
+     "yiji_dangqian",
+     "lingwu_kongxuan"
+    ],
+    [
+     "shiji",
+     "dingjunshan"
+    ],
+    [
+     "jixian_yuanjin",
+     "zhanbi_duanjin"
+    ]
+   ],
+   "winRate": 0.9063
+  },
+  {
+   "order": 4,
+   "name": "七擒鸟刀",
+   "system": "攻其",
+   "preset": "曹纯·张辽·文鸯",
+   "heroes": [
+    "曹纯",
+    "张辽",
+    "文鸯"
+   ],
+   "heroIds": [
+    "h498",
+    "h27",
+    "h704"
+   ],
+   "skills": [
+    [
+     "changbing_fangzhen",
+     "qiqin_qizong"
+    ],
+    [
+     "weizhen_xiaoyao",
+     "gongqi_bubei"
+    ],
+    [
+     "xiaoxiong",
+     "shiwu_xudong"
+    ]
+   ],
+   "winRate": 0.9531
+  },
+  {
+   "order": 5,
+   "name": "司马狗刀",
+   "system": "法刀",
+   "preset": "荀彧·司马懿·曹操",
+   "heroes": [
+    "荀彧",
+    "司马懿",
+    "曹操"
+   ],
+   "heroIds": [
+    "h24",
+    "h807",
+    "h23"
+   ],
+   "skills": [
+    [
+     "heneishize",
+     "zhongmou_buxie"
+    ],
+    [
+     "shenbing_tianjiang",
+     "jiuzhan_shumou"
+    ],
+    [
+     "fanji_zhence",
+     "danqijiuzhu"
+    ]
+   ],
+   "winRate": 0.8906
+  }
+ ]
+}
